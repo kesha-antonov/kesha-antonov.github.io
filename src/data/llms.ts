@@ -114,6 +114,7 @@ ${lib}
 - [Magisteria on Google Play](${apps.magisteria.googlePlay})
 - [Magisteria on RuStore](${apps.magisteria.ruStore})
 - [CryptoC website](${apps.cryptoc.site}): crypto portfolio tracker, his own product since 2017
+- [CryptoC on the App Store](${apps.cryptoc.appStore})
 - [CryptoC on Google Play](${apps.cryptoc.googlePlay})
 - [CryptoC on RuStore](${apps.cryptoc.ruStore})
 ${contests.map((c) => `- [${CONTEST_NAMES[c.key]}](${c.url}): ${ordinal(c.place)} place, $${c.prize} prize`).join('\n')}
@@ -254,7 +255,7 @@ GitHub Sponsors: ${links.sponsor}. Paid sponsors as of ${asOf}: ${stats.sponsors
 - He does its ASO himself: keyword research, competitor review analysis, store listings in 21 App Store and 18 Google Play locales plus RuStore.
 - Highlights: native home and lock screen widgets, StandBy, Apple Watch complications, Wear OS and Android widgets; no account, the portfolio stays on the device, optional sync through the user's own iCloud or Google Drive via his react-native-cloud-sync; 5000+ coins in real time, push price alerts, Skia charts; 17 app languages, full VoiceOver support, iPad layouts.
 - 31K App Store downloads (30.8K). Rating 4.4 from 639 ratings. Checked ${STORES_CHECKED}.
-- Links: website ${apps.cryptoc.site}, Google Play ${apps.cryptoc.googlePlay}, RuStore ${apps.cryptoc.ruStore}
+- Links: website ${apps.cryptoc.site}, App Store ${apps.cryptoc.appStore}, Google Play ${apps.cryptoc.googlePlay}, RuStore ${apps.cryptoc.ruStore}
 
 ### SportSoul
 
@@ -277,7 +278,7 @@ GitHub Sponsors: ${links.sponsor}. Paid sponsors as of ${asOf}: ${stats.sponsors
 - Achievement Diary (2017): printed goal planner. Made it together with a designer, printed it in six cover colors, prepared a Boomstarter crowdfunding campaign.
 - Talk In Pairs (talkinpairs.app): his own product, a global speaking club that meets in person. People meet at a cafe and talk in pairs, 4 minutes each, then a new partner; the app runs the evening with pairs, a timer and questions.
 - 1dbgym (1dbgym.com): strength training at home with one adjustable dumbbell. The user logs reps and the app works out the weight for the next workout. In Telegram and on the web.
-- iMessage sticker packs Falling in Fall and Sports Sticker Pack: 3.2K downloads.
+- iMessage sticker packs Falling in Fall and Sports Sticker Pack: 3.2K downloads. App Store: ${apps.stickers.map((x) => `${x.name} ${x.appStore}`).join(', ')}
 
 ## Telegram developer contests
 
@@ -428,7 +429,7 @@ GitHub Sponsors: ${links.sponsor}. Платных спонсоров на ${asOf
 - ASO делает сам: подбор ключевых слов, разбор отзывов конкурентов, страницы в сторах на 21 языке в App Store, 18 в Google Play и в RuStore.
 - Что внутри: нативные виджеты на домашнем экране и экране блокировки, StandBy, усложнения для Apple Watch, Wear OS и виджеты Android; без аккаунта, портфель хранится на устройстве, синхронизация по желанию через собственный iCloud или Google Drive пользователя на его react-native-cloud-sync; 5000+ монет в реальном времени, уведомления о цене через пуши, графики на Skia; 17 языков в приложении, полная поддержка VoiceOver, раскладка для iPad.
 - 31 тыс. загрузок в App Store (30.8 тыс.). Оценка 4.4 из 639 оценок. Проверено ${STORES_CHECKED}.
-- Ссылки: сайт ${apps.cryptoc.site}, Google Play ${apps.cryptoc.googlePlay}, RuStore ${apps.cryptoc.ruStore}
+- Ссылки: сайт ${apps.cryptoc.site}, App Store ${apps.cryptoc.appStore}, Google Play ${apps.cryptoc.googlePlay}, RuStore ${apps.cryptoc.ruStore}
 
 ### SportSoul
 
@@ -451,7 +452,7 @@ GitHub Sponsors: ${links.sponsor}. Платных спонсоров на ${asOf
 - Ежедневник достижений (2017): бумажный планер для целей. Сделал вместе с дизайнером, напечатал в шести цветах обложки, подготовил краудфандинг на Boomstarter.
 - Пара поболтать (talkinpairs.app): его продукт, разговорный клуб по всему миру, вживую. Люди встречаются в кафе и говорят в парах по 4 минуты, потом новый собеседник; вечер ведёт приложение: пары, таймер и вопросы.
 - 1dbgym (1dbgym.com): силовые тренировки дома с одной разборной гантелью. Пользователь записывает повторы, а приложение считает вес на следующую тренировку. В Telegram и в браузере.
-- Стикерпаки для iMessage Falling in Fall и Sports Sticker Pack: 3.2 тыс. загрузок.
+- Стикерпаки для iMessage Falling in Fall и Sports Sticker Pack: 3.2 тыс. загрузок. App Store: ${apps.stickers.map((x) => `${x.name} ${x.appStore}`).join(', ')}
 
 ## Конкурсы Telegram для разработчиков
 

@@ -34,10 +34,14 @@ export const apps = {
   },
   cryptoc: {
     site: 'https://getcryptoc.app',
-    appStore: '', // id1333169178 returns 404 in ru/us/de stores on 09.11.2026
+    appStore: 'https://apps.apple.com/app/id1333169178',
     googlePlay: 'https://play.google.com/store/apps/details?id=co.ssoul.CryptoC',
     ruStore: 'https://www.rustore.ru/catalog/app/co.ssoul.CryptoC',
   },
+  stickers: [
+    { name: 'Falling in Fall', appStore: 'https://apps.apple.com/app/id1281236955' },
+    { name: 'Sports Sticker Pack', appStore: 'https://apps.apple.com/app/id1277640273' },
+  ],
 }
 
 export const contests = [
