@@ -8,8 +8,8 @@ import world from 'world-atlas/countries-110m.json'
 interface Props { label: string }
 const { label } = Astro.props
 
-// ISO 3166 numeric codes of the 22 visited countries.
-const VISITED = [643, 840, 112, 360, 702, 458, 704, 818, 376, 352, 792, 616, 276, 380, 250, 724, 499, 8, 756, 300, 246, 51]
+// ISO 3166 numeric codes of the 23 visited countries.
+const VISITED = [643, 840, 112, 360, 702, 458, 704, 818, 376, 352, 792, 616, 276, 380, 250, 724, 499, 8, 756, 300, 246, 51, 764]
 
 const W = 960, H = 470
 const countries = (feature(world as any, (world as any).objects.countries) as any).features.filter((f: any) => f.id !== '010') // no Antarctica
