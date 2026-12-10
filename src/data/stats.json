@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "packages": {
     "gifted-chat": {
       "npm": "react-native-gifted-chat",
       "repo": "FaridSafi/react-native-gifted-chat",
-      "allTime": 16235196,
-      "lastMonth": 431880,
+      "allTime": 16269738,
+      "lastMonth": 440909,
       "peakMonth": {
         "month": "2026-01",
         "value": 525460
       },
-      "sinceMaintenance": 8585704,
+      "sinceMaintenance": 8620246,
       "series": [
         [
           "2023-01",
@@ -194,20 +194,20 @@
         ],
         [
           "2026-10",
-          429177
+          447230
         ],
         [
           "2026-11",
           441737
         ]
       ],
-      "stars": 14452
+      "stars": 14454
     },
     "react-native-chat": {
       "npm": "@kesha-antonov/react-native-chat",
       "repo": "kesha-antonov/react-native-chat",
-      "allTime": 113929,
-      "lastMonth": 43986,
+      "allTime": 117092,
+      "lastMonth": 44948,
       "peakMonth": {
         "month": "2026-11",
         "value": 42746
@@ -217,8 +217,8 @@
     "zoom-reanimated": {
       "npm": "react-native-zoom-reanimated",
       "repo": "kesha-antonov/react-native-zoom-reanimated",
-      "allTime": 2439642,
-      "lastMonth": 274098,
+      "allTime": 2462028,
+      "lastMonth": 281249,
       "peakMonth": {
         "month": "2026-11",
         "value": 272864
@@ -228,8 +228,8 @@
     "background-downloader": {
       "npm": "@kesha-antonov/react-native-background-downloader",
       "repo": "kesha-antonov/react-native-background-downloader",
-      "allTime": 1596214,
-      "lastMonth": 142836,
+      "allTime": 1603546,
+      "lastMonth": 145230,
       "peakMonth": {
         "month": "2026-11",
         "value": 133389
@@ -239,8 +239,8 @@
     "action-cable": {
       "npm": "@kesha-antonov/react-native-action-cable",
       "repo": "kesha-antonov/react-native-action-cable",
-      "allTime": 691401,
-      "lastMonth": 25902,
+      "allTime": 693199,
+      "lastMonth": 26161,
       "peakMonth": {
         "month": "2024-11",
         "value": 26984
@@ -250,8 +250,8 @@
     "cloud-sync": {
       "npm": "react-native-cloud-sync",
       "repo": "kesha-antonov/react-native-cloud-sync",
-      "allTime": 2714,
-      "lastMonth": 1185,
+      "allTime": 2733,
+      "lastMonth": 1162,
       "peakMonth": {
         "month": "2026-11",
         "value": 1348
@@ -260,12 +260,17 @@
     }
   },
   "sponsors": {
-    "count": 1,
+    "count": 2,
     "list": [
       {
         "login": "CoolSpot",
         "name": "Ivan Kold",
         "org": false
+      },
+      {
+        "login": "GetStream",
+        "name": "Stream",
+        "org": true
       }
     ],
     "goal": {
@@ -278,11 +283,11 @@
       "year": 2019,
       "downloads": 17379
     },
-    "mine": 659948,
+    "mine": 662556,
     "releases": 72
   },
   "totals": {
-    "allTime": 21079096,
-    "lastMonth": 919887
+    "allTime": 21148336,
+    "lastMonth": 939659
   }
 }
