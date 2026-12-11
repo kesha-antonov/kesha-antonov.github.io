@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "packages": {
     "gifted-chat": {
       "npm": "react-native-gifted-chat",
       "repo": "FaridSafi/react-native-gifted-chat",
-      "allTime": 16269738,
-      "lastMonth": 440909,
+      "allTime": 16285095,
+      "lastMonth": 436709,
       "peakMonth": {
         "month": "2026-01",
         "value": 525460
       },
-      "sinceMaintenance": 8620246,
+      "sinceMaintenance": 8635603,
       "series": [
         [
           "2023-01",
@@ -206,19 +206,19 @@
     "react-native-chat": {
       "npm": "@kesha-antonov/react-native-chat",
       "repo": "kesha-antonov/react-native-chat",
-      "allTime": 117092,
-      "lastMonth": 44948,
+      "allTime": 118894,
+      "lastMonth": 44640,
       "peakMonth": {
         "month": "2026-11",
         "value": 42746
       },
-      "stars": 104
+      "stars": 106
     },
     "zoom-reanimated": {
       "npm": "react-native-zoom-reanimated",
       "repo": "kesha-antonov/react-native-zoom-reanimated",
-      "allTime": 2462028,
-      "lastMonth": 281249,
+      "allTime": 2473058,
+      "lastMonth": 280584,
       "peakMonth": {
         "month": "2026-11",
         "value": 272864
@@ -228,8 +228,8 @@
     "background-downloader": {
       "npm": "@kesha-antonov/react-native-background-downloader",
       "repo": "kesha-antonov/react-native-background-downloader",
-      "allTime": 1603546,
-      "lastMonth": 145230,
+      "allTime": 1608391,
+      "lastMonth": 145424,
       "peakMonth": {
         "month": "2026-11",
         "value": 133389
@@ -239,8 +239,8 @@
     "action-cable": {
       "npm": "@kesha-antonov/react-native-action-cable",
       "repo": "kesha-antonov/react-native-action-cable",
-      "allTime": 693199,
-      "lastMonth": 26161,
+      "allTime": 694118,
+      "lastMonth": 25908,
       "peakMonth": {
         "month": "2024-11",
         "value": 26984
@@ -250,8 +250,8 @@
     "cloud-sync": {
       "npm": "react-native-cloud-sync",
       "repo": "kesha-antonov/react-native-cloud-sync",
-      "allTime": 2733,
-      "lastMonth": 1162,
+      "allTime": 2741,
+      "lastMonth": 1147,
       "peakMonth": {
         "month": "2026-11",
         "value": 1348
@@ -287,7 +287,7 @@
     "releases": 72
   },
   "totals": {
-    "allTime": 21148336,
-    "lastMonth": 939659
+    "allTime": 21182297,
+    "lastMonth": 934412
   }
 }
