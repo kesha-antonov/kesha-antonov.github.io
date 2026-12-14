@@ -38,6 +38,9 @@ export const apps = {
     googlePlay: 'https://play.google.com/store/apps/details?id=co.ssoul.CryptoC',
     ruStore: 'https://www.rustore.ru/catalog/app/co.ssoul.CryptoC',
   },
+  talkinpairs: {
+    appStore: 'https://apps.apple.com/app/talk-in-pairs-speaking-club/id6846454037',
+  },
   stickers: [
     { name: 'Falling in Fall', appStore: 'https://apps.apple.com/app/id1281236955' },
     { name: 'Sports Sticker Pack', appStore: 'https://apps.apple.com/app/id1277640273' },
