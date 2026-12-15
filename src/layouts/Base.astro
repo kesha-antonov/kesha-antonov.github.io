@@ -6,6 +6,7 @@ import '../styles/global.css'
 import stats from '../data/stats.json'
 import { dict, links, contests, compact, type Lang } from '../data/content'
 import { hirePath } from '../data/hire'
+import { docs } from '../data/links'
 import { LANGS, LANG_INFO, DEFAULT_LANG, langPath, fullLang } from '../data/langs'
 import { THEME_INIT } from '../scripts/theme-init.mjs'
 import { METRIKA_INIT } from '../scripts/metrika.mjs'
@@ -84,13 +85,18 @@ const person = {
 
 const libraries = libOrder.map((k) => {
   const p = P[k]
+  const npm = `https://www.npmjs.com/package/${p.npm}`
+  const github = `https://github.com/${p.repo}`
+  // The docs site is the library's home; Gifted Chat has none of ours, so its npm page stands in.
+  const url = docs[k] ?? npm
   return {
     '@type': 'SoftwareSourceCode',
-    '@id': `https://github.com/${p.repo}`,
+    '@id': github,
     name: p.npm,
     description: libDesc(k),
-    url: `https://www.npmjs.com/package/${p.npm}`,
-    codeRepository: `https://github.com/${p.repo}`,
+    url,
+    sameAs: [npm, github].filter((u) => u !== url),
+    codeRepository: github,
     runtimePlatform: 'React Native',
     maintainer: { '@id': personId },
     // Gifted Chat and background-downloader were started by others; the rest he wrote.
