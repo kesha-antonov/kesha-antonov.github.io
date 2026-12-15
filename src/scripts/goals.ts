@@ -42,6 +42,8 @@ function linkGoal(a: HTMLAnchorElement): [string, Params?] | null {
   // The hire page, from any other page; its own #contact jump is not a goal.
   if (url.origin === location.origin) return path.at(-1) === 'react-native-developer' && url.pathname !== location.pathname ? ['hire_click'] : null
   const h = url.hostname
+  // The Telegram mini app of a showcased app counts as a store, not as a message to Kesha.
+  if (h === host(links.telegram) && appOf.has(a.href)) return ['store_click', { store: 'telegram', app: appOf.get(a.href)! }]
   if (h === host(links.telegram)) return ['contact_telegram']
   if (h.endsWith('linkedin.com')) return ['contact_linkedin']
   if (h.endsWith('instagram.com')) return ['contact_instagram']
