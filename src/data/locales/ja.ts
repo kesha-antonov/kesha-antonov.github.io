@@ -258,7 +258,7 @@ export const content: Dict = {
       stickers: ['Falling in Fall：ステッカーセット', 'チャットでのSports Sticker Pack', 'Falling in Fall：おはよう', 'Falling in Fall：お大事に', 'Falling in Fall：ステッカー選択', 'Sports Sticker Pack：ステッカーセット'],
     },
   },
-  footer: '数値はnpm、GitHub、App Store Connect、Google Play、RuStoreで確認しています。',
+  footer: '数値はnpm、GitHub、App Store Connect、Google Play、RuStoreで確認しています。訪問数はYandex Metricaで計測しています。',
 }
 
 export const hire: Hire = {

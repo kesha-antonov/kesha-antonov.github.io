@@ -258,7 +258,7 @@ export const content: Dict = {
       stickers: ['Falling in Fall: 스티커 세트', '채팅 속 Sports Sticker Pack', 'Falling in Fall: 좋은 아침', 'Falling in Fall: 빨리 나으세요', 'Falling in Fall: 스티커 선택', 'Sports Sticker Pack: 스티커 세트'],
     },
   },
-  footer: '수치는 npm, GitHub, App Store Connect, Google Play, RuStore에서 확인했습니다.',
+  footer: '수치는 npm, GitHub, App Store Connect, Google Play, RuStore에서 확인했습니다. 방문은 Yandex Metrica로 집계합니다.',
 }
 
 export const hire: Hire = {

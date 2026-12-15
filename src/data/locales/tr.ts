@@ -258,7 +258,7 @@ export const content: Dict = {
       stickers: ["Falling in Fall: çıkartma seti", "Sports Sticker Pack bir sohbette", "Falling in Fall: günaydın", "Falling in Fall: geçmiş olsun", "Falling in Fall: çıkartma seçici", "Sports Sticker Pack: çıkartma seti"],
     },
   },
-  footer: "Rakamlar npm, GitHub, App Store Connect, Google Play ve RuStore ile karşılaştırılarak doğrulandı.",
+  footer: "Rakamlar npm, GitHub, App Store Connect, Google Play ve RuStore ile karşılaştırılarak doğrulandı. Ziyaretler Yandex Metrica ile sayılır.",
 }
 
 export const hire: Hire = {

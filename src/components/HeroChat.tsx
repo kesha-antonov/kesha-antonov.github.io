@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import './HeroChat.css'
 import { NUMBER_RE } from '../utils/keepNumbersTogether.mjs'
+import { goal } from '../scripts/goals'
 
 type Reply = { label: string; target: string; answer: string }
 type Msg = { id: number; from: 'me' | 'you'; text: string; done: boolean; target?: string }
@@ -62,7 +63,10 @@ export default function HeroChat({ name, title, online, intro, replies, placehol
     if (el) el.scrollTop = el.scrollHeight
   }, [messages, typing])
 
+  // Goals carry the section a reply leads to, never the text of the chat.
   const ask = (r: Reply) => {
+    goal('chat_reply', { topic: r.target })
+    if (used.length + 1 === replies.length) goal('chat_complete')
     setUsed((u) => [...u, r.label])
     setMessages((m) => [...m, { id: ++idRef.current, from: 'you', text: r.label, done: true }])
     stream(r.answer, r.target)
@@ -85,7 +89,7 @@ export default function HeroChat({ name, title, online, intro, replies, placehol
             <div key={m.id} className={`balloon ${m.from}`}>
               {keepNumbers(m.text)}
               {m.done && m.target && (
-                <><br /><a className="balloon-link" href={`#${m.target}`}>{showLabel}</a></>
+                <><br /><a className="balloon-link" href={`#${m.target}`} onClick={() => goal('chat_show_click', { topic: m.target! })}>{showLabel}</a></>
               )}
             </div>
           ))}

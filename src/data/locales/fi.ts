@@ -258,7 +258,7 @@ export const content: Dict = {
       stickers: ['Falling in Fall: tarrasetti', 'Sports Sticker Pack chatissa', 'Falling in Fall: hyvää huomenta', 'Falling in Fall: parane pian', 'Falling in Fall: tarravalitsin', 'Sports Sticker Pack: tarrasetti'],
     },
   },
-  footer: 'Luvut tarkistettu npm:stä, GitHubista, App Store Connectista, Google Playsta ja RuStoresta.',
+  footer: 'Luvut tarkistettu npm:stä, GitHubista, App Store Connectista, Google Playsta ja RuStoresta. Käynnit lasketaan Yandex Metricalla.',
 }
 
 export const hire: Hire = {

@@ -258,7 +258,7 @@ export const content: Dict = {
       stickers: ['Falling in Fall: o pacote de figurinhas', 'Sports Sticker Pack em um chat', 'Falling in Fall: bom dia', 'Falling in Fall: melhoras', 'Falling in Fall: seletor de figurinhas', 'Sports Sticker Pack: o pacote de figurinhas'],
     },
   },
-  footer: 'Números conferidos com npm, GitHub, App Store Connect, Google Play e RuStore.',
+  footer: 'Números conferidos com npm, GitHub, App Store Connect, Google Play e RuStore. As visitas são contadas com o Yandex Metrica.',
 }
 
 export const hire: Hire = {

@@ -8,6 +8,7 @@ import { dict, links, contests, compact, type Lang } from '../data/content'
 import { hirePath } from '../data/hire'
 import { LANGS, LANG_INFO, DEFAULT_LANG, langPath, fullLang } from '../data/langs'
 import { THEME_INIT } from '../scripts/theme-init.mjs'
+import { METRIKA_INIT } from '../scripts/metrika.mjs'
 
 // `page` turns the layout into a secondary page: its own address, snippet and structured data.
 // Without it the layout renders the home page (a ProfilePage).
@@ -187,8 +188,14 @@ const jsonLdText = JSON.stringify(jsonLd).replace(/</g, '\\u003c')
     <meta name="twitter:image:alt" content={seo.ogAlt} />
 
     <script type="application/ld+json" set:html={jsonLdText} />
+    <!-- Yandex Metrica in production builds only; its hash is in the CSP (astro.config.mjs). -->
+    {import.meta.env.PROD && <script is:inline set:html={METRIKA_INIT} />}
   </head>
   <body>
     <slot />
+    <script>
+      import { initGoals } from '../scripts/goals'
+      initGoals()
+    </script>
   </body>
 </html>

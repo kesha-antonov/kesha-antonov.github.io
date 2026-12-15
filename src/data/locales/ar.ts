@@ -258,7 +258,7 @@ export const content: Dict = {
       stickers: ['Falling in Fall: مجموعة الملصقات', 'Sports Sticker Pack داخل محادثة', 'Falling in Fall: صباح الخير', 'Falling in Fall: تمنيات بالشفاء', 'Falling in Fall: اختيار الملصق', 'Sports Sticker Pack: مجموعة الملصقات'],
     },
   },
-  footer: 'الأرقام مدققة مع npm و GitHub و App Store Connect و Google Play و RuStore.',
+  footer: 'الأرقام مدققة مع npm و GitHub و App Store Connect و Google Play و RuStore. تُحتسب الزيارات باستخدام Yandex Metrica.',
 }
 
 export const hire: Hire = {

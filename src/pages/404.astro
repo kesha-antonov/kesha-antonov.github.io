@@ -6,6 +6,7 @@ import '@fontsource/balsamiq-sans/700.css'
 import '@fontsource/pangolin'
 import '../styles/global.css'
 import { THEME_INIT } from '../scripts/theme-init.mjs'
+import { METRIKA_INIT } from '../scripts/metrika.mjs'
 import { HIRE_PATH } from '../data/hire'
 ---
 <!doctype html>
@@ -20,6 +21,7 @@ import { HIRE_PATH } from '../data/hire'
     <meta name="theme-color" content="#14161b" media="(prefers-color-scheme: dark)" />
     <script is:inline set:html={THEME_INIT} />
     <meta name="color-scheme" content="light dark" />
+    {import.meta.env.PROD && <script is:inline set:html={METRIKA_INIT} />}
   </head>
   <body>
     <main class="page">

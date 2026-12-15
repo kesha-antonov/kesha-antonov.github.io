@@ -258,7 +258,7 @@ export const content: Dict = {
       stickers: ['Falling in Fall：整組貼圖', '聊天中的 Sports Sticker Pack', 'Falling in Fall：早安', 'Falling in Fall：早日康復', 'Falling in Fall：貼圖選擇器', 'Sports Sticker Pack：整組貼圖'],
     },
   },
-  footer: '數字皆與 npm、GitHub、App Store Connect、Google Play 和 RuStore 核對過。',
+  footer: '數字皆與 npm、GitHub、App Store Connect、Google Play 和 RuStore 核對過。訪問量由 Yandex Metrica 統計。',
 }
 
 export const hire: Hire = {
