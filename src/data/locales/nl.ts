@@ -5,7 +5,7 @@ import type { Hire } from '../hire'
 export const content: Dict = {
   // Search snippet: name first, then the proof numbers. {npm} is the live npm total.
   meta: {
-    title: 'Kesha Antonov - React Native lead engineer en open source maintainer',
+    title: 'Kesha Antonov - React Native lead engineer, open source',
     description: 'Kesha Antonov, React Native lead engineer. Maintainer van react-native-gifted-chat, {npm} npm-installaties van zijn libraries, 250K+ app-installaties.',
     ogAlt: 'Kesha Antonov: {npm} npm-installaties van zijn libraries, 250K+ installaties van apps die hij bouwde',
     author: 'Kesha Antonov',

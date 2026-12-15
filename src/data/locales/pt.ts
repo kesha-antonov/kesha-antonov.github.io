@@ -5,7 +5,7 @@ import type { Hire } from '../hire'
 export const content: Dict = {
   // Search snippet: name first, then the proof numbers. {npm} is the live npm total.
   meta: {
-    title: 'Kesha Antonov - Engenheiro líder de React Native e mantenedor open source',
+    title: 'Kesha Antonov - Engenheiro líder de React Native, open source',
     description: 'Kesha Antonov, engenheiro líder de React Native. Mantém o react-native-gifted-chat: {npm} instalações das suas bibliotecas no npm, 250 mil+ dos seus apps.',
     ogAlt: 'Kesha Antonov: {npm} instalações das suas bibliotecas no npm, 250 mil+ instalações dos apps que ele criou',
     author: 'Kesha Antonov',

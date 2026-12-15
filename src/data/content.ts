@@ -33,7 +33,7 @@ const en = {
   // Search snippet: name first, then the proof numbers. {npm} is the live npm total.
   // The description stays near 155 characters so the snippet is not cut.
   meta: {
-    title: 'Kesha Antonov - React Native lead engineer and open source maintainer',
+    title: 'Kesha Antonov - React Native lead engineer, open source',
     description: 'Kesha Antonov, React Native lead engineer. Maintainer of react-native-gifted-chat, {npm} npm installs of his libraries, 250K+ installs of apps he built.',
     ogAlt: 'Kesha Antonov: {npm} npm installs of his libraries, 250K+ installs of apps he built',
     author: 'Kesha Antonov',
@@ -293,7 +293,7 @@ export type Dict = typeof en
 
 const ru: Dict = {
   meta: {
-    title: 'Кеша Антонов - ведущий разработчик React Native и мейнтейнер open source',
+    title: 'Кеша Антонов - ведущий разработчик React Native, open source',
     description: 'Кеша Антонов, ведущий разработчик React Native. Мейнтейнер react-native-gifted-chat, {npm} установок библиотек в npm, 250 тыс.+ установок приложений.',
     ogAlt: 'Кеша Антонов: {npm} установок библиотек в npm, 250 тыс.+ установок приложений',
     author: 'Кеша Антонов',
