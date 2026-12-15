@@ -63,6 +63,37 @@ const PRIZES = contests.reduce((sum, c) => sum + c.prize, 0)
 const ordinal = (n: number) => `${n}${n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'rd' : 'th'}`
 
 // Short index in the llmstxt.org format: H1, blockquote summary, details, H2 link lists, "Optional" last.
+// Docs sites of the libraries, served under this domain from their own repos. Each has its own
+// llms.txt. Page paths as the sites build them; check them against the repos' website/docs.
+const DOCS: { name: string; path: string; about: string; pages: [string, string][] }[] = [
+  {
+    name: 'React Native Chat', path: '/react-native-chat', about: 'chat UI for React Native and Web, successor to Gifted Chat',
+    pages: [['Installation', 'installation'], ['Usage', 'usage'], ['Props reference', 'props'], ['Guides', 'guides'], ['Streaming AI messages', 'streaming-ai-messages'], ['Migrating from Gifted Chat', 'migration']],
+  },
+  {
+    name: 'React Native Zoom Reanimated', path: '/react-native-zoom-reanimated', about: 'pinch, pan and double-tap zoom',
+    pages: [['Installation', 'installation'], ['Usage', 'usage'], ['API', 'api'], ['Gesture API', 'gesture-api']],
+  },
+  {
+    name: 'React Native Background Downloader', path: '/react-native-background-downloader', about: 'download and upload large files on iOS and Android, also in the background',
+    pages: [['Installation', 'installation'], ['Usage', 'usage'], ['API', 'api'], ['Configuration', 'configuration'], ['Migration', 'migration']],
+  },
+  {
+    name: 'React Native ActionCable', path: '/react-native-action-cable', about: 'Rails ActionCable client for React Native',
+    pages: [['Installation', 'installation'], ['Quick start', 'quick-start'], ['API', 'api'], ['Advanced', 'advanced']],
+  },
+  {
+    name: 'React Native Cloud Sync', path: '/react-native-cloud-sync', about: 'iCloud key-value store, CloudKit, iCloud Drive and Google Drive behind one API',
+    pages: [['Installation', 'installation'], ['Choosing a provider', 'choosing-a-provider'], ['Store', 'store'], ['API', 'api']],
+  },
+]
+
+const docsList = (b: string) => DOCS.map((d) => [
+  `- [${d.name} docs](${b}${d.path}): ${d.about}`,
+  `  - [llms.txt](${b}${d.path}/llms.txt): the library in brief, for language models`,
+  ...d.pages.map(([title, page]) => `  - [${title}](${b}${d.path}/${page})`),
+].join('\n')).join('\n')
+
 export function llmsIndex(site?: URL): string {
   const b = base(site)
   const asOf = stats.updatedAt
@@ -89,13 +120,17 @@ The site has two pages, the portfolio and a page about hiring him, each in 17 la
 
 - [Portfolio, English](${b}/): case studies, client work, own products, open source, contests, contact
 - [Portfolio, Russian](${b}/ru): the same page in Russian
-- [Hire a React Native developer and lead engineer](${b}/react-native-developer): what Kesha takes on, the ways to work with him, questions and answers
+- [Hire a React Native developer](${b}/react-native-developer): what Kesha takes on, the ways to work with him, questions and answers
 - [Fact sheet, English](${b}/llms-full.txt): every verified fact with its source and date, in Markdown
 - [Page as Markdown, English](${b}/index.md): the same fact sheet at the page's Markdown address
 
 ## Open source
 
 ${lib}
+
+## Library docs
+
+${docsList(b)}
 
 ## Contact
 
