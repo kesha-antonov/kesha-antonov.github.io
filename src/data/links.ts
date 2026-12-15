@@ -36,7 +36,7 @@ export const apps = {
   talkinpairs: {
     appStore: 'https://apps.apple.com/app/talk-in-pairs-speaking-club/id6846454037',
     googlePlay: 'https://play.google.com/store/apps/details?id=app.talkinpairs',
-    telegram: 'https://t.me/talkinpairs_bot',
+    telegram: 'https://t.me/talkinpairs_bot?startapp',
   },
   stickers: [
     { name: 'Falling in Fall', appStore: 'https://apps.apple.com/app/id1281236955' },
