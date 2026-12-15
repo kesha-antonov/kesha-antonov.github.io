@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "packages": {
     "gifted-chat": {
       "npm": "react-native-gifted-chat",
@@ -212,7 +212,7 @@
         "month": "2026-11",
         "value": 42746
       },
-      "stars": 106
+      "stars": 107
     },
     "zoom-reanimated": {
       "npm": "react-native-zoom-reanimated",
