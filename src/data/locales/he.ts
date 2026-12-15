@@ -5,8 +5,8 @@ import type { Hire } from '../hire'
 export const content: Dict = {
   // Search snippet: name first, then the proof numbers. {npm} is the live npm total.
   meta: {
-    title: 'Kesha Antonov - מפתח React Native מוביל, פרילנסר ומנהל מוצר',
-    description: 'Kesha Antonov, מפתח React Native מוביל. פיתוח אפליקציות React Native כפרילנסר או במשרה חלקית. מתחזק של react-native-gifted-chat, {npm} התקנות ב-npm.',
+    title: 'Kesha Antonov - מפתח React Native מוביל ומתחזק קוד פתוח',
+    description: 'Kesha Antonov, מפתח React Native מוביל. מתחזק של react-native-gifted-chat, {npm} התקנות של הספריות שלו ב-npm, יותר מ-250K התקנות של אפליקציות שבנה.',
     ogAlt: 'Kesha Antonov: {npm} התקנות של הספריות שלו ב-npm, יותר מ-250K התקנות של אפליקציות שבנה',
     author: 'Kesha Antonov',
     jobTitle: 'מפתח React Native מוביל, מנהל מוצר, מייסד',
@@ -263,7 +263,7 @@ export const content: Dict = {
 
 export const hire: Hire = {
   meta: {
-    title: 'מפתח React Native מוביל או פרילנסר לפרויקט - Kesha Antonov',
+    title: 'שכרו מפתח React Native - Kesha Antonov',
     description:
       'פיתוח אפליקציות React Native עם Kesha Antonov: מפתח מוביל, במשרה חלקית או כפרילנסר. מתחזק של react-native-gifted-chat, {npm} התקנות ב-npm.',
   },

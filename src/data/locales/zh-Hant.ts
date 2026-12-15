@@ -5,7 +5,7 @@ import type { Hire } from '../hire'
 export const content: Dict = {
   // Search snippet: name first, then the proof numbers. {npm} is the live npm total.
   meta: {
-    title: 'Kesha Antonov - React Native 工程師',
+    title: 'Kesha Antonov - React Native 技術主管與開源維護者',
     description: 'Kesha Antonov，React Native 技術主管。react-native-gifted-chat 維護者，安裝 {npm} 次。',
     ogAlt: 'Kesha Antonov：他的函式庫在 npm 安裝 {npm} 次，他開發的 App 安裝 25萬+ 次',
     author: 'Kesha Antonov',
@@ -263,7 +263,7 @@ export const content: Dict = {
 
 export const hire: Hire = {
   meta: {
-    title: 'React Native 接案 - Kesha Antonov',
+    title: '聘請 React Native 開發者 - Kesha Antonov',
     description:
       'React Native 接案工程師 Kesha Antonov。react-native-gifted-chat 維護者，安裝 {npm} 次。',
   },
