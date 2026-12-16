@@ -134,6 +134,8 @@ export const content: Dict = {
       diary: { name: '成就日誌', tag: '紙本目標手帳，2017', body: '與設計師合作完成，印了六種封面顏色，並準備了 Boomstarter 募資活動。', stats: [] },
       talkinpairs: { name: 'Talk In Pairs', tag: '實體見面的全球口語俱樂部', body: '大家在咖啡廳見面，兩人一組聊天：4 分鐘，鈴聲一響，換一位夥伴。整晚由 App 主持：配對、計時和話題。talkinpairs.app', stats: [] },
       nanogym: { name: '1dbgym', tag: '在家用一支啞鈴做肌力訓練', body: '為一支可調式啞鈴設計的訓練計畫。記錄次數，App 會算出下次訓練的重量。可在 Telegram 與網頁上使用。1dbgym.com', stats: [] },
+      fold: { name: 'Fold', tag: 'MacBook 闔蓋動畫', body: '闔上蓋子時，桌面留在原處，螢幕從它中間掃過。動畫跟隨鉸鏈的真實角度：停在一半，摺疊也停在一半。mac-duo.app', stats: [] },
+      wakeranger: { name: 'WakeRanger', tag: '讓 Mac 保持喚醒，並確認這一點', body: '依設定時間、在 App 或下載執行期間，或依規則讓 Mac 保持喚醒。接著向 macOS 確認確實生效，所以夜裡留著的 AI 代理到早上還在工作。wakeranger.app', stats: [] },
       stickers: { name: 'iMessage 貼圖', tag: 'Falling in Fall, Sports Sticker Pack', body: '兩組貼圖包，至今每個月仍有人下載。', stats: [['3200', '下載']] },
     },
   },

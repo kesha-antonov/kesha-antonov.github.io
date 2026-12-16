@@ -134,6 +134,8 @@ export const content: Dict = {
       diary: { name: 'Præstationsdagbog', tag: 'Trykt målplanlægger, 2017', body: 'Lavede den sammen med en designer, fik den trykt i seks omslagsfarver og forberedte en Boomstarter-kampagne.', stats: [] },
       talkinpairs: { name: 'Talk In Pairs', tag: 'Global samtaleklub, der mødes ansigt til ansigt', body: 'Folk mødes på en café og taler i par: 4 minutter, en klokke, en ny partner. Appen styrer aftenen: par, timer og spørgsmål. talkinpairs.app', stats: [] },
       nanogym: { name: '1dbgym', tag: 'Styrketræning hjemme med én håndvægt', body: 'En træningsplan til én justerbar håndvægt. Du logger dine gentagelser, og appen regner vægten ud til næste træning. I Telegram og på nettet. 1dbgym.com', stats: [] },
+      fold: { name: 'Fold', tag: 'Låg-animation til MacBook', body: 'Du lukker låget, og skrivebordet bliver, hvor det var, mens skærmen glider ned gennem det. Den følger hængslets rigtige vinkel: stop halvvejs, og foldningen stopper halvvejs. mac-duo.app', stats: [] },
+      wakeranger: { name: 'WakeRanger', tag: 'Holder Mac\'en vågen og tjekker det', body: 'Holder Mac\'en vågen i en fast tid, mens en app eller en download kører, eller efter regler. Bagefter tjekker den med macOS, at det virker, så en AI-agent, der kører om natten, stadig arbejder om morgenen. wakeranger.app', stats: [] },
       stickers: { name: 'iMessage-klistermærker', tag: 'Falling in Fall, Sports Sticker Pack', body: 'To klistermærkepakker, som stadig bliver hentet hver måned.', stats: [['3.2 t.', 'downloads']] },
     },
   },

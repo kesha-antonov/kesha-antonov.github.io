@@ -313,6 +313,8 @@ GitHub Sponsors: ${links.sponsor}. Paid sponsors as of ${asOf}: ${stats.sponsors
 - Achievement Diary (2017): printed goal planner. Made it together with a designer, printed it in six cover colors, prepared a Boomstarter crowdfunding campaign.
 - Talk In Pairs (talkinpairs.app): his own product, a global speaking club that meets in person. People meet at a cafe and talk in pairs, 4 minutes each, then a new partner; the app runs the evening with pairs, a timer and questions.
 - 1dbgym (1dbgym.com): strength training at home with one adjustable dumbbell. The user logs reps and the app works out the weight for the next workout. In Telegram and on the web.
+- Fold (mac-duo.app): a macOS menu bar app. Close the MacBook lid and the desktop stays where it was while the screen sweeps down through it, driven by the real hinge angle.
+- WakeRanger (wakeranger.app): keeps a Mac awake for a set time, while an app or download runs, or by rules, and reads back from macOS that it really holds. Has a command line tool for scripts and AI agents.
 - iMessage sticker packs Falling in Fall and Sports Sticker Pack: 3.2K downloads. App Store: ${apps.stickers.map((x) => `${x.name} ${x.appStore}`).join(', ')}
 
 ## Telegram developer contests
@@ -487,6 +489,8 @@ GitHub Sponsors: ${links.sponsor}. Платных спонсоров на ${asOf
 - Ежедневник достижений (2017): бумажный планер для целей. Сделал вместе с дизайнером, напечатал в шести цветах обложки, подготовил краудфандинг на Boomstarter.
 - Пара поболтать (talkinpairs.app): его продукт, разговорный клуб по всему миру, вживую. Люди встречаются в кафе и говорят в парах по 4 минуты, потом новый собеседник; вечер ведёт приложение: пары, таймер и вопросы.
 - 1dbgym (1dbgym.com): силовые тренировки дома с одной разборной гантелью. Пользователь записывает повторы, а приложение считает вес на следующую тренировку. В Telegram и в браузере.
+- Fold (mac-duo.app): приложение для macOS. Закрываете крышку MacBook, а рабочий стол остаётся на месте, и экран проходит сквозь него; анимация идёт за настоящим углом шарнира.
+- WakeRanger (wakeranger.app): не даёт Mac уснуть заданное время, пока работает приложение или загрузка, или по правилам, и сверяется с macOS, что сон действительно запрещён. Есть инструмент командной строки для скриптов и AI-агентов.
 - Стикерпаки для iMessage Falling in Fall и Sports Sticker Pack: 3.2 тыс. загрузок. App Store: ${apps.stickers.map((x) => `${x.name} ${x.appStore}`).join(', ')}
 
 ## Конкурсы Telegram для разработчиков

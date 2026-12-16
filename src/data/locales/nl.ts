@@ -134,6 +134,8 @@ export const content: Dict = {
       diary: { name: 'Prestatiedagboek', tag: 'Gedrukte doelenplanner, 2017', body: 'Gemaakt met een designer, gedrukt in zes omslagkleuren, en een Boomstarter-campagne voorbereid.', stats: [] },
       talkinpairs: { name: 'Talk In Pairs', tag: 'Wereldwijde spreekclub die live samenkomt', body: 'Mensen ontmoeten elkaar in een café en praten in tweetallen: 4 minuten, een bel, een nieuwe partner. De app leidt de avond: paren, timer en vragen. talkinpairs.app', stats: [] },
       nanogym: { name: '1dbgym', tag: 'Krachttraining thuis met één dumbbell', body: 'Een trainingsschema voor één verstelbare dumbbell. Je noteert je herhalingen en de app rekent het gewicht voor de volgende training uit. In Telegram en op het web. 1dbgym.com', stats: [] },
+      fold: { name: 'Fold', tag: 'Klapanimatie voor het MacBook-deksel', body: 'Je klapt het deksel dicht en het bureaublad blijft waar het was, terwijl het scherm erdoorheen zakt. Het volgt de echte hoek van het scharnier: stop halverwege en de vouw stopt halverwege. mac-duo.app', stats: [] },
+      wakeranger: { name: 'WakeRanger', tag: 'Houdt de Mac wakker, en controleert dat', body: 'Houdt de Mac wakker voor een vaste tijd, zolang een app of download loopt, of volgens regels. Daarna checkt het bij macOS of dat echt lukt, zodat een AI-agent die \'s nachts draait \'s ochtends nog werkt. wakeranger.app', stats: [] },
       stickers: { name: 'iMessage-stickers', tag: 'Falling in Fall, Sports Sticker Pack', body: 'Twee stickerpakketten, nog elke maand gedownload.', stats: [['3.2K', 'downloads']] },
     },
   },

@@ -134,6 +134,8 @@ export const content: Dict = {
       diary: { name: 'Diario de logros', tag: 'Agenda de objetivos en papel, 2017', body: 'La hice con un diseñador, la imprimí con tapas de seis colores y preparé una campaña en Boomstarter.', stats: [] },
       talkinpairs: { name: 'Talk In Pairs', tag: 'Club de conversación global, en persona', body: 'La gente se reúne en un café y habla en parejas: 4 minutos, una campana, un nuevo compañero. La app dirige la velada: parejas, temporizador y preguntas. talkinpairs.app', stats: [] },
       nanogym: { name: '1dbgym', tag: 'Fuerza en casa con una sola mancuerna', body: 'Un plan de entrenamiento para una mancuerna ajustable. Anotas tus repeticiones y la app calcula el peso para el siguiente entrenamiento. En Telegram y en la web. 1dbgym.com', stats: [] },
+      fold: { name: 'Fold', tag: 'Animación de la tapa del MacBook', body: 'Cierras la tapa y el escritorio se queda donde estaba, mientras la pantalla baja a través de él. Sigue el ángulo real de la bisagra: si paras a mitad, el pliegue también para. mac-duo.app', stats: [] },
+      wakeranger: { name: 'WakeRanger', tag: 'Mantiene el Mac despierto y lo comprueba', body: 'Mantiene el Mac despierto un tiempo fijo, mientras corre una app o una descarga, o según reglas. Luego lo confirma con macOS, así un agente de IA que dejas por la noche sigue trabajando por la mañana. wakeranger.app', stats: [] },
       stickers: { name: 'Stickers para iMessage', tag: 'Falling in Fall, Sports Sticker Pack', body: 'Dos packs de stickers que se siguen descargando cada mes.', stats: [['3.2 mil', 'descargas']] },
     },
   },

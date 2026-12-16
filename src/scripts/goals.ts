@@ -26,7 +26,7 @@ const STORES: Record<string, string> = {
   'www.rustore.ru': 'rustore',
 }
 // Sites of his own projects, besides the store listings.
-const PROJECT_SITES = new Set(['getcryptoc.app', 'progulka-v-temnote.ru'])
+const PROJECT_SITES = new Set(['getcryptoc.app', 'progulka-v-temnote.ru', 'mac-duo.app', 'wakeranger.app'])
 const host = (href: string) => new URL(href).hostname
 
 // The goal a link stands for, or null for a link that is not one.

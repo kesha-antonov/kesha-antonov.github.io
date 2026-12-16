@@ -134,6 +134,8 @@ export const content: Dict = {
       diary: { name: '達成ダイアリー', tag: '紙の目標プランナー、2017年', body: 'デザイナーと一緒に作り、6色の表紙で印刷し、Boomstarterのキャンペーンを準備しました。', stats: [] },
       talkinpairs: { name: 'Talk In Pairs', tag: '対面で集まるグローバルなスピーキングクラブ', body: 'カフェに集まり、ペアで話します。4分ごとにベルが鳴り、相手が替わります。進行はアプリが担当：ペア決め、タイマー、質問。talkinpairs.app', stats: [] },
       nanogym: { name: '1dbgym', tag: 'ダンベル1つで自宅筋トレ', body: '可変式ダンベル1つのためのトレーニングプラン。回数を記録すると、次回の重さをアプリが計算します。Telegramとウェブで使えます。1dbgym.com', stats: [] },
+      fold: { name: 'Fold', tag: 'MacBookの蓋を閉じるアニメーション', body: '蓋を閉じてもデスクトップはその場に残り、画面がその中を通って下りていきます。ヒンジの実際の角度に追従するので、途中で止めれば折りたたみも途中で止まります。mac-duo.app', stats: [] },
+      wakeranger: { name: 'WakeRanger', tag: 'Macのスリープを防ぎ、それを確認する', body: '決めた時間、アプリやダウンロードが動いている間、またはルールに従ってMacを起こしたままにします。そのうえでmacOSに本当に効いているかを確認するので、夜に任せたAIエージェントも朝まで動き続けます。wakeranger.app', stats: [] },
       stickers: { name: 'iMessageステッカー', tag: 'Falling in Fall, Sports Sticker Pack', body: '2つのステッカーパック。今も毎月ダウンロードされています。', stats: [['3200', 'ダウンロード']] },
     },
   },

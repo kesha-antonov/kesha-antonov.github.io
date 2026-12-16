@@ -134,6 +134,8 @@ export const content: Dict = {
       diary: { name: "Başarı Günlüğü", tag: "Basılı hedef ajandası, 2017", body: "Bir tasarımcıyla birlikte hazırladım, altı kapak renginde bastırdım ve bir Boomstarter kampanyası hazırladım.", stats: [] },
       talkinpairs: { name: "Talk In Pairs", tag: "Yüz yüze buluşan küresel konuşma kulübü", body: "İnsanlar bir kafede buluşup çiftler halinde konuşur: 4 dakika, bir zil, yeni bir partner. Akşamı uygulama yönetir: eşleşmeler, zamanlayıcı ve sorular. talkinpairs.app", stats: [] },
       nanogym: { name: "1dbgym", tag: "Evde tek dambılla kuvvet antrenmanı", body: "Tek bir ayarlanabilir dambıl için antrenman planı. Tekrarlarını girersin, uygulama bir sonraki antrenmanın ağırlığını hesaplar. Telegram'da ve web'de. 1dbgym.com", stats: [] },
+      fold: { name: "Fold", tag: "MacBook kapağı için katlanma animasyonu", body: "Kapağı kapatırsınız, masaüstü yerinde kalır ve ekran onun içinden geçerek iner. Menteşenin gerçek açısını izler: yarıda durursanız katlanma da yarıda durur. mac-duo.app", stats: [] },
+      wakeranger: { name: "WakeRanger", tag: "Mac'i uyanık tutar ve bunu doğrular", body: "Mac'i belirli bir süre, bir uygulama ya da indirme sürdükçe veya kurallara göre uyanık tutar. Sonra bunu macOS'a sorarak doğrular; gece bırakılan bir yapay zeka ajanı sabah hâlâ çalışıyor olur. wakeranger.app", stats: [] },
       stickers: { name: "iMessage çıkartmaları", tag: "Falling in Fall, Sports Sticker Pack", body: "İki çıkartma paketi, hala her ay indiriliyor.", stats: [["3.2 B", "indirme"]] },
     },
   },

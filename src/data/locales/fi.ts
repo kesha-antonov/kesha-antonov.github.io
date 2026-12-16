@@ -134,6 +134,8 @@ export const content: Dict = {
       diary: { name: 'Saavutuspäiväkirja', tag: 'Painettu tavoitekalenteri, 2017', body: 'Tein sen suunnittelijan kanssa, painatin kuudella eri kansivärillä ja valmistelin Boomstarter-kampanjan.', stats: [] },
       talkinpairs: { name: 'Talk In Pairs', tag: 'Maailmanlaajuinen keskusteluklubi, joka tapaa kasvokkain', body: 'Ihmiset tapaavat kahvilassa ja juttelevat pareittain: 4 minuuttia, kello soi, uusi pari. Illan vetää sovellus: parit, ajastin ja kysymykset. talkinpairs.app', stats: [] },
       nanogym: { name: '1dbgym', tag: 'Voimaharjoittelua kotona yhdellä käsipainolla', body: 'Treeniohjelma yhdelle säädettävälle käsipainolle. Kirjaat toistot, ja sovellus laskee painon seuraavaan treeniin. Telegramissa ja verkossa. 1dbgym.com', stats: [] },
+      fold: { name: 'Fold', tag: 'MacBookin kannen sulkuanimaatio', body: 'Suljet kannen, ja työpöytä jää paikalleen, kun näyttö laskeutuu sen läpi. Animaatio seuraa saranan todellista kulmaa: pysähdy puolivälissä, ja se pysähtyy puoliväliin. mac-duo.app', stats: [] },
+      wakeranger: { name: 'WakeRanger', tag: 'Pitää Macin hereillä ja tarkistaa sen', body: 'Pitää Macin hereillä tietyn ajan, niin kauan kuin sovellus tai lataus on käynnissä, tai sääntöjen mukaan. Sitten se tarkistaa macOS:ltä, että se todella pitää, joten yöksi jätetty tekoälyagentti tekee yhä töitä aamulla. wakeranger.app', stats: [] },
       stickers: { name: 'iMessage-tarrat', tag: 'Falling in Fall, Sports Sticker Pack', body: 'Kaksi tarrapakettia, joita ladataan yhä joka kuukausi.', stats: [['3.2 t.', 'latausta']] },
     },
   },

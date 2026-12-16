@@ -134,6 +134,8 @@ export const content: Dict = {
       diary: { name: '성취 다이어리', tag: '종이 목표 플래너, 2017년', body: '디자이너와 함께 만들어 여섯 가지 표지 색으로 인쇄했고, Boomstarter 캠페인을 준비했습니다.', stats: [] },
       talkinpairs: { name: 'Talk In Pairs', tag: '오프라인으로 만나는 글로벌 스피킹 클럽', body: '카페에서 만나 둘씩 대화합니다. 4분이 지나면 벨이 울리고 새 상대와 이야기합니다. 진행은 앱이 맡습니다: 짝 배정, 타이머, 질문. talkinpairs.app', stats: [] },
       nanogym: { name: '1dbgym', tag: '덤벨 하나로 하는 홈 근력 운동', body: '조절식 덤벨 하나를 위한 운동 계획입니다. 반복 횟수를 기록하면 앱이 다음 운동의 무게를 계산합니다. Telegram과 웹에서 사용할 수 있습니다. 1dbgym.com', stats: [] },
+      fold: { name: 'Fold', tag: 'MacBook 덮개 접힘 애니메이션', body: '덮개를 닫아도 데스크톱은 그 자리에 남고, 화면이 그 사이를 지나 내려갑니다. 실제 힌지 각도를 따라가므로 중간에 멈추면 접힘도 중간에 멈춥니다. mac-duo.app', stats: [] },
+      wakeranger: { name: 'WakeRanger', tag: 'Mac이 잠들지 않게 하고, 그걸 확인합니다', body: '정한 시간 동안, 앱이나 다운로드가 실행되는 동안, 또는 규칙에 따라 Mac을 깨어 있게 합니다. 그리고 macOS에 실제로 적용됐는지 확인하므로, 밤새 맡겨 둔 AI 에이전트가 아침에도 일하고 있습니다. wakeranger.app', stats: [] },
       stickers: { name: 'iMessage 스티커', tag: 'Falling in Fall, Sports Sticker Pack', body: '스티커 팩 두 개. 지금도 매달 다운로드됩니다.', stats: [['3200', '다운로드']] },
     },
   },
