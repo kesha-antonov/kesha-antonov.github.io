@@ -4,13 +4,13 @@
     "gifted-chat": {
       "npm": "react-native-gifted-chat",
       "repo": "FaridSafi/react-native-gifted-chat",
-      "allTime": 16362766,
+      "allTime": 16380622,
       "lastMonth": 427629,
       "peakMonth": {
         "month": "2026-01",
         "value": 525460
       },
-      "sinceMaintenance": 8713274,
+      "sinceMaintenance": 8731130,
       "series": [
         [
           "2023-01",
@@ -206,7 +206,7 @@
     "react-native-chat": {
       "npm": "@kesha-antonov/react-native-chat",
       "repo": "kesha-antonov/react-native-chat",
-      "allTime": 127468,
+      "allTime": 129347,
       "lastMonth": 45138,
       "peakMonth": {
         "month": "2026-11",
@@ -217,7 +217,7 @@
     "zoom-reanimated": {
       "npm": "react-native-zoom-reanimated",
       "repo": "kesha-antonov/react-native-zoom-reanimated",
-      "allTime": 2525947,
+      "allTime": 2538051,
       "lastMonth": 283227,
       "peakMonth": {
         "month": "2026-11",
@@ -228,7 +228,7 @@
     "background-downloader": {
       "npm": "@kesha-antonov/react-native-background-downloader",
       "repo": "kesha-antonov/react-native-background-downloader",
-      "allTime": 1637319,
+      "allTime": 1644789,
       "lastMonth": 148549,
       "peakMonth": {
         "month": "2026-11",
@@ -239,7 +239,7 @@
     "action-cable": {
       "npm": "@kesha-antonov/react-native-action-cable",
       "repo": "kesha-antonov/react-native-action-cable",
-      "allTime": 698369,
+      "allTime": 699115,
       "lastMonth": 26617,
       "peakMonth": {
         "month": "2024-11",
@@ -250,7 +250,7 @@
     "cloud-sync": {
       "npm": "react-native-cloud-sync",
       "repo": "kesha-antonov/react-native-cloud-sync",
-      "allTime": 2909,
+      "allTime": 2977,
       "lastMonth": 1187,
       "peakMonth": {
         "month": "2026-11",
@@ -287,7 +287,7 @@
     "releases": 72
   },
   "totals": {
-    "allTime": 21354778,
+    "allTime": 21394901,
     "lastMonth": 932347
   }
 }
