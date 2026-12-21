@@ -578,3 +578,8 @@ export const dict = Object.fromEntries(LANGS.map((l) => [l, deepGroup(written[l]
 // Verified by hand on 09.11.2026: App Store, Google Play and RuStore across Magisteria, CryptoC, SportSoul and sticker packs.
 export const APPS_INSTALLS = 250000
 export const CONTEST_WINS = 3
+
+// Products kept in the data but not shown on the site yet. Remove a key to show it again.
+export const HIDDEN_PRODUCTS: ReadonlySet<string> = new Set(['fold', 'wakeranger'])
+// Their site domains, so the fact sheets drop the matching lines too.
+export const HIDDEN_PRODUCT_SITES: Record<string, string> = { fold: 'mac-duo.app', wakeranger: 'wakeranger.app' }

@@ -3,7 +3,7 @@
 // Built from content.ts and stats.json at build time, so the numbers match the pages.
 // Numbers are written without thousands separators so they quote cleanly.
 import stats from './stats.json'
-import { dict, links, apps, contests, upstream, APPS_INSTALLS, CONTEST_WINS } from './content'
+import { dict, links, apps, contests, upstream, APPS_INSTALLS, CONTEST_WINS, HIDDEN_PRODUCTS, HIDDEN_PRODUCT_SITES } from './content'
 import type { FullLang as Lang } from './langs'
 
 const DEFAULT_SITE = 'https://kesha-antonov.com'
@@ -156,8 +156,12 @@ ${contests.map((c) => `- [${CONTEST_NAMES[c.key]}](${c.url}): ${ordinal(c.place)
 `
 }
 
+// Drops the list lines of products hidden on the site.
+const hiddenSites = [...HIDDEN_PRODUCTS].map((k) => HIDDEN_PRODUCT_SITES[k]).filter(Boolean)
+const withoutHidden = (text: string) => text.split('\n').filter((line) => !(line.startsWith('- ') && hiddenSites.some((d) => line.includes(`(${d})`)))).join('\n')
+
 export function llmsFull(lang: Lang, site?: URL): string {
-  return lang === 'ru' ? fullRu(base(site)) : fullEn(base(site))
+  return withoutHidden(lang === 'ru' ? fullRu(base(site)) : fullEn(base(site)))
 }
 
 function libTable(lang: Lang): string {
