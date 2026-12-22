@@ -41,9 +41,9 @@ const stepMarks = ['08.2024', '26', '0', fmt(series[peak]?.[1])]
 const libOrder = ['gifted-chat', 'react-native-chat', 'zoom-reanimated', 'background-downloader', 'action-cable', 'cloud-sync'] as const
 const updated = stats.updatedAt.split('-').reverse().join('.')
 const L = t.ui
-const allProductKeys = ['talkinpairs', 'ssoul', 'nanogym', 'fold', 'wakeranger', 'diary', 'stickers'] as const
+const allProductKeys = ['talkinpairs', 'nanogym', 'fold', 'wakeranger', 'diary', 'stickers'] as const
 const productKeys = allProductKeys.filter((k) => !HIDDEN_PRODUCTS.has(k))
-const PRODUCT_LOGOS: Partial<Record<(typeof allProductKeys)[number], string>> = { talkinpairs: '/logos/talkinpairs.svg', ssoul: '/icons/ssoul.png', nanogym: '/logos/1dbgym.svg', fold: '/icons/fold.webp', wakeranger: '/icons/wakeranger.webp' }
+const PRODUCT_LOGOS: Partial<Record<(typeof allProductKeys)[number], string>> = { talkinpairs: '/logos/talkinpairs.svg', nanogym: '/logos/1dbgym.svg', fold: '/icons/fold.webp', wakeranger: '/icons/wakeranger.webp' }
 const medalFill = ['var(--sky)', 'var(--sand)', 'var(--sea)']
 // Clear-line icons for the library rows.
 const COL_ICONS = [`<rect x="8" y="12" width="48" height="44" rx="5" fill="var(--white)" stroke="var(--ink)" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" /><path d="M8 26V17a5 5 0 0 1 5-5h38a5 5 0 0 1 5 5v9z" fill="var(--red)" stroke="var(--ink)" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" /><path d="M20 6v12M44 6v12" fill="none" stroke="var(--ink)" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" /><path d="M20 38h8M36 38h8M20 47h8" fill="none" stroke="var(--ink)" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />`, `<path d="M8 40v10a4 4 0 0 0 4 4h40a4 4 0 0 0 4-4V40" fill="var(--sea)" stroke="var(--ink)" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" /><path d="M32 8v32M20 28l12 12 12-12" fill="none" stroke="var(--ink)" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />`, `<path d="M32 6l7.6 16.2 17.4 2.2-12.8 12 3.3 17.3L32 45.2l-15.5 8.5 3.3-17.3L7 24.4l17.4-2.2z" fill="var(--sand)" stroke="var(--ink)" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />`]
@@ -67,6 +67,12 @@ const MAGISTERIA_ICONS = [
   `<path d="M40 6c2 10 6 14 16 16-10 2-14 6-16 16-2-10-6-14-16-16 10-2 14-6 16-16z" fill="var(--sand)" ${K} /><path d="M16 40c1 5 3 7 8 8-5 1-7 3-8 8-1-5-3-7-8-8 5-1 7-3 8-8z" fill="var(--white)" ${K} /><path d="M6 28h10M30 50h20M36 58h12" fill="none" ${K} />`,
   `<rect x="6" y="6" width="38" height="38" rx="10" fill="var(--sky)" ${K} /><path d="M16 16h18M16 25h12" fill="none" ${K} /><path d="M50 49l8 8-4 4-8-8z" fill="var(--red)" ${K} /><circle cx="40" cy="40" r="12" fill="var(--white)" ${K} /><path d="M35 36a6 6 0 0 1 6-2" fill="none" ${K} />`,
   `<rect x="5" y="44" width="54" height="14" rx="2" fill="var(--sand)" ${K} /><path d="M13 44v6M21 44v4M29 44v6M37 44v4M45 44v6M53 44v4" fill="none" ${K} /><path d="M12 30L37 5l6 6-25 25z" fill="var(--red)" ${K} /><path d="M7 41l5-11 6 6z" fill="var(--white)" ${K} /><path d="M32 10l6 6" fill="none" ${K} />`,
+]
+const SSOUL_ICONS = [
+  `<circle cx="24" cy="26" r="15" fill="var(--red)" fill-opacity="0.85" ${K} /><circle cx="40" cy="26" r="15" fill="var(--sky)" fill-opacity="0.85" ${K} /><circle cx="32" cy="40" r="15" fill="var(--sand)" fill-opacity="0.85" ${K} />`,
+  `<path d="M8 10h34a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H22l-10 9v-9H8a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4z" fill="var(--white)" ${K} /><path d="M30 14l-8 12h8l-4 10 12-14h-8l4-8z" fill="var(--sand)" ${K} /><path d="M50 22h6a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4h-4v8l-9-8H32a4 4 0 0 1-4-4v-4" fill="var(--sky)" ${K} />`,
+  `<path d="M32 54S8 40 8 24a12 12 0 0 1 24-4 12 12 0 0 1 24 4c0 16-24 30-24 30z" fill="var(--red)" ${K} /><path d="M20 24a6 6 0 0 1 6-6" fill="none" stroke="var(--white)" stroke-width="3" stroke-linecap="round" />`,
+  `<path d="M6 14l16-6 20 6 16-6v42l-16 6-20-6-16 6z" fill="var(--sea)" ${K} /><path d="M22 8v42M42 14v42" fill="none" ${K} /><path d="M32 40s-9-9-9-15a9 9 0 0 1 18 0c0 6-9 15-9 15z" fill="var(--red)" ${K} /><circle cx="32" cy="25" r="3" fill="var(--white)" ${K} />`,
 ]
 const CRYPTOC_ICONS = [
   `<rect x="6" y="8" width="24" height="24" rx="6" fill="var(--sand)" ${K} /><rect x="34" y="8" width="24" height="24" rx="6" fill="var(--sky)" ${K} /><rect x="6" y="36" width="52" height="20" rx="6" fill="var(--white)" ${K} /><path d="M12 50l8-6 6 3 10-8 8 4 8-5" fill="none" ${K} />`,
@@ -118,6 +124,8 @@ const SHOTS = {
   magisteria: shot('magisteria', t.work.magisteria.name, [1, 4, 5, 3, 7, 8, 9, 2, 6], t.ui.shots.magisteria),
   // CryptoC has Russian and English store screens; every other language shows the English ones.
   cryptoc: shot(`cryptoc-${ru ? 'ru' : 'en'}`, 'CryptoC', [1, 2, 3, 4, 6, 5], t.ui.shots.cryptoc),
+  sportsoul: shot('sportsoul', 'SportSoul', [1, 2, 3, 4], t.ui.shots.sportsoul),
+  stickers: t.ui.shots.stickers.map((alt, i) => ({ src: `/products/stickers-${i + 1}.webp`, alt })),
 }
 
 ---
@@ -238,34 +246,38 @@ const SHOTS = {
 
   <section id="products" class="chapter">
     <h2 style={fitWords(t.products.title)}>{t.products.title}</h2>
-    <div class="tier">
-      {(['cryptoc'] as const).map((k) => {
+    <div class="tier products-main">
+      {(['cryptoc', 'ssoul'] as const).map((k, i) => {
         const p = t.products.items[k]
         return (
-          <article class="panel white product">
-            <Shots small items={SHOTS.cryptoc} width={400} height={870} label={`${p.name}: ${t.ui.appScreens}`} prev={t.ui.prevScreen} next={t.ui.nextScreen} />
+          <article class={`panel ${i ? 'sea' : 'white'} product`}>
+            <Shots small items={k === 'cryptoc' ? SHOTS.cryptoc : SHOTS.sportsoul} width={400} height={k === 'cryptoc' ? 870 : 711} label={`${p.name}: ${t.ui.appScreens}`} prev={t.ui.prevScreen} next={t.ui.nextScreen} />
             <div class="app-head">
               <img src={`/icons/${k}.png`} alt={`${p.name}: ${t.ui.appIcon}`} width="72" height="72" class="icon" loading="lazy" decoding="async" />
               <div><h3 style={fitWords(p.name)}>{p.name}</h3><p class="tag">{p.tag}</p></div>
             </div>
             <p>{linkParts(p.body).map(({ part, href }) => (href ? <a class="inline-link" target="_blank" rel="noopener" href={href}>{part}</a> : part))}</p>
-            <ul class="facts two">
-              {p.stats.map(([n, l]) => <li class="sand"><span class="num">{n}</span>{l}</li>)}
+            <ul class={`facts ${p.stats.length === 3 ? 'three' : 'two'}`}>
+              {p.stats.map(([n, l]) => <li class={i ? 'paper' : 'sand'}><span class="num">{n}</span>{l}</li>)}
             </ul>
-            <ul class="highlights two-up">
+            {'highlights' in p && p.highlights && (
+              <ul class="highlights two-up">
                 {p.highlights.map((x, j) => (
                   <li>
-                    <div class="hl-head"><svg class="hl-icon" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" set:html={CRYPTOC_ICONS[j]} /><span class="caption">{x.h}</span></div>
+                    <div class="hl-head"><svg class="hl-icon" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" set:html={(k === 'cryptoc' ? CRYPTOC_ICONS : SSOUL_ICONS)[j]} /><span class="caption">{x.h}</span></div>
                     <p>{x.p}</p>
                   </li>
                 ))}
               </ul>
+            )}
+            {k === 'cryptoc' && (
               <p class="links">
                 <a target="_blank" rel="noopener" href={apps.cryptoc.site}>getcryptoc.app</a>
                 <a target="_blank" rel="noopener" href={apps.cryptoc.appStore}><span class="logo-mono" style="--logo: url(/logos/app-store.svg)" aria-hidden="true"></span>App Store</a>
                 <a target="_blank" rel="noopener" href={apps.cryptoc.googlePlay}><span class="logo-mono" style="--logo: url(/logos/google-play.svg)" aria-hidden="true"></span>Google Play</a>
                 <a target="_blank" rel="noopener" href={apps.cryptoc.ruStore}><img class="logo-color" src="/logos/rustore.svg" alt={t.ui.logo('RuStore')} width="18" height="18" />RuStore</a>
               </p>
+            )}
           </article>
         )
       })}
@@ -291,17 +303,22 @@ const SHOTS = {
         </ul>
       </article>
     </div>
-    <div class="tier">
-      <ul class="panel white product-rows">
-      {productKeys.map((k) => {
+    <div class="tier products-small">
+      {productKeys.map((k, i) => {
         const p = t.products.items[k]
         return (
-          <li class="product-row">
-            {PRODUCT_LOGOS[k] ? <img class="icon" src={PRODUCT_LOGOS[k]} alt="" width="56" height="56" loading="lazy" decoding="async" /> : <span class="icon row-mark" aria-hidden="true"><svg viewBox="0 0 64 64" width="36" height="36" set:html={k === 'diary' ? ICON_CHECKLIST : ICON_BALLOON} /></span>}
-            <div class="row-name"><h3 style={fitWords(p.name)}>{p.name}</h3><p class="tag">{p.tag}</p></div>
-            <div class="row-text">
+          <article class={`panel ${['red', 'white', 'sky', 'sand', 'white', 'red'][i]} product small`}>
+            {k === 'diary' && <img class="product-photo" src="/products/diary.webp" alt={`${p.name}: ${t.ui.diaryPhoto}`} width="900" height="518" loading="lazy" decoding="async" />}
+            {PRODUCT_LOGOS[k] ? (
+              <div class="app-head">
+                <img class="icon" src={PRODUCT_LOGOS[k]} alt={`${p.name}: ${t.ui.appIcon}`} width="56" height="56" loading="lazy" decoding="async" />
+                <div><h3 style={fitWords(p.name)}>{p.name}</h3><p class="tag">{p.tag}</p></div>
+              </div>
+            ) : (
+              <div class="name-box"><h3 style={fitWords(p.name)}>{p.name}</h3><p class="tag">{p.tag}</p></div>
+            )}
             <p>{linkParts(p.body).map(({ part, href }) => (href ? <a class="inline-link" target="_blank" rel="noopener" href={href}>{part}</a> : part))}</p>
-            {p.stats.length > 0 && <ul class="row-stats">{p.stats.map(([n, l]) => <li><span class="num">{n}</span> {l}</li>)}</ul>}
+            {p.stats.map(([n, l]) => <p class="inline-stat"><span class="num">{n}</span> {l}</p>)}
             {k === 'talkinpairs' && (
               <p class="links">
                 <a target="_blank" rel="noopener" href={apps.talkinpairs.appStore}><span class="logo-mono" style="--logo: url(/logos/app-store.svg)" aria-hidden="true"></span>App Store</a>
@@ -315,11 +332,10 @@ const SHOTS = {
                 {apps.stickers.map((x) => <a target="_blank" rel="noopener" href={x.appStore}><span class="logo-mono" style="--logo: url(/logos/app-store.svg)" aria-hidden="true"></span>{x.name}</a>)}
               </p>
             )}
-            </div>
-          </li>
+            {k === 'stickers' && <Shots small items={SHOTS.stickers} width={300} height={534} label={t.ui.stickersLabel} prev={t.ui.prevScreen} next={t.ui.nextScreen} />}
+          </article>
         )
       })}
-      </ul>
     </div>
   </section>
 
@@ -732,8 +748,8 @@ const SHOTS = {
   .magisteria, .wide { grid-column: 1 / -1; display: flex; flex-direction: column; gap: 18px; }
   .brand-stack { flex: none; }
   .medical .facts .num { overflow-wrap: anywhere; }
-  .work h3, .work .tag, .product h3, .product-row h3, .product-row .tag { min-width: 0; overflow-wrap: break-word; }
-  .app-head > div:last-child, .row-name { flex: 1; min-width: 0; container-type: inline-size; }
+  .work h3, .work .tag, .product h3, .product .tag { min-width: 0; overflow-wrap: break-word; }
+  .app-head > div:last-child, .name-box { flex: 1; min-width: 0; container-type: inline-size; }
   @media (max-width: 480px) { .medical .app-head, .aviasales .app-head { flex-wrap: wrap; } .medical .app-head > div:last-child, .aviasales .app-head > div:last-child { flex-basis: 100%; } }
   /* Ink shows through the gaps, so every divider is exactly one line. */
   .highlights { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--line); border: var(--line) solid var(--ink); background: var(--ink); }
@@ -793,20 +809,14 @@ const SHOTS = {
   @media (max-width: 900px) { .work { grid-template-columns: 1fr; } }
 
   .three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  /* Smaller products: one ruled list instead of a panel each. */
-  .product-rows { list-style: none; margin: 0; padding-block: 0; }
-  .product-row { display: grid; grid-template-columns: 56px minmax(0, 4fr) minmax(0, 7fr); gap: 8px 18px; align-items: start; padding: 18px 0; }
-  .product-row + .product-row { border-top: var(--line) solid var(--ink); }
-  .product-row h3 { font-size: min(22px, 100cqi / var(--w)); }
-  .product-row .icon { width: 56px; height: 56px; }
-  .row-mark { display: grid; place-items: center; background: var(--paper); }
-  .row-text { display: flex; flex-direction: column; gap: 8px; }
-  .row-stats { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 16px; }
-  .row-stats .num { font-size: 22px; }
-  @media (max-width: 760px) { .product-row { grid-template-columns: 56px minmax(0, 1fr); align-items: center; } .row-text { grid-column: 1 / -1; } }
+  .product.small > :global(.shots) { margin-top: auto; align-self: center; }
+  .products-main { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .products-small { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .product.small h3 { font-size: min(24px, 100cqi / var(--w)); }
+  .product-photo { width: 100%; height: auto; aspect-ratio: 900 / 518; object-fit: cover; border: var(--line) solid var(--ink); margin-bottom: 6px; }
   .inline-stat { margin-top: auto; font-size: 16px; }
   .inline-stat .num { font-size: 30px; }
-  @media (max-width: 900px) { .three { grid-template-columns: 1fr; } }
+  @media (max-width: 900px) { .products-main, .three, .products-small { grid-template-columns: 1fr; } }
 
   /* Libraries ledger */
   .ledger { padding: 0; overflow: hidden; }
