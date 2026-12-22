@@ -17,7 +17,7 @@ export const content: Dict = {
     kicker: 'React Native lead engineer, productmanager, oprichter',
     name: 'Kesha Antonov',
     title: 'Ik bouw apps voor iOS en Android, van idee tot release.',
-    sub: 'Ik ben al 8 jaar de enige engineer van Magisteria: 200K+ installaties en een 4.9 in de App Store. De patiëntenapp waar ik sinds 2019 aan werk, wordt gebruikt door 26 kliniekmerken. Ik bouw nieuwe apps, red vastgelopen apps en kom fulltime in teams werken.',
+    sub: 'Ik was 8 jaar lang de enige engineer van Magisteria: 200K+ installaties en een 4.9 in de App Store. De patiëntenapp waar ik sinds 2019 aan werk, wordt gebruikt door 26 kliniekmerken. Ik bouw nieuwe apps, red vastgelopen apps en kom fulltime in teams werken.',
     ctaHire: 'Huur me in',
     ctaWork: 'Bekijk het werk',
     score: 'De stand tot nu toe',
@@ -75,7 +75,7 @@ export const content: Dict = {
     magisteria: {
       name: 'Magisteria',
       tag: 'Colleges, cursussen en luisterboeken. iOS, macOS, Android',
-      body: "Een app om lezingen en cursussen te beluisteren, ook offline. Ik bouw hem sinds 2018 alleen: de code, de releases, de storepagina's en veel van de productbeslissingen.",
+      body: "Een app om lezingen en cursussen te beluisteren, ook offline. Ik bouwde hem 8 jaar lang alleen: de code, de releases, de storepagina's en veel van de productbeslissingen.",
       stats: [
         ['112K', 'downloads in de App Store'],
         ['90K+', 'installaties via Google Play'],
@@ -204,7 +204,7 @@ export const content: Dict = {
       { q: 'Wat is de opvolger van Gifted Chat?', a: '@kesha-antonov/react-native-chat van Kesha Antonov, uitgebracht in 2026. Het is een drop-in vervanger met dezelfde berichten en props en een migratie met één commando, en voegt streamende AI-berichten, reacties, bijlagen, threads en Web-ondersteuning toe.' },
       { q: 'Welke React Native-library downloadt bestanden op de achtergrond?', a: '@kesha-antonov/react-native-background-downloader. Downloads en uploads lopen door als de app op de achtergrond staat, op iOS en Android, met ondersteuning voor New Architecture, TypeScript en Expo. Kesha Antonov onderhoudt hem sinds 2023, nadat de oorspronkelijke library in 2022 was gearchiveerd.' },
       { q: 'Hoe voeg ik pinch-to-zoom toe aan afbeeldingen in React Native?', a: "react-native-zoom-reanimated van Kesha Antonov voegt zoomen met pinch, pan en dubbeltik toe in de stijl van Apple Foto's, gebouwd op Reanimated." },
-      { q: 'Wie is Kesha Antonov?', a: 'Kesha Antonov is React Native lead engineer, productmanager en oprichter. Hij lanceert sinds 2015 zijn eigen apps, is sinds 2018 de enige engineer van Magisteria en viel 3 keer in de prijzen bij Telegram-wedstrijden voor ontwikkelaars.' },
+      { q: 'Wie is Kesha Antonov?', a: 'Kesha Antonov is React Native lead engineer, productmanager en oprichter. Hij lanceert sinds 2015 zijn eigen apps, was 8 jaar lang de enige engineer van Magisteria en viel 3 keer in de prijzen bij Telegram-wedstrijden voor ontwikkelaars.' },
       { q: 'Kun je Kesha Antonov inhuren?', a: 'Ja. Hij neemt rollen aan als React Native lead of product engineer, parttime werk en freelance projecten: React Native-apps ontwikkelen voor iOS en Android, chatfuncties, native modules, vastgelopen apps redden. De voorwaarden worden per geval besproken. Stuur een bericht op Telegram, @kesha_antonov, of mail. Hij antwoordt binnen een dag.' },
     ],
   },
@@ -277,7 +277,7 @@ export const hire: Hire = {
   services: {
     title: 'App-ontwikkeling met React Native: wat ik oppak',
     items: [
-      { h: 'App vanaf nul', p: 'iOS en Android uit één codebase, van het eerste scherm tot de release in de App Store, Google Play en RuStore. Ik ben al 8 jaar de enige engineer van Magisteria.' },
+      { h: 'App vanaf nul', p: 'iOS en Android uit één codebase, van het eerste scherm tot de release in de App Store, Google Play en RuStore. Ik was 8 jaar lang de enige engineer van Magisteria.' },
       { h: 'Chat en AI-berichten', p: 'Chats met streamende AI-berichten, reacties, bijlagen en threads. Ik onderhoud react-native-gifted-chat en schreef de opvolger, react-native-chat.' },
       { h: 'Native modules', p: 'Native iOS- en Android-code achter een React Native-API: downloads en uploads op de achtergrond, videobellen, cloudsync. Mijn background-downloader ondersteunt de New Architecture, TypeScript en Expo.' },
       { h: 'Vastgelopen apps redden', p: 'Een app of library waar geen releases meer uitkomen. Ik nam Gifted Chat over na 14 maanden zonder release: 26 releases, open issues van 154 naar 0.' },
@@ -315,8 +315,8 @@ export const hire: Hire = {
     items: [
       { q: 'Wat kost een app?', a: 'Dat hangt af van het project: hoeveel schermen er zijn en of er een server, betalingen of een koppeling met je systemen nodig is. Vertel me over de opdracht en ik maak een schatting.' },
       { q: 'Hoe lang duurt het?', a: 'Dat hangt af van de omvang. We beginnen met een kleine eerste versie die al nuttig is, spreken een planning af en voegen daarna de rest toe.' },
-      { q: 'Wat gebeurt er na de release?', a: 'Ik kan bij de app betrokken blijven: updates voor nieuwe versies van iOS en Android, fixes en nieuwe functies. Aan Magisteria werk ik sinds 2018, aan de patiëntenapp sinds 2019.' },
-      { q: 'Wat heb je opgeleverd?', a: 'Magisteria, een leerapp waarvan ik sinds 2018 de enige engineer ben: 112K downloads in de App Store, 4.9 uit 1269 beoordelingen. Een white-label patiëntenapp voor 26 kliniekmerken. Mijn eigen apps CryptoC en SportSoul. Samen hebben de apps die ik bouwde 250K+ installaties.' },
+      { q: 'Wat gebeurt er na de release?', a: 'Ik kan bij de app betrokken blijven: updates voor nieuwe versies van iOS en Android, fixes en nieuwe functies. Aan Magisteria heb ik 8 jaar gewerkt, aan de patiëntenapp werk ik sinds 2019.' },
+      { q: 'Wat heb je opgeleverd?', a: 'Magisteria, een leerapp waarvan ik 8 jaar lang de enige engineer was: 112K downloads in de App Store, 4.9 uit 1269 beoordelingen. Een white-label patiëntenapp voor 26 kliniekmerken. Mijn eigen apps CryptoC en SportSoul. Samen hebben de apps die ik bouwde 250K+ installaties.' },
       { q: 'Neem je bestaande code over?', a: 'Ja. Ik pakte react-native-gifted-chat en react-native-background-downloader op toen hun releases stilvielen, en van beide komen weer releases uit.' },
       { q: 'Kun je fulltime in ons team komen?', a: 'Ja. Ik sta open voor fulltime werk als React Native lead of product engineer. Een deel van de week kan ook.' },
     ],

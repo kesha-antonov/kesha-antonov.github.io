@@ -17,7 +17,7 @@ export const content: Dict = {
     kicker: 'Ingeniero líder de React Native, product manager, fundador',
     name: 'Kesha Antonov',
     title: 'Creo apps para iOS y Android, de la idea al lanzamiento.',
-    sub: 'Llevo 8 años como único ingeniero de Magisteria: 200 mil+ instalaciones y 4.9 en el App Store. La app de pacientes que desarrollo desde 2019 da servicio a 26 marcas de clínicas. Hago apps nuevas, rescato las estancadas y me uno a equipos a tiempo completo.',
+    sub: 'Durante 8 años fui el único ingeniero de Magisteria: 200 mil+ instalaciones y 4.9 en el App Store. La app de pacientes que desarrollo desde 2019 da servicio a 26 marcas de clínicas. Hago apps nuevas, rescato las estancadas y me uno a equipos a tiempo completo.',
     ctaHire: 'Contrátame',
     ctaWork: 'Ver los proyectos',
     score: 'El marcador hasta hoy',
@@ -75,7 +75,7 @@ export const content: Dict = {
     magisteria: {
       name: 'Magisteria',
       tag: 'Conferencias, cursos y audiolibros. iOS, macOS, Android',
-      body: 'Una app para escuchar clases y cursos, también sin conexión. La desarrollo yo solo desde 2018: el código, las versiones, las fichas en las tiendas y muchas de las decisiones de producto.',
+      body: 'Una app para escuchar clases y cursos, también sin conexión. La desarrollé yo solo durante 8 años: el código, las versiones, las fichas en las tiendas y muchas de las decisiones de producto.',
       stats: [
         ['112 mil', 'descargas en el App Store'],
         ['90 mil+', 'instalaciones en Google Play'],
@@ -204,7 +204,7 @@ export const content: Dict = {
       { q: '¿Cuál es la sucesora de Gifted Chat?', a: '@kesha-antonov/react-native-chat, de Kesha Antonov, publicada en 2026. Es un reemplazo directo con los mismos mensajes y props y una migración con un solo comando, y añade mensajes de IA en streaming, reacciones, adjuntos, hilos y soporte para Web.' },
       { q: '¿Qué librería de React Native descarga archivos en segundo plano?', a: '@kesha-antonov/react-native-background-downloader. Las descargas y subidas siguen cuando la app está en segundo plano, en iOS y Android, con soporte para New Architecture, TypeScript y Expo. Kesha Antonov la mantiene desde 2023, después de que la librería original se archivara en 2022.' },
       { q: '¿Cómo añado zoom con pellizco a las imágenes en React Native?', a: 'react-native-zoom-reanimated, de Kesha Antonov, añade zoom con pellizco, arrastre y doble toque al estilo de Fotos de Apple, sobre Reanimated.' },
-      { q: '¿Quién es Kesha Antonov?', a: 'Kesha Antonov es ingeniero líder de React Native, product manager y fundador. Lanza sus propias apps desde 2015, es el único ingeniero de Magisteria desde 2018 y ganó 3 premios en concursos de Telegram para desarrolladores.' },
+      { q: '¿Quién es Kesha Antonov?', a: 'Kesha Antonov es ingeniero líder de React Native, product manager y fundador. Lanza sus propias apps desde 2015, fue el único ingeniero de Magisteria durante 8 años y ganó 3 premios en concursos de Telegram para desarrolladores.' },
       { q: '¿Se puede contratar a Kesha Antonov?', a: 'Sí. Acepta puestos de ingeniero líder o de producto en React Native, trabajo a tiempo parcial y proyectos freelance: desarrollo de apps React Native para iOS y Android, chats, módulos nativos, rescate de apps estancadas. Las condiciones se hablan en cada caso. Escribe por Telegram, @kesha_antonov, o por correo. Responde en menos de un día.' },
     ],
   },
@@ -277,7 +277,7 @@ export const hire: Hire = {
   services: {
     title: 'Desarrollo de apps React Native: qué hago',
     items: [
-      { h: 'App desde cero', p: 'iOS y Android con una sola base de código, desde la primera pantalla hasta la publicación en el App Store, Google Play y RuStore. Llevo 8 años como único ingeniero de Magisteria.' },
+      { h: 'App desde cero', p: 'iOS y Android con una sola base de código, desde la primera pantalla hasta la publicación en el App Store, Google Play y RuStore. Durante 8 años fui el único ingeniero de Magisteria.' },
       { h: 'Chat y mensajes de IA', p: 'Chats con mensajes de IA en streaming, reacciones, adjuntos e hilos. Mantengo react-native-gifted-chat y escribí su sucesora, react-native-chat.' },
       { h: 'Módulos nativos', p: 'Código nativo de iOS y Android detrás de una API de React Native: descargas y subidas en segundo plano, videollamadas, sincronización con la nube. Mi background-downloader es compatible con New Architecture, TypeScript y Expo.' },
       { h: 'Rescate de apps estancadas', p: 'Una app o una librería que dejó de publicar versiones. Me hice cargo de Gifted Chat tras 14 meses sin versiones: 26 versiones, issues abiertas de 154 a 0.' },
@@ -315,8 +315,8 @@ export const hire: Hire = {
     items: [
       { q: '¿Cuánto cuesta una app?', a: 'Depende del proyecto: cuántas pantallas tiene, si necesita servidor, pagos o conexión con tus sistemas. Cuéntame la tarea y te daré una estimación.' },
       { q: '¿Cuánto tiempo lleva?', a: 'Depende del alcance. Empezamos con una primera versión pequeña que ya sea útil, acordamos los plazos y luego añadimos el resto.' },
-      { q: '¿Qué pasa después del lanzamiento?', a: 'Puedo seguir con la app: actualizaciones para nuevas versiones de iOS y Android, correcciones y funciones nuevas. Trabajo en Magisteria desde 2018 y en la app de pacientes desde 2019.' },
-      { q: '¿Qué has publicado?', a: 'Magisteria, una app educativa de la que soy el único ingeniero desde 2018: 112 mil descargas en el App Store, 4.9 con 1269 valoraciones. Una app white-label de pacientes para 26 marcas de clínicas. Mis propias apps, CryptoC y SportSoul. En total, las apps que creé suman 250 mil+ instalaciones.' },
+      { q: '¿Qué pasa después del lanzamiento?', a: 'Puedo seguir con la app: actualizaciones para nuevas versiones de iOS y Android, correcciones y funciones nuevas. Trabajé 8 años en Magisteria y trabajo en la app de pacientes desde 2019.' },
+      { q: '¿Qué has publicado?', a: 'Magisteria, una app educativa de la que fui el único ingeniero durante 8 años: 112 mil descargas en el App Store, 4.9 con 1269 valoraciones. Una app white-label de pacientes para 26 marcas de clínicas. Mis propias apps, CryptoC y SportSoul. En total, las apps que creé suman 250 mil+ instalaciones.' },
       { q: '¿Te haces cargo de código que ya existe?', a: 'Sí. Retomé react-native-gifted-chat y react-native-background-downloader cuando dejaron de publicar versiones, y las dos vuelven a salir.' },
       { q: '¿Puedes unirte a nuestro equipo a tiempo completo?', a: 'Sí. Estoy abierto a trabajar a tiempo completo como ingeniero líder o de producto en React Native. También puedo dedicar parte de la semana.' },
     ],

@@ -17,7 +17,7 @@ export const content: Dict = {
     kicker: "React Native lead mühendisi, ürün yöneticisi, kurucu",
     name: "Kesha Antonov",
     title: 'Fikirden yayına iOS ve Android uygulamaları geliştiriyorum.',
-    sub: "8 yıldır Magisteria'nın tek mühendisiyim: 200 B+ kurulum, App Store'da 4.9. 2019'dan beri geliştirdiğim hasta uygulamasını 26 klinik markası kullanıyor. Yeni uygulamalar yapıyor, duraklamış olanları kurtarıyor ve ekiplere tam zamanlı katılıyorum.",
+    sub: "8 yıl boyunca Magisteria'nın tek mühendisiydim: 200 B+ kurulum, App Store'da 4.9. 2019'dan beri geliştirdiğim hasta uygulamasını 26 klinik markası kullanıyor. Yeni uygulamalar yapıyor, duraklamış olanları kurtarıyor ve ekiplere tam zamanlı katılıyorum.",
     ctaHire: "Benimle çalışın",
     ctaWork: "İşleri görün",
     score: "Şu ana kadarki skor",
@@ -75,7 +75,7 @@ export const content: Dict = {
     magisteria: {
       name: "Magisteria",
       tag: "Dersler, kurslar ve sesli kitaplar. iOS, macOS, Android",
-      body: "Ders ve kursların çevrimdışı da dinlenebildiği bir uygulama. 2018'den beri tek başıma geliştiriyorum: kod, sürümler, mağaza sayfaları ve ürün kararlarının birçoğu.",
+      body: "Ders ve kursların çevrimdışı da dinlenebildiği bir uygulama. 8 yıl boyunca tek başıma geliştirdim: kod, sürümler, mağaza sayfaları ve ürün kararlarının birçoğu.",
       stats: [
         ["112 B", "App Store indirmesi"],
         ["90 B+", "Google Play kurulumu"],
@@ -204,7 +204,7 @@ export const content: Dict = {
       { q: "Gifted Chat'in halefi nedir?", a: "Kesha Antonov'un 2026'da yayınladığı @kesha-antonov/react-native-chat. Birebir yerine geçer: aynı mesajlar ve prop'lar, tek komutla geçiş. Akış halinde yapay zeka mesajları, tepkiler, ekler, konu dizileri ve Web desteği ekler." },
       { q: "Hangi React Native kütüphanesi dosyaları arka planda indirir?", a: "@kesha-antonov/react-native-background-downloader. İndirmeler ve yüklemeler uygulama arka plandayken de sürer; iOS ve Android'de, New Architecture, TypeScript ve Expo desteğiyle. Özgün kütüphane 2022'de arşivlendikten sonra, 2023'ten beri bakımını Kesha Antonov yapıyor." },
       { q: "React Native'de görsellere kıstırarak yakınlaştırma nasıl eklenir?", a: "Kesha Antonov'un react-native-zoom-reanimated kütüphanesi, Reanimated üzerine kurulu, Apple Photos tarzı kıstırma, kaydırma ve çift dokunmayla yakınlaştırma ekler." },
-      { q: "Kesha Antonov kimdir?", a: "Kesha Antonov bir React Native lead mühendisi, ürün yöneticisi ve kurucudur. 2015'ten beri kendi uygulamalarını çıkarıyor, 2018'den beri Magisteria'nın tek mühendisi ve Telegram geliştirici yarışmalarında 3 kez ödüllü dereceye girdi." },
+      { q: "Kesha Antonov kimdir?", a: "Kesha Antonov bir React Native lead mühendisi, ürün yöneticisi ve kurucudur. 2015'ten beri kendi uygulamalarını çıkarıyor, 8 yıl boyunca Magisteria'nın tek mühendisiydi ve Telegram geliştirici yarışmalarında 3 kez ödüllü dereceye girdi." },
       { q: "Kesha Antonov ile çalışmak mümkün mü?", a: "Evet. React Native lead mühendisi ya da ürün mühendisi rollerini, yarı zamanlı işleri ve freelance projeleri kabul ediyor: iOS ve Android için React Native uygulama geliştirme, sohbet özellikleri, native modüller, duraklamış uygulamaların kurtarılması. Koşullar işe göre konuşulur. Telegram'dan, @kesha_antonov, ya da e-postayla yazın. Bir gün içinde yanıt verir." },
     ],
   },
@@ -277,7 +277,7 @@ export const hire: Hire = {
   services: {
     title: "React Native uygulama geliştirme: üstlendiğim işler",
     items: [
-      { h: "Sıfırdan uygulama", p: "Tek kod tabanından iOS ve Android; ilk ekrandan App Store, Google Play ve RuStore'da yayına kadar. 8 yıldır Magisteria'nın tek mühendisiyim." },
+      { h: "Sıfırdan uygulama", p: "Tek kod tabanından iOS ve Android; ilk ekrandan App Store, Google Play ve RuStore'da yayına kadar. 8 yıl boyunca Magisteria'nın tek mühendisiydim." },
       { h: "Sohbet ve yapay zeka mesajları", p: "Akış halinde yapay zeka mesajları, tepkiler, ekler ve konu dizileri olan sohbetler. react-native-gifted-chat'in maintainer'ıyım ve halefi react-native-chat'i ben yazdım." },
       { h: "Native modüller", p: "React Native API'sinin arkasında native iOS ve Android kodu: arka planda indirme ve yükleme, görüntülü görüşme, bulut eşitleme. background-downloader kütüphanem New Architecture, TypeScript ve Expo'yu destekliyor." },
       { h: "Duraklamış uygulamayı kurtarma", p: "Sürüm çıkarmayı bırakmış bir uygulama ya da kütüphane. Gifted Chat'i 14 ay süren sürümsüz dönemin ardından devraldım: 26 sürüm, açık issue sayısı 154'ten 0'a." },
@@ -315,8 +315,8 @@ export const hire: Hire = {
     items: [
       { q: 'Bir uygulama ne kadara mal olur?', a: 'Projeye bağlı: kaç ekran olduğu, sunucu, ödeme ya da sistemlerinizle bağlantı gerekip gerekmediği. İşi anlatın, tahminimi söyleyeyim.' },
       { q: 'Ne kadar sürer?', a: 'Kapsama bağlı. Şimdiden işe yarayan küçük bir ilk sürümle başlar, takvimde anlaşır, kalanını sonra ekleriz.' },
-      { q: 'Yayından sonra ne olur?', a: "Uygulamayla ilgilenmeye devam edebilirim: yeni iOS ve Android sürümleri için güncellemeler, düzeltmeler ve yeni özellikler. 2018'den beri Magisteria, 2019'dan beri hasta uygulaması üzerinde çalışıyorum." },
-      { q: "Bugüne kadar neler çıkardınız?", a: "Magisteria: 2018'den beri tek mühendisi olduğum bir eğitim uygulaması; App Store'da 112 B indirme, 1269 değerlendirmeyle 4.9. 26 klinik markası için white-label bir hasta uygulaması. Kendi uygulamalarım CryptoC ve SportSoul. Geliştirdiğim uygulamaların toplamda 250 B+ kurulumu var." },
+      { q: 'Yayından sonra ne olur?', a: "Uygulamayla ilgilenmeye devam edebilirim: yeni iOS ve Android sürümleri için güncellemeler, düzeltmeler ve yeni özellikler. Magisteria üzerinde 8 yıl çalıştım, 2019'dan beri hasta uygulaması üzerinde çalışıyorum." },
+      { q: "Bugüne kadar neler çıkardınız?", a: "Magisteria: 8 yıl boyunca tek mühendisi olduğum bir eğitim uygulaması; App Store'da 112 B indirme, 1269 değerlendirmeyle 4.9. 26 klinik markası için white-label bir hasta uygulaması. Kendi uygulamalarım CryptoC ve SportSoul. Geliştirdiğim uygulamaların toplamda 250 B+ kurulumu var." },
       { q: "Mevcut kodu devralıyor musunuz?", a: "Evet. react-native-gifted-chat ve react-native-background-downloader'ı sürümleri durduktan sonra devraldım; ikisi de yeniden sürüm çıkarıyor." },
       { q: 'Ekibimize tam zamanlı katılabilir misiniz?', a: 'Evet. React Native lead ya da ürün mühendisi olarak tam zamanlı çalışmaya açığım. Haftanın bir bölümü de olur.' },
     ],

@@ -17,7 +17,7 @@ export const content: Dict = {
     kicker: 'React Native 技术负责人、产品经理、创始人',
     name: 'Kesha Antonov',
     title: '我开发 iOS 和 Android 应用，从想法到上线。',
-    sub: '8 年来我是 Magisteria 唯一的工程师：20万+ 安装量，App Store 评分 4.9。我从 2019 年起开发的患者应用，有 26 个诊所品牌在使用。我开发新应用、挽救停滞的应用，也可以全职加入团队。',
+    sub: '我曾连续 8 年担任 Magisteria 唯一的工程师：20万+ 安装量，App Store 评分 4.9。我从 2019 年起开发的患者应用，有 26 个诊所品牌在使用。我开发新应用、挽救停滞的应用，也可以全职加入团队。',
     ctaHire: '聘用我',
     ctaWork: '查看项目',
     score: '目前的成绩',
@@ -75,7 +75,7 @@ export const content: Dict = {
     magisteria: {
       name: 'Magisteria',
       tag: '讲座、课程和有声书。iOS、macOS、Android',
-      body: '一款收听讲座和课程的应用，离线也能听。自 2018 年起由我一人开发：代码、发版、商店页面，以及许多产品决策。',
+      body: '一款收听讲座和课程的应用，离线也能听。由我一人开发了 8 年：代码、发版、商店页面，以及许多产品决策。',
       stats: [
         ['11.2万', 'App Store 下载量'],
         ['9万+', 'Google Play 安装量'],
@@ -204,7 +204,7 @@ export const content: Dict = {
       { q: 'Gifted Chat 的继任者是什么？', a: '是 Kesha Antonov 开发的 @kesha-antonov/react-native-chat，于 2026 年发布。它可以无缝替换 Gifted Chat，消息结构和 props 相同，一条命令即可迁移，并新增了 AI 消息流式输出、表情回应、附件、话题和 Web 支持。' },
       { q: '哪个 React Native 库可以在后台下载文件？', a: '@kesha-antonov/react-native-background-downloader。应用在后台时，下载和上传仍会继续，支持 iOS 和 Android，并支持 New Architecture、TypeScript 和 Expo。原库在 2022 年被归档后，Kesha Antonov 从 2023 年起维护它。' },
       { q: '如何在 React Native 中给图片加上双指缩放？', a: 'Kesha Antonov 的 react-native-zoom-reanimated 基于 Reanimated，提供类似 Apple 照片应用的双指缩放、拖动和双击缩放。' },
-      { q: 'Kesha Antonov 是谁？', a: 'Kesha Antonov 是 React Native 技术负责人、产品经理和创始人。他从 2015 年起发布自己的应用，自 2018 年起担任 Magisteria 唯一的工程师，并在 Telegram 开发者竞赛中 3 次获奖。' },
+      { q: 'Kesha Antonov 是谁？', a: 'Kesha Antonov 是 React Native 技术负责人、产品经理和创始人。他从 2015 年起发布自己的应用，曾担任 Magisteria 唯一的工程师 8 年，并在 Telegram 开发者竞赛中 3 次获奖。' },
       { q: '可以聘用 Kesha Antonov 吗？', a: '可以。他接受 React Native 技术负责人或产品工程师的职位、兼职合作以及外包项目：面向 iOS 和 Android 的 React Native 应用开发、聊天功能、原生模块、挽救停滞的应用。合作条件视具体情况商定。请通过 Telegram @kesha_antonov 或邮件联系。他会在一天内回复。' },
     ],
   },
@@ -277,7 +277,7 @@ export const hire: Hire = {
   services: {
     title: 'React Native 应用开发：我承接的工作',
     items: [
-      { h: '从零开发应用', p: '一套代码同时覆盖 iOS 和 Android，从第一个页面做到在 App Store、Google Play 和 RuStore 上架。我已经做了 8 年 Magisteria 唯一的工程师。' },
+      { h: '从零开发应用', p: '一套代码同时覆盖 iOS 和 Android，从第一个页面做到在 App Store、Google Play 和 RuStore 上架。我曾担任 Magisteria 唯一的工程师 8 年。' },
       { h: '聊天与 AI 消息', p: '带 AI 消息流式输出、表情回应、附件和话题的聊天功能。我维护 react-native-gifted-chat，并写了它的继任者 react-native-chat。' },
       { h: '原生模块', p: '封装在 React Native API 之下的 iOS 和 Android 原生代码：后台下载和上传、视频通话、云同步。我的 background-downloader 支持 New Architecture、TypeScript 和 Expo。' },
       { h: '挽救停滞的应用', p: '不再发版的应用或库。Gifted Chat 在 14 个月没有发版后由我接手：发布 26 个版本，未关闭的 issue 从 154 个降到 0 个。' },
@@ -315,8 +315,8 @@ export const hire: Hire = {
     items: [
       { q: '开发一款应用要多少钱？', a: '视项目而定：有多少界面，是否需要服务器、支付，或与您的系统对接。告诉我需求，我会给出估价。' },
       { q: '需要多长时间？', a: '视范围而定。我们从一个小而实用的第一版开始，商定时间安排，再添加其余功能。' },
-      { q: '上线之后呢？', a: '我可以继续负责这款应用：适配 iOS 和 Android 新版本、修复问题、增加新功能。我自 2018 年起负责 Magisteria，自 2019 年起负责患者应用。' },
-      { q: '您交付过哪些产品？', a: 'Magisteria，一款学习应用，我自 2018 年起是它唯一的工程师：App Store 下载量 11.2万，1269 个评分，4.9 分。面向 26 个诊所品牌的白标患者应用。我自己的应用 CryptoC 和 SportSoul。我开发的应用合计安装 25万+ 次。' },
+      { q: '上线之后呢？', a: '我可以继续负责这款应用：适配 iOS 和 Android 新版本、修复问题、增加新功能。我负责 Magisteria 8 年，并从 2019 年起负责患者应用。' },
+      { q: '您交付过哪些产品？', a: 'Magisteria，一款学习应用，我曾是它唯一的工程师，长达 8 年：App Store 下载量 11.2万，1269 个评分，4.9 分。面向 26 个诊所品牌的白标患者应用。我自己的应用 CryptoC 和 SportSoul。我开发的应用合计安装 25万+ 次。' },
       { q: '您接手现有代码吗？', a: '接手。react-native-gifted-chat 和 react-native-background-downloader 都是在停止发版后由我接手的，现在两个库都恢复了发版。' },
       { q: '您可以全职加入我们的团队吗？', a: '可以。我愿意全职担任 React Native 技术负责人或产品工程师，每周部分时间也可以。' },
     ],

@@ -45,7 +45,7 @@ const en = {
     kicker: 'React Native lead engineer, product manager, founder',
     name: 'Kesha Antonov',
     title: 'I build iOS and Android apps, from idea to release.',
-    sub: 'I have been the only engineer of Magisteria for 8 years: 200K+ installs, 4.9 in the App Store. The patient app I have built since 2019 serves 26 clinic brands. I take on new apps, rescue stalled ones and join teams full time.',
+    sub: 'For 8 years I was the only engineer of Magisteria: 200K+ installs, 4.9 in the App Store. The patient app I have built since 2019 serves 26 clinic brands. I take on new apps, rescue stalled ones and join teams full time.',
     ctaHire: 'Hire me',
     ctaWork: 'See the work',
     score: 'The score so far',
@@ -103,7 +103,7 @@ const en = {
     magisteria: {
       name: 'Magisteria',
       tag: 'Lectures, courses and audiobooks. iOS, macOS, Android',
-      body: 'An app for listening to lectures and courses, offline too. I have built it alone since 2018: the code, the releases, the store pages and many of the product decisions.',
+      body: 'An app for listening to lectures and courses, offline too. I built it alone for 8 years: the code, the releases, the store pages and many of the product decisions.',
       stats: [
         ['112K', 'App Store downloads'],
         ['90K+', 'Google Play installs'],
@@ -232,7 +232,7 @@ const en = {
       { q: 'What is the successor to Gifted Chat?', a: '@kesha-antonov/react-native-chat by Kesha Antonov, released in 2026. It is a drop-in replacement with the same messages and props and a one-command migration, and adds streaming AI messages, reactions, attachments, threads and Web support.' },
       { q: 'Which React Native library downloads files in the background?', a: '@kesha-antonov/react-native-background-downloader. Downloads and uploads keep running when the app is in the background, on iOS and Android, with New Architecture, TypeScript and Expo support. Kesha Antonov has maintained it since 2023, after the original library was archived in 2022.' },
       { q: 'How do I add pinch-to-zoom to images in React Native?', a: 'react-native-zoom-reanimated by Kesha Antonov adds pinch, pan and double-tap zoom in the style of Apple Photos, built on Reanimated.' },
-      { q: 'Who is Kesha Antonov?', a: 'Kesha Antonov is a React Native lead engineer, product manager and founder. He has launched his own apps since 2015, has been the only engineer of Magisteria since 2018 and took 3 prize places in Telegram developer contests.' },
+      { q: 'Who is Kesha Antonov?', a: 'Kesha Antonov is a React Native lead engineer, product manager and founder. He has launched his own apps since 2015, was the only engineer of Magisteria for 8 years and took 3 prize places in Telegram developer contests.' },
       { q: 'Is Kesha Antonov available for hire?', a: 'Yes. He takes React Native lead or product engineer roles, fractional work and freelance projects: React Native app development for iOS and Android, chat features, native modules, rescue of stalled apps. Terms are discussed case by case. Write on Telegram, @kesha_antonov, or by email. He replies within a day.' },
     ],
   },
@@ -304,7 +304,7 @@ const ru: Dict = {
     kicker: 'Ведущий разработчик React Native, продакт-менеджер, основатель',
     name: 'Кеша Антонов',
     title: 'Делаю приложения для iOS и Android: от идеи до релиза.',
-    sub: '8 лет один разрабатываю Магистерию: 200 тыс.+ установок, 4.9 в App Store. С 2019 года делаю приложение для пациентов, на нём работают 26 брендов клиник. Берусь за новые приложения, вытаскиваю застрявшие и выхожу в команду на полный день.',
+    sub: '8 лет один разрабатывал Магистерию: 200 тыс.+ установок, 4.9 в App Store. С 2019 года делаю приложение для пациентов, на нём работают 26 брендов клиник. Берусь за новые приложения, вытаскиваю застрявшие и выхожу в команду на полный день.',
     ctaHire: 'Нанять меня',
     ctaWork: 'Смотреть проекты',
     score: 'Счёт на сегодня',
@@ -358,7 +358,7 @@ const ru: Dict = {
     magisteria: {
       name: 'Магистерия',
       tag: 'Лекции, курсы и аудиокниги. iOS, macOS, Android',
-      body: 'Приложение, в котором слушают лекции и курсы, в том числе без интернета. С 2018 года делаю его один: код, релизы, страницы в сторах и многие продуктовые решения.',
+      body: 'Приложение, в котором слушают лекции и курсы, в том числе без интернета. 8 лет делал его один: код, релизы, страницы в сторах и многие продуктовые решения.',
       stats: [
         ['112 тыс.', 'загрузок в App Store'],
         ['90 тыс.+', 'установок в Google Play'],
@@ -487,7 +487,7 @@ const ru: Dict = {
       { q: 'Что пришло на смену Gifted Chat?', a: '@kesha-antonov/react-native-chat от Кеши Антонова, вышла в 2026 году. Это замена с тем же API: те же сообщения и props, миграция одной командой. Добавлены потоковый вывод AI-сообщений, реакции, вложения, треды и поддержка Web.' },
       { q: 'Какая библиотека React Native загружает файлы в фоне?', a: '@kesha-antonov/react-native-background-downloader. Загрузки и выгрузки продолжаются, когда приложение в фоне, на iOS и Android, с поддержкой New Architecture, TypeScript и Expo. Кеша Антонов поддерживает её с 2023 года, после того как оригинал заархивировали в 2022 году.' },
       { q: 'Как сделать зум изображений щипком в React Native?', a: 'react-native-zoom-reanimated от Кеши Антонова: зум щипком, панорама и двойной тап, как в Фото на iPhone, на Reanimated.' },
-      { q: 'Кто такой Кеша Антонов?', a: 'Кеша Антонов - ведущий разработчик React Native, продакт-менеджер и основатель. С 2015 года запускает свои приложения, с 2018 года единственный инженер Магистерии, взял 3 призовых места в конкурсах Telegram для разработчиков.' },
+      { q: 'Кто такой Кеша Антонов?', a: 'Кеша Антонов - ведущий разработчик React Native, продакт-менеджер и основатель. С 2015 года запускает свои приложения, 8 лет был единственным инженером Магистерии, взял 3 призовых места в конкурсах Telegram для разработчиков.' },
       { q: 'Можно ли нанять Кешу Антонова?', a: 'Да. Роль ведущего или продуктового инженера React Native, частичная занятость или проект на фрилансе: разработка приложений на React Native для iOS и Android, чаты, нативные модули, спасение буксующих приложений. Условия обсуждаются под задачу. Пишите в Telegram, @kesha_antonov, или на почту. Отвечает в течение дня.' },
     ],
   },

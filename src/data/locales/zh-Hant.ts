@@ -17,7 +17,7 @@ export const content: Dict = {
     kicker: 'React Native 技術主管、產品經理、創辦人',
     name: 'Kesha Antonov',
     title: '我開發 iOS 和 Android App，從想法到上架。',
-    sub: '8 年來我是 Magisteria 唯一的工程師：20萬+ 次安裝，App Store 評分 4.9。我從 2019 年起開發的病患 App，有 26 個診所品牌在使用。我開發新 App、搶救停滯的 App，也可以全職加入團隊。',
+    sub: '我曾連續 8 年擔任 Magisteria 唯一的工程師：20萬+ 次安裝，App Store 評分 4.9。我從 2019 年起開發的病患 App，有 26 個診所品牌在使用。我開發新 App、搶救停滯的 App，也可以全職加入團隊。',
     ctaHire: '聘請我',
     ctaWork: '看作品',
     score: '目前戰績',
@@ -75,7 +75,7 @@ export const content: Dict = {
     magisteria: {
       name: 'Magisteria',
       tag: '講座、課程與有聲書。iOS、macOS、Android',
-      body: '一款收聽講座與課程的 App，離線也能聽。從 2018 年起由我一人開發：程式碼、發版、商店頁面，還有許多產品決策。',
+      body: '一款收聽講座與課程的 App，離線也能聽。由我一人開發了 8 年：程式碼、發版、商店頁面，還有許多產品決策。',
       stats: [
         ['11.2萬', 'App Store 下載'],
         ['9萬+', 'Google Play 安裝'],
@@ -204,7 +204,7 @@ export const content: Dict = {
       { q: 'Gifted Chat 的後繼者是什麼？', a: 'Kesha Antonov 的 @kesha-antonov/react-native-chat，2026 年發布。它可直接替換 Gifted Chat，訊息格式與 props 相同，一行指令即可遷移，並新增 AI 訊息串流、表情回應、附件、討論串與 Web 支援。' },
       { q: '哪個 React Native 函式庫可以在背景下載檔案？', a: '@kesha-antonov/react-native-background-downloader。App 在背景時，下載與上傳仍會繼續，支援 iOS 與 Android，也支援 New Architecture、TypeScript 與 Expo。原本的函式庫在 2022 年被封存後，Kesha Antonov 從 2023 年起維護它。' },
       { q: '如何在 React Native 為圖片加上雙指縮放？', a: 'Kesha Antonov 的 react-native-zoom-reanimated 提供像 Apple 照片 App 一樣的雙指縮放、拖曳與點兩下縮放，以 Reanimated 打造。' },
-      { q: 'Kesha Antonov 是誰？', a: 'Kesha Antonov 是 React Native 技術主管、產品經理與創辦人。他從 2015 年起推出自己的 App，2018 年起是 Magisteria 唯一的工程師，並在 Telegram 開發者競賽中 3 次獲獎。' },
+      { q: 'Kesha Antonov 是誰？', a: 'Kesha Antonov 是 React Native 技術主管、產品經理與創辦人。他從 2015 年起推出自己的 App，曾擔任 Magisteria 唯一的工程師 8 年，並在 Telegram 開發者競賽中 3 次獲獎。' },
       { q: '可以聘請 Kesha Antonov 嗎？', a: '可以。他接 React Native 技術主管或產品工程師的職位、兼任合作，以及接案專案：iOS 與 Android 的 React Native App 開發、聊天功能、原生模組、搶救停滯的 App。條件依個案討論。請在 Telegram 找 @kesha_antonov，或寄電子郵件。他會在一天內回覆。' },
     ],
   },
@@ -277,7 +277,7 @@ export const hire: Hire = {
   services: {
     title: 'React Native App 開發：我接的工作',
     items: [
-      { h: '從零開始的 App', p: '一套程式碼做出 iOS 與 Android，從第一個畫面到在 App Store、Google Play 和 RuStore 上架。我擔任 Magisteria 唯一的工程師已經 8 年。' },
+      { h: '從零開始的 App', p: '一套程式碼做出 iOS 與 Android，從第一個畫面到在 App Store、Google Play 和 RuStore 上架。我曾擔任 Magisteria 唯一的工程師 8 年。' },
       { h: '聊天與 AI 訊息', p: '支援 AI 訊息串流、表情回應、附件與討論串的聊天功能。我維護 react-native-gifted-chat，也寫了它的後繼者 react-native-chat。' },
       { h: '原生模組', p: '包在 React Native API 後面的 iOS 與 Android 原生程式碼：背景下載與上傳、視訊通話、雲端同步。我的 background-downloader 支援 New Architecture、TypeScript 與 Expo。' },
       { h: '搶救停滯的 App', p: '不再發版的 App 或函式庫。Gifted Chat 停更 14 個月後由我接手：26 個版本，未解決的 issue 從 154 個降到 0。' },
@@ -315,8 +315,8 @@ export const hire: Hire = {
     items: [
       { q: '開發一款 App 要多少錢？', a: '視專案而定：有多少畫面，是否需要伺服器、付款功能，或與您的系統串接。告訴我需求，我會為您估價。' },
       { q: '需要多久？', a: '視範圍而定。我們先從一個小而實用的第一版開始，談定時程，再加上其餘功能。' },
-      { q: '上架之後呢？', a: '我可以繼續負責這款 App：因應 iOS 與 Android 新版本的更新、修正與新功能。我從 2018 年起負責 Magisteria，從 2019 年起負責病患 App。' },
-      { q: '您交付過什麼？', a: 'Magisteria，一款學習 App，我從 2018 年起是唯一的工程師：App Store 下載 11.2萬次，1269 則評分，4.9 分。為 26 個診所品牌做的白牌病患 App。我自己的 App CryptoC 和 SportSoul。我開發的 App 合計安裝 25萬+ 次。' },
+      { q: '上架之後呢？', a: '我可以繼續負責這款 App：因應 iOS 與 Android 新版本的更新、修正與新功能。我負責 Magisteria 8 年，並從 2019 年起負責病患 App。' },
+      { q: '您交付過什麼？', a: 'Magisteria，一款學習 App，我曾是唯一的工程師，長達 8 年：App Store 下載 11.2萬次，1269 則評分，4.9 分。為 26 個診所品牌做的白牌病患 App。我自己的 App CryptoC 和 SportSoul。我開發的 App 合計安裝 25萬+ 次。' },
       { q: '您會接手既有的程式碼嗎？', a: '會。react-native-gifted-chat 和 react-native-background-downloader 都是在停止發版後由我接手的，現在兩者都恢復發版了。' },
       { q: '您可以全職加入我們的團隊嗎？', a: '可以。我願意全職擔任 React Native 技術主管或產品工程師，每週部分時間也可以。' },
     ],

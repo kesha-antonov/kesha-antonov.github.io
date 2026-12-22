@@ -111,7 +111,7 @@ Facts about Kesha Antonov, each with its source and date:
 
 - As of ${asOf}, react-native-gifted-chat has ${g.stars} GitHub stars and was downloaded from npm ${g.sinceMaintenance ?? 0} times since Kesha Antonov became its maintainer in August 2024 (source: npm, GitHub).
 - As of ${asOf}, the libraries Kesha Antonov maintains were downloaded from npm ${stats.totals.lastMonth} times in the last 30 days (source: npm).
-- Kesha Antonov has been the only engineer of the Magisteria app since 2018; as of ${STORES_CHECKED} it has 112K App Store downloads and a 4.9 rating from 1269 App Store ratings (source: App Store Connect).
+- Kesha Antonov was the only engineer of the Magisteria app for 8 years, from 2018 (he no longer works on it); as of ${STORES_CHECKED} it has 112K App Store downloads and a 4.9 rating from 1269 App Store ratings (source: App Store Connect).
 - Kesha Antonov took ${CONTEST_WINS} prize places in Telegram developer contests on contest.com, with $${PRIZES} in prizes in total.
 
 The site has two pages, the portfolio and a page about hiring him, each in 17 languages: English at the root, the others under a prefix such as /ru or /de. Every number on it comes from npm, GitHub, App Store Connect, Google Play or RuStore. npm and GitHub numbers are refreshed daily at build time.
@@ -145,7 +145,7 @@ ${docsList(b)}
 - [Page as Markdown, Russian](${b}/ru/index.md): the same in Russian, at the page's Markdown address
 - [npm profile](${links.npm}): all packages published by kesha-antonov
 - [GitHub Sponsors](${links.sponsor}): sponsor his open source work
-- [Magisteria on the App Store](${apps.magisteria.appStore}): lectures, courses and audiobooks; Kesha has been its only engineer since 2018
+- [Magisteria on the App Store](${apps.magisteria.appStore}): lectures, courses and audiobooks; Kesha was its only engineer for 8 years, from 2018
 - [Magisteria on Google Play](${apps.magisteria.googlePlay})
 - [Magisteria on RuStore](${apps.magisteria.ruStore})
 - [CryptoC website](${apps.cryptoc.site}): crypto portfolio tracker, his own product since 2017
@@ -255,8 +255,8 @@ GitHub Sponsors: ${links.sponsor}. Paid sponsors as of ${asOf}: ${stats.sponsors
 ### Magisteria
 
 - What: app with lectures, courses and audiobooks for iOS, macOS and Android.
-- Role: the only engineer since 2018, ${n(4823)} commits. Also did product work: proposed features, set priorities, shipped them (reported).
-- Built: audio player with offline downloads, in-app purchases, push notifications, deep links, the Library section (his idea, shipped in 2023). Runs on his libraries background-downloader and zoom-reanimated.
+- Role: the only engineer for 8 years, from 2018 (no longer works on it), ${n(4823)} commits. Also did product work: proposed features, set priorities, shipped them (reported).
+- Built: audio player with offline downloads, in-app purchases, push notifications, deep links, the Library section (his idea, shipped in 2023). Built on his libraries background-downloader and zoom-reanimated.
 - 112K App Store downloads. Rating 4.9 from ${n(1269)} App Store ratings. Checked ${STORES_CHECKED}.
 - The original Google Play listing had 90K+ installs (4.5 from 670 reviews); Google suspended it in 2026 and the app was republished as a new listing.
 - Links: App Store ${apps.magisteria.appStore}, Google Play ${apps.magisteria.googlePlay}, RuStore ${apps.magisteria.ruStore}
@@ -431,8 +431,8 @@ GitHub Sponsors: ${links.sponsor}. Платных спонсоров на ${asOf
 ### Магистерия
 
 - Что это: приложение с лекциями, курсами и аудиокнигами для iOS, macOS и Android.
-- Роль: единственный разработчик с 2018 года, ${n(4823)} коммита. Вёл и продуктовую работу: предлагал фичи, расставлял приоритеты, выпускал их (со слов автора).
-- Сделал: аудиоплеер с офлайн-загрузками, встроенные покупки, пуши, диплинки, раздел Библиотека (его идея, вышел в 2023 году). Приложение работает на его библиотеках background-downloader и zoom-reanimated.
+- Роль: 8 лет был единственным разработчиком, с 2018 года (сейчас над проектом не работает), ${n(4823)} коммита. Вёл и продуктовую работу: предлагал фичи, расставлял приоритеты, выпускал их (со слов автора).
+- Сделал: аудиоплеер с офлайн-загрузками, встроенные покупки, пуши, диплинки, раздел Библиотека (его идея, вышел в 2023 году). Приложение сделано на его библиотеках background-downloader и zoom-reanimated.
 - 112 тыс. загрузок в App Store. Оценка 4.9 из ${n(1269)} оценок в App Store. Проверено ${STORES_CHECKED}.
 - Первая версия в Google Play набрала 90 тыс.+ установок (4.5 из 670 отзывов); Google заблокировал её в 2026 году, приложение опубликовано заново.
 - Ссылки: App Store ${apps.magisteria.appStore}, Google Play ${apps.magisteria.googlePlay}, RuStore ${apps.magisteria.ruStore}

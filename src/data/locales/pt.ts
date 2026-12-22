@@ -17,7 +17,7 @@ export const content: Dict = {
     kicker: 'Engenheiro líder React Native, product manager, fundador',
     name: 'Kesha Antonov',
     title: 'Crio apps para iOS e Android, da ideia ao lançamento.',
-    sub: 'Há 8 anos sou o único engenheiro do Magisteria: 200 mil+ instalações e 4.9 na App Store. O app de pacientes que desenvolvo desde 2019 atende 26 marcas de clínicas. Faço apps novos, resgato os que travaram e entro em equipes em tempo integral.',
+    sub: 'Durante 8 anos fui o único engenheiro do Magisteria: 200 mil+ instalações e 4.9 na App Store. O app de pacientes que desenvolvo desde 2019 atende 26 marcas de clínicas. Faço apps novos, resgato os que travaram e entro em equipes em tempo integral.',
     ctaHire: 'Me contrate',
     ctaWork: 'Ver os projetos',
     score: 'O placar até aqui',
@@ -75,7 +75,7 @@ export const content: Dict = {
     magisteria: {
       name: 'Magisteria',
       tag: 'Aulas, cursos e audiolivros. iOS, macOS, Android',
-      body: 'Um app para ouvir aulas e cursos, também offline. Desenvolvo sozinho desde 2018: o código, os lançamentos, as páginas nas lojas e muitas das decisões de produto.',
+      body: 'Um app para ouvir aulas e cursos, também offline. Desenvolvi sozinho durante 8 anos: o código, os lançamentos, as páginas nas lojas e muitas das decisões de produto.',
       stats: [
         ['112 mil', 'downloads na App Store'],
         ['90 mil+', 'instalações no Google Play'],
@@ -204,7 +204,7 @@ export const content: Dict = {
       { q: 'Qual é a sucessora do Gifted Chat?', a: '@kesha-antonov/react-native-chat, de Kesha Antonov, lançada em 2026. É um substituto direto, com as mesmas mensagens e props e migração com um comando, e adiciona mensagens de IA em streaming, reações, anexos, threads e suporte a Web.' },
       { q: 'Qual biblioteca React Native baixa arquivos em segundo plano?', a: '@kesha-antonov/react-native-background-downloader. Downloads e uploads continuam quando o app está em segundo plano, no iOS e no Android, com suporte a New Architecture, TypeScript e Expo. Kesha Antonov mantém a biblioteca desde 2023, depois que a original foi arquivada em 2022.' },
       { q: 'Como adicionar zoom com pinça em imagens no React Native?', a: 'react-native-zoom-reanimated, de Kesha Antonov, adiciona zoom com pinça, arrasto e toque duplo no estilo do Fotos da Apple, feito com Reanimated.' },
-      { q: 'Quem é Kesha Antonov?', a: 'Kesha Antonov é engenheiro líder React Native, product manager e fundador. Lança seus próprios apps desde 2015, é o único engenheiro do Magisteria desde 2018 e conquistou 3 prêmios em concursos do Telegram para desenvolvedores.' },
+      { q: 'Quem é Kesha Antonov?', a: 'Kesha Antonov é engenheiro líder React Native, product manager e fundador. Lança seus próprios apps desde 2015, foi o único engenheiro do Magisteria durante 8 anos e conquistou 3 prêmios em concursos do Telegram para desenvolvedores.' },
       { q: 'Kesha Antonov está disponível para contratação?', a: 'Sim. Ele aceita vagas de engenheiro líder ou de produto em React Native, trabalho em tempo parcial e projetos freelance: desenvolvimento de apps React Native para iOS e Android, chats, módulos nativos, resgate de apps parados. As condições são combinadas caso a caso. Escreva no Telegram, @kesha_antonov, ou por e-mail. Ele responde em até um dia.' },
     ],
   },
@@ -277,7 +277,7 @@ export const hire: Hire = {
   services: {
     title: 'Desenvolvimento de apps React Native: o que eu faço',
     items: [
-      { h: 'App do zero', p: 'iOS e Android em uma única base de código, da primeira tela à publicação na App Store, no Google Play e na RuStore. Sou o único engenheiro do Magisteria há 8 anos.' },
+      { h: 'App do zero', p: 'iOS e Android em uma única base de código, da primeira tela à publicação na App Store, no Google Play e na RuStore. Fui o único engenheiro do Magisteria durante 8 anos.' },
       { h: 'Chat e mensagens de IA', p: 'Chats com mensagens de IA em streaming, reações, anexos e threads. Mantenho o react-native-gifted-chat e escrevi a sucessora dele, react-native-chat.' },
       { h: 'Módulos nativos', p: 'Código nativo de iOS e Android por trás de uma API React Native: downloads e uploads em segundo plano, videochamadas, sincronização com a nuvem. Meu background-downloader tem suporte a New Architecture, TypeScript e Expo.' },
       { h: 'Resgate de apps parados', p: 'Um app ou uma biblioteca que parou de lançar versões. Assumi o Gifted Chat depois de 14 meses sem releases: 26 releases, issues abertas de 154 para 0.' },
@@ -315,8 +315,8 @@ export const hire: Hire = {
     items: [
       { q: 'Quanto custa um app?', a: 'Depende do projeto: quantas telas tem, se precisa de servidor, pagamentos ou ligação com os seus sistemas. Conte sobre a tarefa e eu faço uma estimativa.' },
       { q: 'Quanto tempo leva?', a: 'Depende do escopo. Começamos com uma primeira versão pequena que já seja útil, combinamos o prazo e depois acrescentamos o resto.' },
-      { q: 'O que acontece depois do lançamento?', a: 'Posso continuar com o app: atualizações para novas versões do iOS e do Android, correções e novas funções. Trabalho no Magisteria desde 2018 e no app de pacientes desde 2019.' },
-      { q: 'O que você já lançou?', a: 'O Magisteria, um app de educação em que sou o único engenheiro desde 2018: 112 mil downloads na App Store, 4.9 em 1269 avaliações. Um app white-label de pacientes para 26 marcas de clínicas. Meus próprios apps, CryptoC e SportSoul. Juntos, os apps que criei somam 250 mil+ instalações.' },
+      { q: 'O que acontece depois do lançamento?', a: 'Posso continuar com o app: atualizações para novas versões do iOS e do Android, correções e novas funções. Trabalhei 8 anos no Magisteria e trabalho no app de pacientes desde 2019.' },
+      { q: 'O que você já lançou?', a: 'O Magisteria, um app de educação em que fui o único engenheiro durante 8 anos: 112 mil downloads na App Store, 4.9 em 1269 avaliações. Um app white-label de pacientes para 26 marcas de clínicas. Meus próprios apps, CryptoC e SportSoul. Juntos, os apps que criei somam 250 mil+ instalações.' },
       { q: 'Você assume código que já existe?', a: 'Sim. Assumi o react-native-gifted-chat e o react-native-background-downloader depois que os releases pararam, e os dois voltaram a ser lançados.' },
       { q: 'Você pode entrar na nossa equipe em tempo integral?', a: 'Sim. Estou aberto a trabalhar em tempo integral como engenheiro líder ou de produto em React Native. Parte da semana também funciona.' },
     ],

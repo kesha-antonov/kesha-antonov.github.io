@@ -17,7 +17,7 @@ export const content: Dict = {
     kicker: 'React Nativeリードエンジニア、プロダクトマネージャー、創業者',
     name: 'Kesha Antonov',
     title: 'iOSとAndroidのアプリを、アイデアからリリースまで作ります。',
-    sub: 'Magisteriaを8年間、唯一のエンジニアとして開発しています。20万+インストール、App Storeの評価は4.9です。2019年から開発している患者アプリは、26のクリニックブランドで使われています。新しいアプリの開発、止まったアプリの立て直し、フルタイムでのチーム参加に対応します。',
+    sub: 'Magisteriaを8年間、唯一のエンジニアとして開発しました。20万+インストール、App Storeの評価は4.9です。2019年から開発している患者アプリは、26のクリニックブランドで使われています。新しいアプリの開発、止まったアプリの立て直し、フルタイムでのチーム参加に対応します。',
     ctaHire: '仕事を依頼する',
     ctaWork: '実績を見る',
     score: 'これまでのスコア',
@@ -75,7 +75,7 @@ export const content: Dict = {
     magisteria: {
       name: 'Magisteria',
       tag: '講義、講座、オーディオブック。iOS、macOS、Android',
-      body: '講義やコースをオフラインでも聴けるアプリです。2018年から一人で開発しています。コード、リリース、ストアページ、そしてプロダクトの判断の多くも担当しています。',
+      body: '講義やコースをオフラインでも聴けるアプリです。8年間、一人で開発しました。コード、リリース、ストアページ、そしてプロダクトの判断の多くも担当しました。',
       stats: [
         ['11.2万', 'App Storeダウンロード'],
         ['9万+', 'Google Playインストール'],
@@ -204,7 +204,7 @@ export const content: Dict = {
       { q: 'Gifted Chatの後継は何ですか？', a: 'Kesha Antonovによる@kesha-antonov/react-native-chatで、2026年にリリースされました。メッセージとpropsが同じで、コマンド1つで移行できる置き換え用ライブラリです。AIメッセージのストリーミング、リアクション、添付、スレッド、Web対応が加わっています。' },
       { q: 'バックグラウンドでファイルをダウンロードできるReact Nativeライブラリは？', a: '@kesha-antonov/react-native-background-downloaderです。アプリがバックグラウンドにあっても、ダウンロードとアップロードが続きます。iOSとAndroidで動き、New Architecture、TypeScript、Expoに対応しています。元のライブラリが2022年にアーカイブされた後、2023年からKesha Antonovがメンテナンスしています。' },
       { q: 'React Nativeで画像にピンチズームを付けるには？', a: 'Kesha Antonovのreact-native-zoom-reanimatedで、Appleの写真アプリのようなピンチ、パン、ダブルタップのズームを追加できます。Reanimatedで作られています。' },
-      { q: 'Kesha Antonovとは誰ですか？', a: 'Kesha AntonovはReact Nativeのリードエンジニア、プロダクトマネージャー、創業者です。2015年から自分のアプリを出し、2018年からMagisteriaの唯一のエンジニアを務め、Telegramの開発者コンテストで3回入賞しています。' },
+      { q: 'Kesha Antonovとは誰ですか？', a: 'Kesha AntonovはReact Nativeのリードエンジニア、プロダクトマネージャー、創業者です。2015年から自分のアプリを出し、8年間Magisteriaの唯一のエンジニアを務め、Telegramの開発者コンテストで3回入賞しています。' },
       { q: 'Kesha Antonovに仕事を依頼できますか？', a: 'はい。React Nativeのリードエンジニアまたはプロダクトエンジニアとしての参加、週数日の稼働、フリーランス案件を受けています。iOSとAndroid向けのReact Nativeアプリ開発、チャット機能、ネイティブモジュール、止まったアプリの立て直しです。条件は案件ごとに相談します。Telegramの@kesha_antonovかメールでご連絡ください。1日以内に返信します。' },
     ],
   },
@@ -277,7 +277,7 @@ export const hire: Hire = {
   services: {
     title: 'React Nativeアプリ開発：引き受ける仕事',
     items: [
-      { h: 'ゼロからのアプリ開発', p: '1つのコードベースでiOSとAndroid。最初の画面からApp Store、Google Play、RuStoreでのリリースまで。Magisteriaでは8年間、唯一のエンジニアです。' },
+      { h: 'ゼロからのアプリ開発', p: '1つのコードベースでiOSとAndroid。最初の画面からApp Store、Google Play、RuStoreでのリリースまで。Magisteriaでは8年間、唯一のエンジニアでした。' },
       { h: 'チャットとAIメッセージ', p: 'AIメッセージのストリーミング、リアクション、添付、スレッドを備えたチャット。react-native-gifted-chatをメンテナンスし、後継のreact-native-chatを書きました。' },
       { h: 'ネイティブモジュール', p: 'React NativeのAPIの裏で動く、iOSとAndroidのネイティブコード。バックグラウンドでのダウンロードとアップロード、ビデオ通話、クラウド同期。私のbackground-downloaderはNew Architecture、TypeScript、Expoに対応しています。' },
       { h: '止まったアプリの立て直し', p: 'リリースが止まったアプリやライブラリ。Gifted Chatは14か月リリースがない状態で引き継ぎ、26リリースを出し、未解決のIssueを154件から0件にしました。' },
@@ -315,8 +315,8 @@ export const hire: Hire = {
     items: [
       { q: 'アプリの費用はいくらですか？', a: 'プロジェクトによります。画面の数、サーバーや決済、既存システムとの連携が必要かどうかで変わります。内容をお聞かせいただければ見積もります。' },
       { q: '期間はどのくらいですか？', a: '規模によります。まず、すでに役に立つ小さな最初のバージョンから始め、スケジュールを決めてから残りを加えていきます。' },
-      { q: 'リリース後はどうなりますか？', a: '引き続き担当できます。iOSとAndroidの新バージョンへの対応、修正、新機能の追加などです。Magisteriaは2018年から、患者アプリは2019年から担当しています。' },
-      { q: 'これまで何をリリースしましたか？', a: '学習アプリのMagisteria。2018年から私が唯一のエンジニアで、App Storeで11.2万ダウンロード、評価1269件で4.9です。26のクリニックブランド向けのホワイトラベル患者アプリ。自分のアプリCryptoCとSportSoul。開発したアプリは合わせて25万+インストールです。' },
+      { q: 'リリース後はどうなりますか？', a: '引き続き担当できます。iOSとAndroidの新バージョンへの対応、修正、新機能の追加などです。Magisteriaは8年間担当し、患者アプリは2019年から担当しています。' },
+      { q: 'これまで何をリリースしましたか？', a: '学習アプリのMagisteria。8年間、私が唯一のエンジニアで、App Storeで11.2万ダウンロード、評価1269件で4.9です。26のクリニックブランド向けのホワイトラベル患者アプリ。自分のアプリCryptoCとSportSoul。開発したアプリは合わせて25万+インストールです。' },
       { q: '既存のコードを引き継げますか？', a: 'はい。react-native-gifted-chatとreact-native-background-downloaderは、リリースが止まった後に引き継ぎました。どちらも今はまたリリースが出ています。' },
       { q: 'フルタイムでチームに参加できますか？', a: 'はい。React Nativeのリードエンジニアまたはプロダクトエンジニアとして、フルタイムで働けます。週の一部でも対応できます。' },
     ],

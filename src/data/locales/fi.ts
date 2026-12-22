@@ -17,7 +17,7 @@ export const content: Dict = {
     kicker: 'Johtava React Native -kehittäjä, tuotepäällikkö, perustaja',
     name: 'Kesha Antonov',
     title: 'Teen sovelluksia iOS:lle ja Androidille, ideasta julkaisuun.',
-    sub: 'Olen ollut 8 vuotta Magisterian ainoa kehittäjä: 200 t.+ asennusta ja 4.9 App Storessa. Potilassovellusta, jota olen kehittänyt vuodesta 2019, käyttää 26 klinikkabrändiä. Teen uusia sovelluksia, pelastan jumiin jääneitä ja liityn tiimeihin kokoaikaisesti.',
+    sub: 'Olin 8 vuotta Magisterian ainoa kehittäjä: 200 t.+ asennusta ja 4.9 App Storessa. Potilassovellusta, jota olen kehittänyt vuodesta 2019, käyttää 26 klinikkabrändiä. Teen uusia sovelluksia, pelastan jumiin jääneitä ja liityn tiimeihin kokoaikaisesti.',
     ctaHire: 'Palkkaa minut',
     ctaWork: 'Katso työt',
     score: 'Tilanne tähän mennessä',
@@ -75,7 +75,7 @@ export const content: Dict = {
     magisteria: {
       name: 'Magisteria',
       tag: 'Luentoja, kursseja ja äänikirjoja. iOS, macOS, Android',
-      body: 'Sovellus luentojen ja kurssien kuunteluun, myös ilman verkkoa. Olen kehittänyt sitä yksin vuodesta 2018: koodin, julkaisut, kauppasivut ja monet tuotepäätöksistä.',
+      body: 'Sovellus luentojen ja kurssien kuunteluun, myös ilman verkkoa. Kehitin sitä yksin 8 vuotta: koodin, julkaisut, kauppasivut ja monet tuotepäätöksistä.',
       stats: [
         ['112 t.', 'latausta App Storesta'],
         ['90 t.+', 'asennusta Google Playsta'],
@@ -204,7 +204,7 @@ export const content: Dict = {
       { q: 'Mikä on Gifted Chatin seuraaja?', a: 'Kesha Antonovin @kesha-antonov/react-native-chat, julkaistu 2026. Se on suora korvaaja: samat viestit ja propsit, migraatio yhdellä komennolla. Lisäksi siinä on striimatut tekoälyviestit, reaktiot, liitteet, ketjut ja Web-tuki.' },
       { q: 'Mikä React Native -kirjasto lataa tiedostoja taustalla?', a: '@kesha-antonov/react-native-background-downloader. Lataukset ja lähetykset jatkuvat, kun sovellus on taustalla, iOS:llä ja Androidilla. Tuki New Architecturelle, TypeScriptille ja Expolle. Kesha Antonov on ylläpitänyt sitä vuodesta 2023, kun alkuperäinen kirjasto oli arkistoitu vuonna 2022.' },
       { q: 'Miten lisään kuviin nipistyszoomin React Nativessa?', a: 'Kesha Antonovin react-native-zoom-reanimated lisää nipistys-, panorointi- ja kaksoisnapautuszoomin Apple Photosin tyyliin. Se on rakennettu Reanimatedin päälle.' },
-      { q: 'Kuka on Kesha Antonov?', a: 'Kesha Antonov on johtava React Native -kehittäjä, tuotepäällikkö ja perustaja. Hän on julkaissut omia sovelluksia vuodesta 2015, ollut Magisterian ainoa kehittäjä vuodesta 2018 ja saavuttanut 3 palkintosijaa Telegramin kehittäjäkilpailuissa.' },
+      { q: 'Kuka on Kesha Antonov?', a: 'Kesha Antonov on johtava React Native -kehittäjä, tuotepäällikkö ja perustaja. Hän on julkaissut omia sovelluksia vuodesta 2015, oli 8 vuotta Magisterian ainoa kehittäjä ja saavuttanut 3 palkintosijaa Telegramin kehittäjäkilpailuissa.' },
       { q: 'Voiko Kesha Antonovin palkata?', a: 'Kyllä. Hän ottaa vastaan React Native -lead- tai tuotekehittäjän rooleja, osa-aikaista työtä ja freelance-projekteja: React Native -sovelluskehitystä iOS:lle ja Androidille, chat-ominaisuuksia, natiivimoduuleja, jumiin jääneiden sovellusten pelastamista. Ehdoista sovitaan tapauskohtaisesti. Kirjoita Telegramissa, @kesha_antonov, tai sähköpostilla. Hän vastaa vuorokauden sisällä.' },
     ],
   },
@@ -277,7 +277,7 @@ export const hire: Hire = {
   services: {
     title: 'React Native -sovelluskehitys: mitä otan tehtäväksi',
     items: [
-      { h: 'Sovellus alusta asti', p: 'iOS ja Android yhdestä koodikannasta, ensimmäisestä näkymästä julkaisuun App Storessa, Google Playssa ja RuStoressa. Olen ollut Magisterian ainoa kehittäjä 8 vuotta.' },
+      { h: 'Sovellus alusta asti', p: 'iOS ja Android yhdestä koodikannasta, ensimmäisestä näkymästä julkaisuun App Storessa, Google Playssa ja RuStoressa. Olin Magisterian ainoa kehittäjä 8 vuotta.' },
       { h: 'Chat ja tekoälyviestit', p: 'Chatit, joissa on striimatut tekoälyviestit, reaktiot, liitteet ja ketjut. Ylläpidän react-native-gifted-chat-kirjastoa ja kirjoitin sen seuraajan, react-native-chat.' },
       { h: 'Natiivimoduulit', p: 'Natiivia iOS- ja Android-koodia React Native -API:n takana: taustalataukset ja -lähetykset, videopuhelut, pilvisynkronointi. background-downloader-kirjastoni tukee New Architecturea, TypeScriptiä ja Expoa.' },
       { h: 'Jumiin jääneen sovelluksen pelastus', p: 'Sovellus tai kirjasto, jonka julkaisut ovat pysähtyneet. Otin Gifted Chatin hoitooni 14 kuukauden julkaisutauon jälkeen: 26 julkaisua, avoimia issueita ennen 154, nyt 0.' },
@@ -315,8 +315,8 @@ export const hire: Hire = {
     items: [
       { q: 'Paljonko sovellus maksaa?', a: 'Se riippuu projektista: montako näkymää siinä on ja tarvitaanko palvelin, maksut tai yhteys järjestelmiisi. Kerro tehtävästä, niin teen arvion.' },
       { q: 'Kauanko se kestää?', a: 'Se riippuu laajuudesta. Aloitamme pienestä ensimmäisestä versiosta, josta on jo hyötyä, sovimme aikataulun ja lisäämme loput sen jälkeen.' },
-      { q: 'Mitä julkaisun jälkeen tapahtuu?', a: 'Voin jatkaa sovelluksen parissa: päivitykset uusiin iOS- ja Android-versioihin, korjaukset ja uudet ominaisuudet. Magisteriaa olen kehittänyt vuodesta 2018 ja potilassovellusta vuodesta 2019.' },
-      { q: 'Mitä olet julkaissut?', a: 'Magisterian, oppimissovelluksen, jonka ainoa kehittäjä olen ollut vuodesta 2018: 112 t. latausta App Storesta, 4.9 tähteä 1269 arviosta. White-label-potilassovelluksen 26 klinikkabrändille. Omat sovellukseni CryptoC ja SportSoul. Yhteensä tekemilläni sovelluksilla on 250 t.+ asennusta.' },
+      { q: 'Mitä julkaisun jälkeen tapahtuu?', a: 'Voin jatkaa sovelluksen parissa: päivitykset uusiin iOS- ja Android-versioihin, korjaukset ja uudet ominaisuudet. Magisteriaa kehitin 8 vuotta, ja potilassovellusta olen kehittänyt vuodesta 2019.' },
+      { q: 'Mitä olet julkaissut?', a: 'Magisterian, oppimissovelluksen, jonka ainoa kehittäjä olin 8 vuotta: 112 t. latausta App Storesta, 4.9 tähteä 1269 arviosta. White-label-potilassovelluksen 26 klinikkabrändille. Omat sovellukseni CryptoC ja SportSoul. Yhteensä tekemilläni sovelluksilla on 250 t.+ asennusta.' },
       { q: 'Otatko olemassa olevaa koodia hoitoosi?', a: 'Kyllä. Otin react-native-gifted-chat- ja react-native-background-downloader-kirjastot hoitooni, kun niiden julkaisut olivat pysähtyneet, ja molemmista ilmestyy taas julkaisuja.' },
       { q: 'Voitko liittyä tiimiimme kokoaikaisesti?', a: 'Kyllä. Olen avoin kokoaikaiselle työlle React Native -leadina tai tuotekehittäjänä. Myös osa viikosta käy.' },
     ],

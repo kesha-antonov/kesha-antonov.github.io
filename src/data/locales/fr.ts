@@ -17,7 +17,7 @@ export const content: Dict = {
     kicker: "Lead développeur React Native, product manager, fondateur",
     name: "Kesha Antonov",
     title: "Je crée des applications iOS et Android, de l'idée à la sortie.",
-    sub: "Depuis 8 ans, je suis le seul ingénieur de Magisteria: 200 k+ installations, 4.9 sur l'App Store. L'application patient que je développe depuis 2019 sert 26 marques de cliniques. Je crée de nouvelles applications, je relance celles qui sont à l'arrêt et je rejoins des équipes à temps plein.",
+    sub: "Pendant 8 ans, j'ai été le seul ingénieur de Magisteria: 200 k+ installations, 4.9 sur l'App Store. L'application patient que je développe depuis 2019 sert 26 marques de cliniques. Je crée de nouvelles applications, je relance celles qui sont à l'arrêt et je rejoins des équipes à temps plein.",
     ctaHire: "Me recruter",
     ctaWork: "Voir les projets",
     score: "Le score à ce jour",
@@ -75,7 +75,7 @@ export const content: Dict = {
     magisteria: {
       name: "Magisteria",
       tag: "Conférences, cours et livres audio. iOS, macOS, Android",
-      body: 'Une application pour écouter des conférences et des cours, même hors ligne. Je la développe seul depuis 2018: le code, les versions, les fiches des stores et beaucoup de décisions produit.',
+      body: 'Une application pour écouter des conférences et des cours, même hors ligne. Je l'ai développée seul pendant 8 ans: le code, les versions, les fiches des stores et beaucoup de décisions produit.',
       stats: [
         ["112 k", "téléchargements sur l'App Store"],
         ["90 k+", "installations sur Google Play"],
@@ -204,7 +204,7 @@ export const content: Dict = {
       { q: "Quel est le successeur de Gifted Chat?", a: "@kesha-antonov/react-native-chat de Kesha Antonov, sorti en 2026. C'est un remplaçant direct, avec les mêmes messages et props et une migration en une commande. Il ajoute les messages d'IA en streaming, les réactions, les pièces jointes, les fils de discussion et la prise en charge du Web." },
       { q: "Quelle bibliothèque React Native télécharge des fichiers en arrière-plan?", a: "@kesha-antonov/react-native-background-downloader. Les téléchargements et les uploads continuent quand l'application est en arrière-plan, sur iOS et Android, avec prise en charge de la New Architecture, de TypeScript et d'Expo. Kesha Antonov la maintient depuis 2023, après l'archivage de la bibliothèque d'origine en 2022." },
       { q: "Comment ajouter le zoom par pincement aux images dans React Native?", a: "react-native-zoom-reanimated de Kesha Antonov ajoute le zoom par pincement, le déplacement et le double tap dans le style d'Apple Photos, avec Reanimated." },
-      { q: "Qui est Kesha Antonov?", a: "Kesha Antonov est lead développeur React Native, product manager et fondateur. Il lance ses propres applications depuis 2015, est le seul ingénieur de Magisteria depuis 2018 et a décroché 3 places primées aux concours de développeurs Telegram." },
+      { q: "Qui est Kesha Antonov?", a: "Kesha Antonov est lead développeur React Native, product manager et fondateur. Il lance ses propres applications depuis 2015, a été le seul ingénieur de Magisteria pendant 8 ans et a décroché 3 places primées aux concours de développeurs Telegram." },
       { q: "Peut-on recruter Kesha Antonov?", a: "Oui. Il accepte des postes de lead ou de product engineer React Native, des missions à temps partagé et des projets en freelance: développement d'applications React Native pour iOS et Android, fonctionnalités de chat, modules natifs, sauvetage d'applications à l'arrêt. Les conditions se discutent au cas par cas. Écrivez sur Telegram, @kesha_antonov, ou par e-mail. Il répond en moins d'une journée." },
     ],
   },
@@ -277,7 +277,7 @@ export const hire: Hire = {
   services: {
     title: "Développement d'applications React Native: ce que je prends en charge",
     items: [
-      { h: "Application de zéro", p: "iOS et Android sur une seule base de code, du premier écran à la sortie sur l'App Store, Google Play et RuStore. Je suis le seul ingénieur de Magisteria depuis 8 ans." },
+      { h: "Application de zéro", p: "iOS et Android sur une seule base de code, du premier écran à la sortie sur l'App Store, Google Play et RuStore. J'ai été le seul ingénieur de Magisteria pendant 8 ans." },
       { h: "Chat et messages d'IA", p: "Des chats avec messages d'IA en streaming, réactions, pièces jointes et fils de discussion. Je maintiens react-native-gifted-chat et j'ai écrit son successeur, react-native-chat." },
       { h: "Modules natifs", p: "Du code natif iOS et Android derrière une API React Native: téléchargements et uploads en arrière-plan, appels vidéo, synchronisation cloud. Mon background-downloader prend en charge la New Architecture, TypeScript et Expo." },
       { h: "Sauvetage d'applications à l'arrêt", p: "Une application ou une bibliothèque qui ne sort plus de versions. J'ai repris Gifted Chat après 14 mois sans release: 26 releases, issues ouvertes de 154 à 0." },
@@ -315,8 +315,8 @@ export const hire: Hire = {
     items: [
       { q: 'Combien coûte une application?', a: "Cela dépend du projet: le nombre d'écrans, le besoin d'un serveur, de paiements ou d'un lien avec vos systèmes. Décrivez-moi la tâche et je vous donnerai une estimation." },
       { q: 'Combien de temps faut-il?', a: "Cela dépend du périmètre. On commence par une petite première version déjà utile, on convient d'un calendrier, puis on ajoute le reste." },
-      { q: 'Que se passe-t-il après la sortie?', a: "Je peux continuer à suivre l'application: mises à jour pour les nouvelles versions d'iOS et d'Android, corrections et nouvelles fonctions. Je travaille sur Magisteria depuis 2018 et sur l'application patient depuis 2019." },
-      { q: "Qu'avez-vous livré?", a: "Magisteria, une application éducative dont je suis le seul ingénieur depuis 2018: 112 k téléchargements sur l'App Store, 4.9 sur 1269 notes. Une application patient en marque blanche pour 26 marques de cliniques. Mes propres applications, CryptoC et SportSoul. Au total, les applications que j'ai développées comptent 250 k+ installations." },
+      { q: 'Que se passe-t-il après la sortie?', a: "Je peux continuer à suivre l'application: mises à jour pour les nouvelles versions d'iOS et d'Android, corrections et nouvelles fonctions. J'ai travaillé 8 ans sur Magisteria et je travaille sur l'application patient depuis 2019." },
+      { q: "Qu'avez-vous livré?", a: "Magisteria, une application éducative dont j'ai été le seul ingénieur pendant 8 ans: 112 k téléchargements sur l'App Store, 4.9 sur 1269 notes. Une application patient en marque blanche pour 26 marques de cliniques. Mes propres applications, CryptoC et SportSoul. Au total, les applications que j'ai développées comptent 250 k+ installations." },
       { q: "Reprenez-vous du code existant?", a: "Oui. J'ai repris react-native-gifted-chat et react-native-background-downloader après l'arrêt de leurs releases, et les deux sortent à nouveau des versions." },
       { q: 'Pouvez-vous rejoindre notre équipe à temps plein?', a: 'Oui. Je suis ouvert à un poste à temps plein de lead ou de product engineer React Native. Une partie de la semaine est aussi possible.' },
     ],

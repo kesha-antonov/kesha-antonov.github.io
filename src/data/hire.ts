@@ -24,7 +24,7 @@ const en = {
   services: {
     title: 'React Native app development: what I take on',
     items: [
-      { h: 'App from scratch', p: 'iOS and Android from one codebase, from the first screen to release in the App Store, Google Play and RuStore. I have been the only engineer of Magisteria for 8 years.' },
+      { h: 'App from scratch', p: 'iOS and Android from one codebase, from the first screen to release in the App Store, Google Play and RuStore. I was the only engineer of Magisteria for 8 years.' },
       { h: 'Chat and AI messages', p: 'Chats with streaming AI messages, reactions, attachments and threads. I maintain react-native-gifted-chat and wrote its successor, react-native-chat.' },
       { h: 'Native modules', p: 'Native iOS and Android code behind a React Native API: background downloads and uploads, video calls, cloud sync. My background-downloader supports the New Architecture, TypeScript and Expo.' },
       { h: 'Stalled app rescue', p: 'An app or a library that stopped shipping. I took over Gifted Chat after 14 months without a release: 26 releases, open issues from 154 down to 0.' },
@@ -62,8 +62,8 @@ const en = {
     items: [
       { q: 'How much does an app cost?', a: 'It depends on the project: how many screens it has, whether it needs a server, payments or a link to your systems. Tell me about the task and I will estimate it.' },
       { q: 'How long does it take?', a: 'It depends on the scope. We start with a small first version that is already useful, agree on a schedule and then add the rest.' },
-      { q: 'What happens after the release?', a: 'I can stay with the app: updates for new iOS and Android versions, fixes and new features. I have worked on Magisteria since 2018 and on the patient app since 2019.' },
-      { q: 'What have you shipped?', a: 'Magisteria, a learning app where I have been the only engineer since 2018: 112K App Store downloads, 4.9 from 1269 ratings. A white-label patient app for 26 clinic brands. My own apps CryptoC and SportSoul. Together the apps I built have 250K+ installs.' },
+      { q: 'What happens after the release?', a: 'I can stay with the app: updates for new iOS and Android versions, fixes and new features. I worked on Magisteria for 8 years and have worked on the patient app since 2019.' },
+      { q: 'What have you shipped?', a: 'Magisteria, a learning app where I was the only engineer for 8 years: 112K App Store downloads, 4.9 from 1269 ratings. A white-label patient app for 26 clinic brands. My own apps CryptoC and SportSoul. Together the apps I built have 250K+ installs.' },
       { q: 'Do you take over existing code?', a: 'Yes. I picked up react-native-gifted-chat and react-native-background-downloader after their releases stopped, and both ship again.' },
       { q: 'Can you join our team full time?', a: 'Yes. I am open to full-time work as a React Native lead or product engineer. Part of the week works too.' },
     ],
@@ -98,7 +98,7 @@ const ru: Hire = {
   services: {
     title: 'Разработка приложений на React Native: за что берусь',
     items: [
-      { h: 'Приложение с нуля', p: 'iOS и Android из одной кодовой базы, от первого экрана до релиза в App Store, Google Play и RuStore. Магистерию я 8 лет разрабатываю в одиночку.' },
+      { h: 'Приложение с нуля', p: 'iOS и Android из одной кодовой базы, от первого экрана до релиза в App Store, Google Play и RuStore. Магистерию я 8 лет разрабатывал в одиночку.' },
       { h: 'Чаты и AI-сообщения', p: 'Чаты со стримингом AI-сообщений, реакциями, вложениями и тредами. Поддерживаю react-native-gifted-chat и написал его преемника, react-native-chat.' },
       { h: 'Нативные модули', p: 'Нативный код для iOS и Android с API на React Native: фоновые загрузки и выгрузки, видеозвонки, синхронизация с облаком. Моя библиотека background-downloader поддерживает New Architecture, TypeScript и Expo.' },
       { h: 'Спасение буксующих приложений', p: 'Приложение или библиотека, где остановились релизы. Gifted Chat я взял после 14 месяцев без релизов: выпустил 26 релизов, открытых issues было 154, стало 0.' },
@@ -136,8 +136,8 @@ const ru: Hire = {
     items: [
       { q: 'Сколько стоит приложение?', a: 'Зависит от проекта: сколько в нём экранов, нужны ли сервер, оплата и связь с вашими системами. Расскажите о задаче, и я её оценю.' },
       { q: 'Сколько времени это займёт?', a: 'Зависит от объёма. Начинаем с небольшой первой версии, которая уже приносит пользу, договариваемся о сроках и потом добавляем остальное.' },
-      { q: 'Что будет после релиза?', a: 'Могу остаться с приложением: обновления под новые версии iOS и Android, исправления и новые функции. Магистерией занимаюсь с 2018 года, приложением для пациентов с 2019.' },
-      { q: 'Что вы уже выпустили?', a: 'Магистерию, образовательное приложение, где я единственный инженер с 2018 года: 112 тыс. загрузок в App Store, 4.9 по 1269 оценкам. White-label приложение пациента для 26 брендов клиник. Свои приложения CryptoC и SportSoul. Всего у приложений, которые я сделал, 250 тыс.+ установок.' },
+      { q: 'Что будет после релиза?', a: 'Могу остаться с приложением: обновления под новые версии iOS и Android, исправления и новые функции. Магистерией я занимался 8 лет, приложением для пациентов занимаюсь с 2019 года.' },
+      { q: 'Что вы уже выпустили?', a: 'Магистерию, образовательное приложение, где я 8 лет был единственным инженером: 112 тыс. загрузок в App Store, 4.9 по 1269 оценкам. White-label приложение пациента для 26 брендов клиник. Свои приложения CryptoC и SportSoul. Всего у приложений, которые я сделал, 250 тыс.+ установок.' },
       { q: 'Берёте ли вы чужой код?', a: 'Да. react-native-gifted-chat и react-native-background-downloader я подхватил, когда у них остановились релизы, и обе библиотеки снова выходят.' },
       { q: 'Можете выйти к нам на полный день?', a: 'Да. Готов работать на полный день ведущим или продуктовым инженером React Native. Часть недели тоже подходит.' },
     ],

@@ -17,7 +17,7 @@ export const content: Dict = {
     kicker: 'React Native 리드 엔지니어, 프로덕트 매니저, 창업자',
     name: 'Kesha Antonov',
     title: 'iOS와 Android 앱을 아이디어부터 출시까지 만듭니다.',
-    sub: '8년째 Magisteria의 유일한 엔지니어입니다. 설치 20만+, App Store 평점 4.9입니다. 2019년부터 개발해 온 환자 앱은 26개 병원 브랜드가 씁니다. 새 앱을 만들고, 멈춘 앱을 살리고, 팀에 풀타임으로 합류합니다.',
+    sub: '8년 동안 Magisteria의 유일한 엔지니어였습니다. 설치 20만+, App Store 평점 4.9입니다. 2019년부터 개발해 온 환자 앱은 26개 병원 브랜드가 씁니다. 새 앱을 만들고, 멈춘 앱을 살리고, 팀에 풀타임으로 합류합니다.',
     ctaHire: '일 의뢰하기',
     ctaWork: '작업 보기',
     score: '지금까지의 스코어',
@@ -75,7 +75,7 @@ export const content: Dict = {
     magisteria: {
       name: 'Magisteria',
       tag: '강의, 강좌, 오디오북. iOS, macOS, Android',
-      body: '강의와 강좌를 오프라인에서도 들을 수 있는 앱입니다. 2018년부터 혼자 개발하고 있습니다. 코드, 릴리스, 스토어 페이지는 물론 제품 결정의 상당 부분도 맡았습니다.',
+      body: '강의와 강좌를 오프라인에서도 들을 수 있는 앱입니다. 8년 동안 혼자 개발했습니다. 코드, 릴리스, 스토어 페이지는 물론 제품 결정의 상당 부분도 맡았습니다.',
       stats: [
         ['11.2만', 'App Store 다운로드'],
         ['9만+', 'Google Play 설치'],
@@ -204,7 +204,7 @@ export const content: Dict = {
       { q: 'Gifted Chat의 후속작은 무엇입니까?', a: 'Kesha Antonov가 만든 @kesha-antonov/react-native-chat이며, 2026년에 출시되었습니다. 메시지와 props가 같고 명령 하나로 마이그레이션하는 교체용 라이브러리입니다. AI 메시지 스트리밍, 리액션, 첨부, 스레드, Web 지원이 추가되었습니다.' },
       { q: '백그라운드에서 파일을 다운로드하는 React Native 라이브러리는 무엇입니까?', a: '@kesha-antonov/react-native-background-downloader입니다. 앱이 백그라운드에 있어도 다운로드와 업로드가 계속됩니다. iOS와 Android에서 동작하고 New Architecture, TypeScript, Expo를 지원합니다. 원본 라이브러리가 2022년에 아카이브된 뒤, 2023년부터 Kesha Antonov가 유지보수하고 있습니다.' },
       { q: 'React Native에서 이미지에 핀치 줌을 넣으려면 어떻게 합니까?', a: 'Kesha Antonov의 react-native-zoom-reanimated가 Apple 사진 앱 같은 핀치, 팬, 두 번 탭 확대를 넣어 줍니다. Reanimated 기반입니다.' },
-      { q: 'Kesha Antonov는 누구입니까?', a: 'Kesha Antonov는 React Native 리드 엔지니어이자 프로덕트 매니저, 창업자입니다. 2015년부터 자신의 앱을 출시했고, 2018년부터 Magisteria의 유일한 엔지니어이며, Telegram 개발자 콘테스트에서 3번 입상했습니다.' },
+      { q: 'Kesha Antonov는 누구입니까?', a: 'Kesha Antonov는 React Native 리드 엔지니어이자 프로덕트 매니저, 창업자입니다. 2015년부터 자신의 앱을 출시했고, 8년 동안 Magisteria의 유일한 엔지니어였으며, Telegram 개발자 콘테스트에서 3번 입상했습니다.' },
       { q: 'Kesha Antonov에게 일을 맡길 수 있습니까?', a: '네. React Native 리드 엔지니어 또는 프로덕트 엔지니어 역할, 파트타임 참여, 프리랜서 프로젝트를 받습니다. iOS와 Android용 React Native 앱 개발, 채팅 기능, 네이티브 모듈, 멈춘 앱 살리기입니다. 조건은 건마다 협의합니다. Telegram @kesha_antonov 또는 이메일로 연락해 주세요. 하루 안에 답장합니다.' },
     ],
   },
@@ -277,7 +277,7 @@ export const hire: Hire = {
   services: {
     title: 'React Native 앱 개발: 맡는 일',
     items: [
-      { h: '처음부터 만드는 앱', p: '코드베이스 하나로 iOS와 Android를 만듭니다. 첫 화면부터 App Store, Google Play, RuStore 출시까지. Magisteria에서는 8년째 유일한 엔지니어입니다.' },
+      { h: '처음부터 만드는 앱', p: '코드베이스 하나로 iOS와 Android를 만듭니다. 첫 화면부터 App Store, Google Play, RuStore 출시까지. Magisteria에서는 8년 동안 유일한 엔지니어였습니다.' },
       { h: '채팅과 AI 메시지', p: 'AI 메시지 스트리밍, 리액션, 첨부, 스레드가 있는 채팅. react-native-gifted-chat을 유지보수하고, 후속작 react-native-chat을 썼습니다.' },
       { h: '네이티브 모듈', p: 'React Native API 뒤에서 도는 iOS와 Android 네이티브 코드: 백그라운드 다운로드와 업로드, 영상 통화, 클라우드 동기화. 제 background-downloader는 New Architecture, TypeScript, Expo를 지원합니다.' },
       { h: '멈춘 앱 살리기', p: '릴리스가 끊긴 앱이나 라이브러리. Gifted Chat은 14개월 동안 릴리스가 없던 상태에서 넘겨받았습니다. 릴리스 26개, 열린 이슈는 154개에서 0개로.' },
@@ -315,8 +315,8 @@ export const hire: Hire = {
     items: [
       { q: '앱 개발 비용은 얼마입니까?', a: '프로젝트에 따라 다릅니다. 화면이 몇 개인지, 서버나 결제, 기존 시스템 연동이 필요한지에 달려 있습니다. 작업을 알려 주시면 산정해 드리겠습니다.' },
       { q: '얼마나 걸립니까?', a: '범위에 따라 다릅니다. 이미 쓸모 있는 작은 첫 버전으로 시작해 일정을 정하고, 나머지를 더해 갑니다.' },
-      { q: '출시 후에는 어떻게 됩니까?', a: '앱을 계속 맡을 수 있습니다. 새 iOS와 Android 버전 대응, 수정, 새 기능 추가 등입니다. Magisteria는 2018년부터, 환자 앱은 2019년부터 맡고 있습니다.' },
-      { q: '지금까지 무엇을 출시했습니까?', a: '학습 앱 Magisteria. 2018년부터 제가 유일한 엔지니어이고, App Store 다운로드 11.2만, 평가 1269개에 4.9입니다. 26개 병원 브랜드용 화이트 라벨 환자 앱. 제 앱 CryptoC와 SportSoul. 제가 만든 앱을 모두 합치면 25만+ 설치입니다.' },
+      { q: '출시 후에는 어떻게 됩니까?', a: '앱을 계속 맡을 수 있습니다. 새 iOS와 Android 버전 대응, 수정, 새 기능 추가 등입니다. Magisteria는 8년 동안 맡았고, 환자 앱은 2019년부터 맡고 있습니다.' },
+      { q: '지금까지 무엇을 출시했습니까?', a: '학습 앱 Magisteria. 8년 동안 제가 유일한 엔지니어였고, App Store 다운로드 11.2만, 평가 1269개에 4.9입니다. 26개 병원 브랜드용 화이트 라벨 환자 앱. 제 앱 CryptoC와 SportSoul. 제가 만든 앱을 모두 합치면 25만+ 설치입니다.' },
       { q: '기존 코드를 이어받기도 합니까?', a: '네. react-native-gifted-chat과 react-native-background-downloader는 릴리스가 끊긴 뒤에 제가 이어받았고, 둘 다 다시 릴리스되고 있습니다.' },
       { q: '우리 팀에 풀타임으로 합류할 수 있습니까?', a: '네. React Native 리드 또는 프로덕트 엔지니어로 풀타임 근무가 가능합니다. 일주일 중 일부만 일하는 방식도 됩니다.' },
     ],

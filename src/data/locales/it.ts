@@ -17,7 +17,7 @@ export const content: Dict = {
     kicker: 'Lead engineer React Native, product manager, founder',
     name: 'Kesha Antonov',
     title: "Creo app per iOS e Android, dall'idea al rilascio.",
-    sub: "Da 8 anni sono l'unico sviluppatore di Magisteria: 200 mila+ installazioni e 4.9 sull'App Store. L'app per i pazienti che sviluppo dal 2019 serve 26 marchi di cliniche. Creo app nuove, recupero quelle ferme ed entro nei team a tempo pieno.",
+    sub: "Per 8 anni sono stato l'unico sviluppatore di Magisteria: 200 mila+ installazioni e 4.9 sull'App Store. L'app per i pazienti che sviluppo dal 2019 serve 26 marchi di cliniche. Creo app nuove, recupero quelle ferme ed entro nei team a tempo pieno.",
     ctaHire: 'Lavora con me',
     ctaWork: 'Guarda i lavori',
     score: 'Il punteggio finora',
@@ -75,7 +75,7 @@ export const content: Dict = {
     magisteria: {
       name: 'Magisteria',
       tag: 'Lezioni, corsi e audiolibri. iOS, macOS, Android',
-      body: "Un'app per ascoltare lezioni e corsi, anche offline. La sviluppo da solo dal 2018: il codice, le release, le pagine negli store e molte delle decisioni di prodotto.",
+      body: "Un'app per ascoltare lezioni e corsi, anche offline. L'ho sviluppata da solo per 8 anni: il codice, le release, le pagine negli store e molte delle decisioni di prodotto.",
       stats: [
         ['112 mila', "download sull'App Store"],
         ['90 mila+', 'installazioni su Google Play'],
@@ -204,7 +204,7 @@ export const content: Dict = {
       { q: 'Quale libreria prende il posto di Gifted Chat?', a: '@kesha-antonov/react-native-chat di Kesha Antonov, uscita nel 2026. Sostituisce Gifted Chat senza riscritture, con gli stessi messaggi, le stesse props e una migrazione con un solo comando, e aggiunge messaggi IA in streaming, reazioni, allegati, thread e supporto Web.' },
       { q: 'Quale libreria React Native scarica i file in background?', a: "@kesha-antonov/react-native-background-downloader. Download e upload proseguono quando l'app è in background, su iOS e Android, con supporto a New Architecture, TypeScript ed Expo. Kesha Antonov la mantiene dal 2023, dopo che la libreria originale è stata archiviata nel 2022." },
       { q: 'Come aggiungo il pinch-to-zoom alle immagini in React Native?', a: 'react-native-zoom-reanimated di Kesha Antonov aggiunge lo zoom con pizzico, trascinamento e doppio tocco nello stile di Foto di Apple, costruito su Reanimated.' },
-      { q: 'Chi è Kesha Antonov?', a: "Kesha Antonov è lead engineer React Native, product manager e founder. Lancia app proprie dal 2015, è l'unico sviluppatore di Magisteria dal 2018 e ha ottenuto 3 piazzamenti a premio nei contest di Telegram per sviluppatori." },
+      { q: 'Chi è Kesha Antonov?', a: "Kesha Antonov è lead engineer React Native, product manager e founder. Lancia app proprie dal 2015, è stato l'unico sviluppatore di Magisteria per 8 anni e ha ottenuto 3 piazzamenti a premio nei contest di Telegram per sviluppatori." },
       { q: 'Kesha Antonov è disponibile per nuovi incarichi?', a: 'Sì. Accetta ruoli da lead engineer o product engineer React Native, collaborazioni part-time e progetti da freelance: sviluppo di app React Native per iOS e Android, chat, moduli nativi, recupero di app ferme. Le condizioni si definiscono caso per caso. Scrivi su Telegram, @kesha_antonov, o via email. Risponde entro un giorno.' },
     ],
   },
@@ -277,7 +277,7 @@ export const hire: Hire = {
   services: {
     title: 'Sviluppo di app React Native: di cosa mi occupo',
     items: [
-      { h: 'App da zero', p: "iOS e Android da un solo codice, dalla prima schermata alla pubblicazione su App Store, Google Play e RuStore. Da 8 anni sono l'unico sviluppatore di Magisteria." },
+      { h: 'App da zero', p: "iOS e Android da un solo codice, dalla prima schermata alla pubblicazione su App Store, Google Play e RuStore. Per 8 anni sono stato l'unico sviluppatore di Magisteria." },
       { h: 'Chat e messaggi IA', p: 'Chat con messaggi IA in streaming, reazioni, allegati e thread. Mantengo react-native-gifted-chat e ho scritto la libreria che ne prende il posto, react-native-chat.' },
       { h: 'Moduli nativi', p: "Codice nativo iOS e Android dietro un'API React Native: download e upload in background, videochiamate, sincronizzazione con il cloud. Il mio background-downloader supporta New Architecture, TypeScript ed Expo." },
       { h: 'Recupero di app ferme', p: "Un'app o una libreria che ha smesso di uscire. Ho preso in mano Gifted Chat dopo 14 mesi senza una release: 26 release, issue aperte da 154 a 0." },
@@ -315,8 +315,8 @@ export const hire: Hire = {
     items: [
       { q: "Quanto costa un'app?", a: 'Dipende dal progetto: quante schermate ha, se servono un server, i pagamenti o un collegamento ai tuoi sistemi. Raccontami il lavoro e ti do una stima.' },
       { q: 'Quanto tempo ci vuole?', a: 'Dipende da cosa va fatto. Si parte da una prima versione piccola ma già utile, si concordano i tempi e poi si aggiunge il resto.' },
-      { q: 'Cosa succede dopo il rilascio?', a: "Posso continuare a seguire l'app: aggiornamenti per le nuove versioni di iOS e Android, correzioni e nuove funzioni. Lavoro a Magisteria dal 2018 e all'app per i pazienti dal 2019." },
-      { q: 'Cosa hai pubblicato finora?', a: "Magisteria, un'app per lo studio di cui sono l'unico sviluppatore dal 2018: 112 mila download sull'App Store, 4.9 su 1269 valutazioni. Un'app white-label per i pazienti per 26 marchi di cliniche. Le mie app CryptoC e SportSoul. In totale le app che ho realizzato contano 250 mila+ installazioni." },
+      { q: 'Cosa succede dopo il rilascio?', a: "Posso continuare a seguire l'app: aggiornamenti per le nuove versioni di iOS e Android, correzioni e nuove funzioni. Ho lavorato a Magisteria per 8 anni e lavoro all'app per i pazienti dal 2019." },
+      { q: 'Cosa hai pubblicato finora?', a: "Magisteria, un'app per lo studio di cui sono stato l'unico sviluppatore per 8 anni: 112 mila download sull'App Store, 4.9 su 1269 valutazioni. Un'app white-label per i pazienti per 26 marchi di cliniche. Le mie app CryptoC e SportSoul. In totale le app che ho realizzato contano 250 mila+ installazioni." },
       { q: 'Prendi in mano codice già esistente?', a: 'Sì. Ho ripreso react-native-gifted-chat e react-native-background-downloader quando le release si erano fermate, ed entrambe sono tornate a uscire.' },
       { q: 'Puoi entrare nel nostro team a tempo pieno?', a: 'Sì. Sono disponibile a tempo pieno come lead o product engineer React Native. Va bene anche una parte della settimana.' },
     ],

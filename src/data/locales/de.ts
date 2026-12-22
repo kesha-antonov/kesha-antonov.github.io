@@ -17,7 +17,7 @@ export const content: Dict = {
     kicker: 'React Native Lead Engineer, Produktmanager, Gründer',
     name: 'Kesha Antonov',
     title: 'Ich baue Apps für iOS und Android, von der Idee bis zum Release.',
-    sub: 'Seit 8 Jahren bin ich der einzige Entwickler von Magisteria: 200 Tsd.+ Installationen, 4.9 im App Store. Die Patienten-App, an der ich seit 2019 arbeite, nutzen 26 Klinikmarken. Ich baue neue Apps, rette festgefahrene und steige in Vollzeit in Teams ein.',
+    sub: '8 Jahre lang war ich der einzige Entwickler von Magisteria: 200 Tsd.+ Installationen, 4.9 im App Store. Die Patienten-App, an der ich seit 2019 arbeite, nutzen 26 Klinikmarken. Ich baue neue Apps, rette festgefahrene und steige in Vollzeit in Teams ein.',
     ctaHire: 'Mich engagieren',
     ctaWork: 'Projekte ansehen',
     score: 'Der Zwischenstand',
@@ -75,7 +75,7 @@ export const content: Dict = {
     magisteria: {
       name: 'Magisteria',
       tag: 'Vorlesungen, Kurse und Hörbücher. iOS, macOS, Android',
-      body: 'Eine App zum Hören von Vorlesungen und Kursen, auch offline. Seit 2018 entwickle ich sie allein: Code, Releases, Store-Seiten und viele der Produktentscheidungen.',
+      body: 'Eine App zum Hören von Vorlesungen und Kursen, auch offline. 8 Jahre lang habe ich sie allein entwickelt: Code, Releases, Store-Seiten und viele der Produktentscheidungen.',
       stats: [
         ['112 Tsd.', 'Downloads im App Store'],
         ['90 Tsd.+', 'Installationen bei Google Play'],
@@ -204,7 +204,7 @@ export const content: Dict = {
       { q: 'Was ist der Nachfolger von Gifted Chat?', a: '@kesha-antonov/react-native-chat von Kesha Antonov, erschienen 2026. Ein Drop-in-Ersatz mit den gleichen Nachrichten und Props und einer Migration mit einem Befehl. Neu sind gestreamte KI-Nachrichten, Reaktionen, Anhänge, Threads und Web-Unterstützung.' },
       { q: 'Welche React-Native-Bibliothek lädt Dateien im Hintergrund herunter?', a: '@kesha-antonov/react-native-background-downloader. Downloads und Uploads laufen weiter, wenn die App im Hintergrund ist, auf iOS und Android, mit Unterstützung für New Architecture, TypeScript und Expo. Kesha Antonov pflegt sie seit 2023, nachdem die ursprüngliche Bibliothek 2022 archiviert wurde.' },
       { q: 'Wie baue ich Pinch-to-Zoom für Bilder in React Native ein?', a: 'react-native-zoom-reanimated von Kesha Antonov bringt Zoom per Pinch, Pan und Doppeltipp im Stil von Apple Fotos, gebaut auf Reanimated.' },
-      { q: 'Wer ist Kesha Antonov?', a: 'Kesha Antonov ist React Native Lead Engineer, Produktmanager und Gründer. Seit 2015 bringt er eigene Apps heraus, seit 2018 ist er der einzige Entwickler von Magisteria, und bei Telegram-Entwicklerwettbewerben belegte er 3 Preisplätze.' },
+      { q: 'Wer ist Kesha Antonov?', a: 'Kesha Antonov ist React Native Lead Engineer, Produktmanager und Gründer. Seit 2015 bringt er eigene Apps heraus, 8 Jahre lang war er der einzige Entwickler von Magisteria, und bei Telegram-Entwicklerwettbewerben belegte er 3 Preisplätze.' },
       { q: 'Kann man Kesha Antonov engagieren?', a: 'Ja. Er übernimmt Rollen als React Native Lead oder Product Engineer, Einsätze in Teilzeit und Freelance-Projekte: App-Entwicklung mit React Native für iOS und Android, Chat-Funktionen, native Module, Rettung festgefahrener Apps. Die Konditionen werden im Einzelfall besprochen. Schreiben Sie auf Telegram, @kesha_antonov, oder per E-Mail. Er antwortet innerhalb eines Tages.' },
     ],
   },
@@ -277,7 +277,7 @@ export const hire: Hire = {
   services: {
     title: 'App-Entwicklung mit React Native: was ich übernehme',
     items: [
-      { h: 'App von Grund auf', p: 'iOS und Android aus einer Codebasis, vom ersten Screen bis zum Release im App Store, bei Google Play und RuStore. Bei Magisteria bin ich seit 8 Jahren der einzige Entwickler.' },
+      { h: 'App von Grund auf', p: 'iOS und Android aus einer Codebasis, vom ersten Screen bis zum Release im App Store, bei Google Play und RuStore. Bei Magisteria war ich 8 Jahre lang der einzige Entwickler.' },
       { h: 'Chat und KI-Nachrichten', p: 'Chats mit gestreamten KI-Nachrichten, Reaktionen, Anhängen und Threads. Ich pflege react-native-gifted-chat und habe den Nachfolger geschrieben, react-native-chat.' },
       { h: 'Native Module', p: 'Nativer Code für iOS und Android hinter einer React-Native-API: Downloads und Uploads im Hintergrund, Videocalls, Cloud-Sync. Mein background-downloader unterstützt New Architecture, TypeScript und Expo.' },
       { h: 'Rettung festgefahrener Apps', p: 'Eine App oder Bibliothek, bei der keine Releases mehr kommen. Gifted Chat habe ich nach 14 Monaten ohne Release übernommen: 26 Releases, offene Issues von 154 auf 0.' },
@@ -315,8 +315,8 @@ export const hire: Hire = {
     items: [
       { q: 'Was kostet eine App?', a: 'Das hängt vom Projekt ab: wie viele Screens es gibt, ob ein Server, Zahlungen oder eine Anbindung an Ihre Systeme nötig sind. Beschreiben Sie mir die Aufgabe, und ich schätze sie ein.' },
       { q: 'Wie lange dauert es?', a: 'Das hängt vom Umfang ab. Wir beginnen mit einer kleinen ersten Version, die schon nützlich ist, vereinbaren einen Zeitplan und ergänzen dann den Rest.' },
-      { q: 'Was passiert nach dem Release?', a: 'Ich kann die App weiter betreuen: Updates für neue Versionen von iOS und Android, Fixes und neue Funktionen. An Magisteria arbeite ich seit 2018, an der Patienten-App seit 2019.' },
-      { q: 'Was haben Sie bisher veröffentlicht?', a: 'Magisteria, eine Lern-App, deren einziger Entwickler ich seit 2018 bin: 112 Tsd. Downloads im App Store, 4.9 bei 1269 Bewertungen. Eine White-Label-Patienten-App für 26 Klinikmarken. Meine eigenen Apps CryptoC und SportSoul. Zusammen haben meine Apps 250 Tsd.+ Installationen.' },
+      { q: 'Was passiert nach dem Release?', a: 'Ich kann die App weiter betreuen: Updates für neue Versionen von iOS und Android, Fixes und neue Funktionen. An Magisteria habe ich 8 Jahre gearbeitet, an der Patienten-App arbeite ich seit 2019.' },
+      { q: 'Was haben Sie bisher veröffentlicht?', a: 'Magisteria, eine Lern-App, deren einziger Entwickler ich 8 Jahre lang war: 112 Tsd. Downloads im App Store, 4.9 bei 1269 Bewertungen. Eine White-Label-Patienten-App für 26 Klinikmarken. Meine eigenen Apps CryptoC und SportSoul. Zusammen haben meine Apps 250 Tsd.+ Installationen.' },
       { q: 'Übernehmen Sie bestehenden Code?', a: 'Ja. Ich habe react-native-gifted-chat und react-native-background-downloader übernommen, als keine Releases mehr kamen, und beide erscheinen wieder regelmäßig.' },
       { q: 'Können Sie in Vollzeit in unser Team kommen?', a: 'Ja. Ich bin offen für eine Vollzeitstelle als React Native Lead oder Product Engineer. Ein Teil der Woche geht auch.' },
     ],
