@@ -16,8 +16,8 @@ export const content: Dict = {
   hero: {
     kicker: 'React Native 技術主管、產品經理、創辦人',
     name: 'Kesha Antonov',
-    title: '我接手停滯的產品，讓它重新成長。',
-    sub: 'react-native-gifted-chat 停更 14 個月後，我讓它重新動起來。我以唯一工程師的身分，把一款學習 App 做到 20萬+ 次安裝。從 2015 年起，我也持續推出自己的產品。',
+    title: '我開發 iOS 和 Android App，從想法到上架。',
+    sub: '8 年來我是 Magisteria 唯一的工程師：20萬+ 次安裝，App Store 評分 4.9。我從 2019 年起開發的病患 App，有 26 個診所品牌在使用。我開發新 App、搶救停滯的 App，也可以全職加入團隊。',
     ctaHire: '聘請我',
     ctaWork: '看作品',
     score: '目前戰績',
@@ -75,7 +75,7 @@ export const content: Dict = {
     magisteria: {
       name: 'Magisteria',
       tag: '講座、課程與有聲書。iOS、macOS、Android',
-      body: '2018 年起唯一的工程師，4823 次 commit。離線音訊、內購、推播與深層連結，都建立在我自己的函式庫上。',
+      body: '一款收聽講座與課程的 App，離線也能聽。從 2018 年起由我一人開發：程式碼、發版、商店頁面，還有許多產品決策。',
       stats: [
         ['11.2萬', 'App Store 下載'],
         ['9萬+', 'Google Play 安裝'],
@@ -97,7 +97,6 @@ export const content: Dict = {
       stats: [
         ['26', '個診所品牌，共用一套程式碼'],
         ['6 年以上', '我的主要客戶，自 2019 年起'],
-        ['5309', '次我的 commit，貢獻最多'],
         ['RU / EN / FR', '語言'],
       ],
       highlights: [
@@ -210,11 +209,10 @@ export const content: Dict = {
     ],
   },
   contact: {
-    income: '以月收入計，在 IT 薪資中的位置（Habr Career，2026）',
     eyebrow: '聯絡',
     title: '未完待續',
     lead: '一起打造下一個會成長的產品吧。',
-    body: '目前開放合作：React Native 技術主管或產品工程師、兼任，或以接案方式參與專案。條件視個案而定。iOS 與 Android 的 React Native App 開發、支援 AI 訊息串流的聊天、原生模組、搶救停滯的 App、ASO。',
+    body: '您的事業需要一款 App，或是現有的 App 停滯了嗎？跟我說說。您的團隊在找 React Native 技術主管嗎？我也可以全職加入。價格、時程與條件視專案而定。',
     email: '寄信給我',
     github: 'GitHub',
     sponsor: '贊助',
@@ -235,7 +233,6 @@ export const content: Dict = {
     sponsors: 'GitHub 付費贊助者',
     company: '公司',
     goal: (n: number, g: number) => `每月贊助者 ${n} / ${g}`,
-    top10: '前 10%',
     partnerProgram: '合作夥伴計畫',
     rncDemo: 'react-native-chat 示範',
     prevScreen: '上一個畫面',
@@ -273,7 +270,7 @@ export const hire: Hire = {
   hero: {
     kicker: 'React Native 工程師，開放合作',
     title: 'React Native 技術主管與接案工程師',
-    sub: '我從頭到尾打造 iOS 與 Android 的 React Native App：程式碼、發版和商店頁面。我維護 react-native-gifted-chat，我開發的 App 累計安裝 25萬+ 次。',
+    sub: '我完整開發 iOS 與 Android App：從最初的畫面，到 App Store 和 Google Play 上架，以及上架後的維護。我承接整個專案，也可以全職加入公司。我開發的 App 合計安裝 25萬+ 次。',
     cta: '在 Telegram 聯絡我',
     work: '看作品',
   },
@@ -298,27 +295,36 @@ export const hire: Hire = {
   ways: {
     title: '三種合作方式',
     items: [
-      { h: '技術主管', p: '我以技術主管或產品工程師的身分加入您的 React Native App：架構、程式碼、發版與產品決策。' },
-      { h: '兼任', p: '每週撥一部分時間給您的產品，同時兼顧我其他的工作。適合需要 React Native 技術主管、但不需要全職的團隊。' },
-      { h: '接案專案', p: '範圍明確、成果清楚的一件事：聊天功能、原生模組、遷移到 New Architecture、搶救專案。' },
+      { h: '專案', p: '從零打造整個 App，或單獨一項任務：聊天、原生模組、搶救停滯的 App。' },
+      { h: '全職', p: '我以技術主管或產品工程師的身分加入貴公司：架構、程式碼、發版與產品決策。' },
+      { h: '每週部分時間', p: '每週固定幾天投入您的產品，適合需要 React Native 技術主管、但不需要全職的團隊。' },
     ],
     note: '條件視個案而定。告訴我您需要什麼，我會說明我能怎麼幫忙。',
+  },
+  steps: {
+    title: '專案如何進行',
+    items: [
+      { h: '聊聊', p: '您透過 Telegram、電子郵件或通話說明需求。我會提問，並坦白告訴您我能不能幫上忙。' },
+      { h: '規劃', p: '我們先決定第一版要包含什麼，接著我估算您專案的價格與時程。' },
+      { h: '開發', p: '我分成短階段進行，每個階段您都能在自己的手機上試用。' },
+      { h: '上架', p: '我把 App 上架到商店，之後也可以繼續維護。' },
+    ],
   },
   faq: {
     title: '常見問題',
     items: [
-      { q: '您目前接受聘請嗎？', a: '是的。我接 React Native 技術主管或產品工程師的職位、兼任合作，以及接案專案。條件依個案討論。' },
-      { q: '您做哪些 React Native App 開發？', a: '從零開始的 iOS 與 Android App、支援 AI 訊息串流的聊天、原生模組、白牌 App、搶救停滯的 App，還有 ASO。' },
+      { q: '開發一款 App 要多少錢？', a: '視專案而定：有多少畫面，是否需要伺服器、付款功能，或與您的系統串接。告訴我需求，我會為您估價。' },
+      { q: '需要多久？', a: '視範圍而定。我們先從一個小而實用的第一版開始，談定時程，再加上其餘功能。' },
+      { q: '上架之後呢？', a: '我可以繼續負責這款 App：因應 iOS 與 Android 新版本的更新、修正與新功能。我從 2018 年起負責 Magisteria，從 2019 年起負責病患 App。' },
       { q: '您交付過什麼？', a: 'Magisteria，一款學習 App，我從 2018 年起是唯一的工程師：App Store 下載 11.2萬次，1269 則評分，4.9 分。為 26 個診所品牌做的白牌病患 App。我自己的 App CryptoC 和 SportSoul。我開發的 App 合計安裝 25萬+ 次。' },
-      { q: '您維護哪些開源函式庫？', a: 'react-native-gifted-chat、react-native-chat、react-native-zoom-reanimated、react-native-background-downloader、react-native-action-cable 和 react-native-cloud-sync。它們在 npm 上合計安裝 {npm} 次。' },
       { q: '您會接手既有的程式碼嗎？', a: '會。react-native-gifted-chat 和 react-native-background-downloader 都是在停止發版後由我接手的，現在兩者都恢復發版了。' },
-      { q: '要怎麼開始？', a: '請在 Telegram 找 @kesha_antonov，或寄電子郵件給我。告訴我 App 是做什麼的、卡在哪裡。我會在一天內回覆。' },
+      { q: '您可以全職加入我們的團隊嗎？', a: '可以。我願意全職擔任 React Native 技術主管或產品工程師，每週部分時間也可以。' },
     ],
   },
   contact: {
     title: '跟我聊聊您的 App',
     lead: '我會在一天內回覆。',
-    body: '請用 Telegram 或電子郵件聯絡：App 是做什麼的、目前進展到哪裡，以及您需要 React Native 工程師做什麼。',
+    body: '請透過 Telegram 或電子郵件告訴我，App 應該做什麼，或您的團隊需要技術主管做什麼。有個想法就可以開始。',
     back: '回到作品集',
   },
   homeLink: '聘請 React Native 工程師',

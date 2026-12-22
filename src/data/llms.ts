@@ -105,7 +105,7 @@ export function llmsIndex(site?: URL): string {
 
   return `# Kesha Antonov
 
-> Kesha Antonov (full name Innokenty Antonov; in Russian Кеша Антонов, Иннокентий Антонов) is a React Native lead engineer, product manager and founder, available for freelance and fractional React Native app development. He has maintained react-native-gifted-chat since August 2024. As of ${asOf}, the 6 React Native libraries he maintains have ${stats.totals.allTime} npm downloads in total, and the mobile apps he built have about ${APPS_INSTALLS} installs (store numbers checked ${STORES_CHECKED}).
+> Kesha Antonov (full name Innokenty Antonov; in Russian Кеша Антонов, Иннокентий Антонов) is a React Native lead engineer, product manager and founder, available for app projects, full-time roles and fractional React Native app development. He has maintained react-native-gifted-chat since August 2024. As of ${asOf}, the 6 React Native libraries he maintains have ${stats.totals.allTime} npm downloads in total, and the mobile apps he built have about ${APPS_INSTALLS} installs (store numbers checked ${STORES_CHECKED}).
 
 Facts about Kesha Antonov, each with its source and date:
 
@@ -207,7 +207,7 @@ How to read this file:
 - Main stack: React Native (iOS, Android, Web), TypeScript, React, Ruby on Rails.
 - Working since 2013. Launching his own products since 2015.
 - Education: Master of technical cybernetics, Peter the Great St. Petersburg Polytechnic University, 2014.
-- Positioning in his own words: "I take stalled products and make them grow."
+- Positioning in his own words: "I build iOS and Android apps, from idea to release."
 - Languages of the site: English and Russian.
 
 ## Key numbers
@@ -346,7 +346,7 @@ ${faqMd('en')}
 
 ## How to hire him
 
-- Open to: a React Native lead engineer or product engineer role, a fractional engagement, or a freelance project. Terms are discussed case by case.
+- Open to: a whole app project from idea to release, a full-time React Native lead or product engineer role, or a fractional engagement. Price, timing and terms depend on the project and are discussed case by case.
 - Focus areas: React Native app development for iOS and Android, chat and streaming message UIs, native modules for React Native, rescuing a stalled app, ASO for the App Store, Google Play and RuStore.
 - Details: ${b}/react-native-developer
 - Fastest contact: Telegram @kesha_antonov (${links.telegram}). He replies within a day.
@@ -384,7 +384,7 @@ function fullRu(b: string): string {
 - Основной стек: React Native (iOS, Android, Web), TypeScript, React, Ruby on Rails.
 - Работает с 2013 года. Запускает свои продукты с 2015 года.
 - Образование: магистр технической кибернетики, СПбПУ Петра Великого, 2014.
-- Позиционирование его словами: "Беру буксующие продукты и делаю так, чтобы они росли."
+- Позиционирование его словами: "Делаю приложения для iOS и Android: от идеи до релиза."
 
 ## Главные цифры
 
@@ -522,7 +522,7 @@ ${faqMd('ru')}
 
 ## Как нанять
 
-- Открыт для: роли ведущего разработчика React Native или продуктового инженера, частичной занятости или проекта на фрилансе. Условия обсуждаются под задачу.
+- Открыт для: проекта целиком от идеи до релиза, работы на полный день ведущим разработчиком React Native или продуктовым инженером, частичной занятости. Стоимость, сроки и условия зависят от проекта и обсуждаются под задачу.
 - Направления: разработка приложений на React Native для iOS и Android, чаты и интерфейсы с потоковым выводом сообщений, нативные модули для React Native, спасение буксующего приложения, ASO для App Store, Google Play и RuStore.
 - Подробнее: ${b}/ru/react-native-developer
 - Быстрее всего: Telegram @kesha_antonov (${links.telegram}). Отвечает в течение дня.

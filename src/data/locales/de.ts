@@ -16,8 +16,8 @@ export const content: Dict = {
   hero: {
     kicker: 'React Native Lead Engineer, Produktmanager, Gründer',
     name: 'Kesha Antonov',
-    title: 'Ich bringe festgefahrene Produkte wieder zum Wachsen.',
-    sub: 'Ich habe react-native-gifted-chat nach 14 Monaten ohne Release wiederbelebt. Eine Lern-App habe ich als einziger Entwickler auf 200 Tsd.+ Installationen gebracht. Seit 2015 bringe ich eigene Produkte auf den Markt.',
+    title: 'Ich baue Apps für iOS und Android, von der Idee bis zum Release.',
+    sub: 'Seit 8 Jahren bin ich der einzige Entwickler von Magisteria: 200 Tsd.+ Installationen, 4.9 im App Store. Die Patienten-App, an der ich seit 2019 arbeite, nutzen 26 Klinikmarken. Ich baue neue Apps, rette festgefahrene und steige in Vollzeit in Teams ein.',
     ctaHire: 'Mich engagieren',
     ctaWork: 'Projekte ansehen',
     score: 'Der Zwischenstand',
@@ -75,7 +75,7 @@ export const content: Dict = {
     magisteria: {
       name: 'Magisteria',
       tag: 'Vorlesungen, Kurse und Hörbücher. iOS, macOS, Android',
-      body: 'Einziger Entwickler seit 2018, 4823 Commits. Offline-Audio, Käufe, Push und Deep Links, gebaut auf meinen eigenen Bibliotheken.',
+      body: 'Eine App zum Hören von Vorlesungen und Kursen, auch offline. Seit 2018 entwickle ich sie allein: Code, Releases, Store-Seiten und viele der Produktentscheidungen.',
       stats: [
         ['112 Tsd.', 'Downloads im App Store'],
         ['90 Tsd.+', 'Installationen bei Google Play'],
@@ -97,7 +97,6 @@ export const content: Dict = {
       stats: [
         ['26', 'Klinikmarken aus einer Codebasis'],
         ['6+ Jahre', 'mein Hauptkunde, seit 2019'],
-        ['5309', 'meine Commits, die meisten im Projekt'],
         ['RU / EN / FR', 'Sprachen'],
       ],
       highlights: [
@@ -210,11 +209,10 @@ export const content: Dict = {
     ],
   },
   contact: {
-    income: 'der IT-Gehälter nach Monatseinkommen (Habr Career, 2026)',
     eyebrow: 'Kontakt',
     title: 'Fortsetzung folgt',
     lead: 'Bauen wir das Nächste, das wächst.',
-    body: 'Offen für Aufträge: als React Native Lead oder Product Engineer, in Teilzeit oder als Freelancer im Projekt. Die Konditionen hängen vom Fall ab. App-Entwicklung mit React Native für iOS und Android, Chats mit gestreamten KI-Nachrichten, native Module, Rettung festgefahrener Apps, ASO.',
+    body: 'Sie brauchen eine App für Ihr Unternehmen, oder Ihre jetzige steckt fest? Erzählen Sie mir davon. Sie suchen einen React Native Lead für Ihr Team? Ich bin auch für Vollzeit offen. Preis, Zeitplan und Konditionen hängen vom Projekt ab.',
     email: 'E-Mail schreiben',
     github: 'GitHub',
     sponsor: 'Sponsern',
@@ -235,7 +233,6 @@ export const content: Dict = {
     sponsors: 'Zahlende Sponsoren auf GitHub',
     company: 'Unternehmen',
     goal: (n: number, g: number) => `${n} von ${g} monatlichen Sponsoren`,
-    top10: 'Top 10%',
     partnerProgram: 'Partnerprogramm',
     rncDemo: 'Demo von react-native-chat',
     prevScreen: 'Vorheriger Bildschirm',
@@ -273,7 +270,7 @@ export const hire: Hire = {
   hero: {
     kicker: 'React-Native-Entwickler für Ihr Projekt',
     title: 'React Native Lead Engineer und Freelancer',
-    sub: 'Ich entwickle React-Native-Apps für iOS und Android von Anfang bis Ende: Code, Releases und Store-Einträge. Ich pflege react-native-gifted-chat, und meine Apps haben 250 Tsd.+ Installationen.',
+    sub: 'Ich entwickle Apps für iOS und Android von Anfang bis Ende: von den ersten Screens über App Store und Google Play bis zur Betreuung nach dem Release. Ich übernehme ganze Projekte und steige in Vollzeit in Unternehmen ein. Meine Apps haben 250 Tsd.+ Installationen.',
     cta: 'Auf Telegram schreiben',
     work: 'Projekte ansehen',
   },
@@ -298,27 +295,36 @@ export const hire: Hire = {
   ways: {
     title: 'Drei Wege der Zusammenarbeit',
     items: [
-      { h: 'Lead Engineer', p: 'Ich steige als Lead oder Product Engineer in Ihre React-Native-App ein: Architektur, Code, Releases und Produktentscheidungen.' },
-      { h: 'Teilzeit', p: 'Ein Teil der Woche für Ihr Produkt, neben meinen anderen Projekten. Für Teams, die einen React Native Lead brauchen, aber nicht in Vollzeit.' },
-      { h: 'Freelance-Projekt', p: 'Eine klar umrissene Aufgabe mit klarem Ergebnis: ein Chat, ein natives Modul, eine Migration auf die New Architecture, eine Rettung.' },
+      { h: 'Projekt', p: 'Eine ganze App von Grund auf oder eine einzelne Aufgabe: ein Chat, ein natives Modul, die Rettung einer festgefahrenen App.' },
+      { h: 'Vollzeit', p: 'Ich komme als Lead oder Product Engineer in Ihr Unternehmen: Architektur, Code, Releases und Produktentscheidungen.' },
+      { h: 'Teil der Woche', p: 'Feste Tage für Ihr Produkt. Für Teams, die einen React Native Lead brauchen, aber nicht in Vollzeit.' },
     ],
     note: 'Die Konditionen hängen vom Fall ab. Sagen Sie mir, was Sie brauchen, und ich sage Ihnen, wie ich helfen kann.',
+  },
+  steps: {
+    title: 'So läuft ein Projekt',
+    items: [
+      { h: 'Wir sprechen', p: 'Sie beschreiben die Aufgabe auf Telegram, per E-Mail oder im Gespräch. Ich stelle Fragen und sage ehrlich, ob ich helfen kann.' },
+      { h: 'Wir planen', p: 'Wir legen fest, was in die erste Version kommt. Danach schätze ich Preis und Dauer für Ihr Projekt.' },
+      { h: 'Ich entwickle', p: 'Ich arbeite in kurzen Etappen, und Sie testen jede auf Ihrem eigenen Telefon.' },
+      { h: 'Ich veröffentliche', p: 'Ich bringe die App in die Stores und kann sie danach weiter betreuen.' },
+    ],
   },
   faq: {
     title: 'Fragen und Antworten',
     items: [
-      { q: 'Kann man Sie engagieren?', a: 'Ja. Ich übernehme Rollen als React Native Lead oder Product Engineer, Einsätze in Teilzeit und Freelance-Projekte. Die Konditionen besprechen wir im Einzelfall.' },
-      { q: 'Welche Art von React-Native-Entwicklung machen Sie?', a: 'Apps für iOS und Android von Grund auf, Chats mit gestreamten KI-Nachrichten, native Module, White-Label-Apps, Rettung festgefahrener Apps und ASO.' },
+      { q: 'Was kostet eine App?', a: 'Das hängt vom Projekt ab: wie viele Screens es gibt, ob ein Server, Zahlungen oder eine Anbindung an Ihre Systeme nötig sind. Beschreiben Sie mir die Aufgabe, und ich schätze sie ein.' },
+      { q: 'Wie lange dauert es?', a: 'Das hängt vom Umfang ab. Wir beginnen mit einer kleinen ersten Version, die schon nützlich ist, vereinbaren einen Zeitplan und ergänzen dann den Rest.' },
+      { q: 'Was passiert nach dem Release?', a: 'Ich kann die App weiter betreuen: Updates für neue Versionen von iOS und Android, Fixes und neue Funktionen. An Magisteria arbeite ich seit 2018, an der Patienten-App seit 2019.' },
       { q: 'Was haben Sie bisher veröffentlicht?', a: 'Magisteria, eine Lern-App, deren einziger Entwickler ich seit 2018 bin: 112 Tsd. Downloads im App Store, 4.9 bei 1269 Bewertungen. Eine White-Label-Patienten-App für 26 Klinikmarken. Meine eigenen Apps CryptoC und SportSoul. Zusammen haben meine Apps 250 Tsd.+ Installationen.' },
-      { q: 'Welche Open-Source-Bibliotheken pflegen Sie?', a: 'react-native-gifted-chat, react-native-chat, react-native-zoom-reanimated, react-native-background-downloader, react-native-action-cable und react-native-cloud-sync. Zusammen haben sie {npm} npm-Installationen.' },
       { q: 'Übernehmen Sie bestehenden Code?', a: 'Ja. Ich habe react-native-gifted-chat und react-native-background-downloader übernommen, als keine Releases mehr kamen, und beide erscheinen wieder regelmäßig.' },
-      { q: 'Wie fange ich an?', a: 'Schreiben Sie mir auf Telegram, @kesha_antonov, oder per E-Mail. Sagen Sie mir, was die App macht und wo es hakt. Ich antworte innerhalb eines Tages.' },
+      { q: 'Können Sie in Vollzeit in unser Team kommen?', a: 'Ja. Ich bin offen für eine Vollzeitstelle als React Native Lead oder Product Engineer. Ein Teil der Woche geht auch.' },
     ],
   },
   contact: {
     title: 'Erzählen Sie mir von Ihrer App',
     lead: 'Ich antworte innerhalb eines Tages.',
-    body: 'Schreiben Sie auf Telegram oder per E-Mail: was die App macht, wo sie gerade steht und was Sie von einem React-Native-Entwickler brauchen.',
+    body: 'Schreiben Sie auf Telegram oder per E-Mail, was die App können soll oder was Ihr Team von einem Lead Engineer braucht. Für den Anfang reicht eine Idee.',
     back: 'Zurück zum Portfolio',
   },
   homeLink: 'React-Native-Entwickler buchen',

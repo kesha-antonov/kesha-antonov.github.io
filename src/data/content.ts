@@ -44,8 +44,8 @@ const en = {
   hero: {
     kicker: 'React Native lead engineer, product manager, founder',
     name: 'Kesha Antonov',
-    title: 'I take stalled products and make them grow.',
-    sub: 'I revived react-native-gifted-chat after 14 months without a release. I took a learning app to 200K+ installs as its only engineer. I have launched my own products since 2015.',
+    title: 'I build iOS and Android apps, from idea to release.',
+    sub: 'I have been the only engineer of Magisteria for 8 years: 200K+ installs, 4.9 in the App Store. The patient app I have built since 2019 serves 26 clinic brands. I take on new apps, rescue stalled ones and join teams full time.',
     ctaHire: 'Hire me',
     ctaWork: 'See the work',
     score: 'The score so far',
@@ -55,7 +55,7 @@ const en = {
     npm: 'npm installs of my libraries',
     month: 'installs last month',
     apps: 'installs of apps I built',
-    contests: 'Telegram contest wins',
+    contests: 'prize places in Telegram contests',
   },
   chat: {
     title: 'Ask me',
@@ -103,7 +103,7 @@ const en = {
     magisteria: {
       name: 'Magisteria',
       tag: 'Lectures, courses and audiobooks. iOS, macOS, Android',
-      body: 'The only engineer since 2018, 4823 commits. Offline audio, purchases, push and deep links, built on my own libraries.',
+      body: 'An app for listening to lectures and courses, offline too. I have built it alone since 2018: the code, the releases, the store pages and many of the product decisions.',
       stats: [
         ['112K', 'App Store downloads'],
         ['90K+', 'Google Play installs'],
@@ -125,7 +125,6 @@ const en = {
       stats: [
         ['26', 'clinic brands from one codebase'],
         ['6+ years', 'my main client, since 2019'],
-        ['5309', 'my commits, top contributor'],
         ['RU / EN / FR', 'languages'],
       ],
       highlights: [
@@ -221,7 +220,7 @@ const en = {
       ['2015', 'Founded SportSoul and built its web version, then iOS and Android apps.'],
       ['2017', 'Launched CryptoC: 31K downloads since.'],
       ['2018', 'SportSoul got into the FRII accelerator. Co-founded skill.surf. Became the engineer of Magisteria.'],
-      ['2019', 'Started the patient app, my main client since. First Telegram contest win.'],
+      ['2019', 'Started the patient app, my main client since. First prize place in a Telegram contest.'],
       ['2024', 'Took over react-native-gifted-chat. Built a Telegram farming game: 400K users at peak.'],
       ['2026', 'Launched react-native-chat and relaunched CryptoC.'],
     ],
@@ -238,11 +237,10 @@ const en = {
     ],
   },
   contact: {
-    income: 'of IT salaries by monthly income (Habr Career, 2026)',
     eyebrow: 'Contact',
     title: 'To be continued',
     lead: "Let's build the next thing that grows.",
-    body: 'Open to work: React Native lead or product engineer, fractional, or as a freelancer on a project. Terms depend on the case. React Native app development for iOS and Android, chats with streaming AI messages, native modules, stalled app rescue, ASO.',
+    body: 'Need an app for your business, or is your current one stuck? Tell me about it. Looking for a React Native lead for your team? I am open to full-time work too. Price, timing and terms depend on the project.',
     email: 'Email me',
     github: 'GitHub',
     sponsor: 'Sponsor',
@@ -259,11 +257,10 @@ const en = {
     month: 'last month',
     apps: 'installs of apps I built',
     gifted: 'Gifted Chat downloads on my watch',
-    wins: 'Telegram contest wins',
+    wins: 'prize places in Telegram contests',
     sponsors: 'Paid sponsors on GitHub',
     company: 'company',
     goal: (n: number, g: number) => `${n} of ${g} monthly sponsors`,
-    top10: 'Top 10%',
     partnerProgram: 'Partner program',
     rncDemo: 'react-native-chat demo',
     prevScreen: 'Previous screen',
@@ -306,8 +303,8 @@ const ru: Dict = {
   hero: {
     kicker: 'Ведущий разработчик React Native, продакт-менеджер, основатель',
     name: 'Кеша Антонов',
-    title: 'Беру буксующие продукты и делаю так, чтобы они росли.',
-    sub: 'Вернул к жизни react-native-gifted-chat после 14 месяцев без релизов. В одиночку довёл образовательное приложение до 200 тыс.+ установок. Свои продукты запускаю с 2015 года.',
+    title: 'Делаю приложения для iOS и Android: от идеи до релиза.',
+    sub: '8 лет один разрабатываю Магистерию: 200 тыс.+ установок, 4.9 в App Store. С 2019 года делаю приложение для пациентов, на нём работают 26 брендов клиник. Берусь за новые приложения, вытаскиваю застрявшие и выхожу в команду на полный день.',
     ctaHire: 'Нанять меня',
     ctaWork: 'Смотреть проекты',
     score: 'Счёт на сегодня',
@@ -317,7 +314,7 @@ const ru: Dict = {
     npm: 'установок моих библиотек в npm',
     month: 'установок за прошлый месяц',
     apps: 'установок моих приложений',
-    contests: 'победы в конкурсах Telegram',
+    contests: 'призовых места в конкурсах Telegram',
   },
   chat: {
     title: 'Спросите меня',
@@ -361,7 +358,7 @@ const ru: Dict = {
     magisteria: {
       name: 'Магистерия',
       tag: 'Лекции, курсы и аудиокниги. iOS, macOS, Android',
-      body: 'Единственный разработчик с 2018 года, 4823 коммита. Офлайн-аудио, покупки, пуши и диплинки на моих же библиотеках.',
+      body: 'Приложение, в котором слушают лекции и курсы, в том числе без интернета. С 2018 года делаю его один: код, релизы, страницы в сторах и многие продуктовые решения.',
       stats: [
         ['112 тыс.', 'загрузок в App Store'],
         ['90 тыс.+', 'установок в Google Play'],
@@ -383,7 +380,6 @@ const ru: Dict = {
       stats: [
         ['26', 'брендов клиник из одной кодовой базы'],
         ['6+ лет', 'мой главный клиент, с 2019 года'],
-        ['5309', 'моих коммитов, больше всех в проекте'],
         ['RU / EN / FR', 'три языка'],
       ],
       highlights: [
@@ -479,7 +475,7 @@ const ru: Dict = {
       ['2015', 'Основал SportSoul и сделал веб-версию, потом приложения для iOS и Android.'],
       ['2017', 'Запустил CryptoC: с тех пор 31 тыс. загрузок.'],
       ['2018', 'Попал с SportSoul в акселератор ФРИИ. Стал сооснователем студии skill.surf и разработчиком Магистерии.'],
-      ['2019', 'Начал делать приложение для пациентов, с тех пор это мой главный клиент. Первая победа в конкурсе Telegram.'],
+      ['2019', 'Начал делать приложение для пациентов, с тех пор это мой главный клиент. Первое призовое место в конкурсе Telegram.'],
       ['2024', 'Взял на поддержку react-native-gifted-chat. Сделал игру-ферму в Telegram: 400 тыс. пользователей на пике.'],
       ['2026', 'Запустил react-native-chat и перезапустил CryptoC.'],
     ],
@@ -496,11 +492,10 @@ const ru: Dict = {
     ],
   },
   contact: {
-    income: 'IT-зарплат по моему доходу в месяц (Хабр Карьера, 2026)',
     eyebrow: 'Контакты',
     title: 'Продолжение следует',
     lead: 'Давайте сделаем следующий продукт, который вырастет.',
-    body: 'Открыт к работе: ведущий или продуктовый инженер React Native, частичная занятость или проект на фрилансе. Условия обсуждаются под задачу. Разработка приложений на React Native для iOS и Android, чаты со стримингом AI-сообщений, нативные модули, спасение буксующих приложений, ASO.',
+    body: 'Нужно приложение для бизнеса или застряло то, что уже есть? Расскажите о задаче. Ищете ведущего разработчика React Native в команду? Готов и к работе на полный день. Стоимость, сроки и условия зависят от проекта.',
     email: 'Написать на почту',
     github: 'GitHub',
     sponsor: 'Поддержать',
@@ -516,11 +511,10 @@ const ru: Dict = {
     month: 'за прошлый месяц',
     apps: 'установок моих приложений',
     gifted: 'загрузок Gifted Chat за время моей поддержки',
-    wins: 'победы в конкурсах Telegram',
+    wins: 'призовых места в конкурсах Telegram',
     sponsors: 'Платные спонсоры на GitHub',
     company: 'компания',
     goal: (n: number, g: number) => `Ежемесячных спонсоров: ${n} из ${g}`,
-    top10: 'Топ-10%',
     partnerProgram: 'Партнёрская программа',
     rncDemo: 'Демо react-native-chat',
     prevScreen: 'Предыдущий экран',

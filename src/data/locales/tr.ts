@@ -16,8 +16,8 @@ export const content: Dict = {
   hero: {
     kicker: "React Native lead mühendisi, ürün yöneticisi, kurucu",
     name: "Kesha Antonov",
-    title: "Duraklamış ürünleri alır, büyütürüm.",
-    sub: "react-native-gifted-chat'i 14 ay süren sürümsüz dönemin ardından canlandırdım. Bir eğitim uygulamasını tek mühendisi olarak 200 B+ kuruluma taşıdım. 2015'ten beri kendi ürünlerimi çıkarıyorum.",
+    title: 'Fikirden yayına iOS ve Android uygulamaları geliştiriyorum.',
+    sub: "8 yıldır Magisteria'nın tek mühendisiyim: 200 B+ kurulum, App Store'da 4.9. 2019'dan beri geliştirdiğim hasta uygulamasını 26 klinik markası kullanıyor. Yeni uygulamalar yapıyor, duraklamış olanları kurtarıyor ve ekiplere tam zamanlı katılıyorum.",
     ctaHire: "Benimle çalışın",
     ctaWork: "İşleri görün",
     score: "Şu ana kadarki skor",
@@ -75,7 +75,7 @@ export const content: Dict = {
     magisteria: {
       name: "Magisteria",
       tag: "Dersler, kurslar ve sesli kitaplar. iOS, macOS, Android",
-      body: "2018'den beri tek mühendis, 4823 commit. Çevrimdışı ses, satın almalar, push bildirimleri ve deep link'ler, hepsi kendi kütüphanelerimle.",
+      body: "Ders ve kursların çevrimdışı da dinlenebildiği bir uygulama. 2018'den beri tek başıma geliştiriyorum: kod, sürümler, mağaza sayfaları ve ürün kararlarının birçoğu.",
       stats: [
         ["112 B", "App Store indirmesi"],
         ["90 B+", "Google Play kurulumu"],
@@ -97,7 +97,6 @@ export const content: Dict = {
       stats: [
         ["26", "klinik markası, tek kod tabanından"],
         ["6+ yıl", "2019'dan beri ana müşterim"],
-        ["5309", "commit'im var, en çok katkı benden"],
         ["RU / EN / FR", "diller"],
       ],
       highlights: [
@@ -210,11 +209,10 @@ export const content: Dict = {
     ],
   },
   contact: {
-    income: "BT maaşları içinde, aylık gelire göre (Habr Career, 2026)",
     eyebrow: "İletişim",
     title: "Devam edecek",
     lead: "Büyüyecek bir sonraki ürünü birlikte geliştirelim.",
-    body: "İşe açığım: React Native lead mühendisi ya da ürün mühendisi, yarı zamanlı ya da proje bazında freelance. Koşullar işe göre değişir. iOS ve Android için React Native uygulama geliştirme, akış halinde yapay zeka mesajlı sohbetler, native modüller, duraklamış uygulamaların kurtarılması, ASO.",
+    body: 'İşletmeniz için bir uygulamaya mı ihtiyacınız var, yoksa mevcut uygulamanız mı duraksadı? Bana anlatın. Ekibinize React Native lead mühendisi mi arıyorsunuz? Tam zamanlı çalışmaya da açığım. Fiyat, süre ve koşullar projeye göre değişir.',
     email: "E-posta gönderin",
     github: "GitHub",
     sponsor: "Sponsor olun",
@@ -235,7 +233,6 @@ export const content: Dict = {
     sponsors: "GitHub'daki ücretli sponsorlar",
     company: "şirket",
     goal: (n: number, g: number) => `Aylık sponsor: ${n} / ${g}`,
-    top10: "İlk %10",
     partnerProgram: "İş ortaklığı programı",
     rncDemo: "react-native-chat demosu",
     prevScreen: "Önceki ekran",
@@ -273,7 +270,7 @@ export const hire: Hire = {
   hero: {
     kicker: "Projeniz için React Native geliştirici",
     title: "React Native lead mühendisi ve freelancer",
-    sub: "iOS ve Android için React Native uygulamalarını baştan sona geliştiriyorum: kod, sürümler ve mağaza sayfaları. react-native-gifted-chat'in maintainer'ıyım; geliştirdiğim uygulamaların 250 B+ kurulumu var.",
+    sub: "iOS ve Android uygulamalarını baştan sona geliştiriyorum: ilk ekranlardan App Store'a, Google Play'e ve yayın sonrası desteğe kadar. Projeleri bütün olarak üstleniyor, şirketlere tam zamanlı katılıyorum. Geliştirdiğim uygulamaların 250 B+ kurulumu var.",
     cta: "Telegram'dan yazın",
     work: "İşleri görün",
   },
@@ -298,27 +295,36 @@ export const hire: Hire = {
   ways: {
     title: "Benimle çalışmanın üç yolu",
     items: [
-      { h: "Lead mühendis", p: "React Native uygulamanıza lead mühendis ya da ürün mühendisi olarak katılırım: mimari, kod, sürümler ve ürün kararları." },
-      { h: "Yarı zamanlı", p: "Haftanın bir kısmında, diğer işlerimin yanında sizin ürününüzde çalışırım. React Native lead'ine ihtiyacı olan ama tam zamanlı gerekmeyen ekipler için." },
-      { h: "Freelance proje", p: "Sonucu net, odaklı bir iş: bir sohbet, bir native modül, New Architecture'a geçiş, bir kurtarma." },
+      { h: 'Proje', p: 'Sıfırdan bütün bir uygulama ya da ayrı bir iş: bir sohbet, native bir modül, duraklamış bir uygulamanın kurtarılması.' },
+      { h: 'Tam zamanlı', p: 'Şirketinize lead ya da ürün mühendisi olarak katılırım: mimari, kod, sürümler ve ürün kararları.' },
+      { h: 'Haftanın bir bölümü', p: 'Ürününüze ayrılmış düzenli günler. React Native lead mühendisine ihtiyacı olan ama tam zamanlı aramayan ekipler için.' },
     ],
     note: "Koşullar işe göre değişir. Neye ihtiyacınız olduğunu anlatın, nasıl yardımcı olabileceğimi söyleyeyim.",
+  },
+  steps: {
+    title: 'Bir proje nasıl ilerler',
+    items: [
+      { h: 'Konuşuruz', p: "İşi Telegram'dan, e-postayla ya da bir görüşmede anlatırsınız. Sorular sorar, yardımcı olup olamayacağımı açıkça söylerim." },
+      { h: 'Planlarız', p: 'İlk sürümde nelerin olacağına karar veririz. Ardından projenizin fiyatını ve süresini tahmin ederim.' },
+      { h: 'Geliştiririm', p: 'Kısa aşamalarla çalışırım, siz de her aşamayı kendi telefonunuzda denersiniz.' },
+      { h: 'Yayınlarım', p: 'Uygulamayı mağazalarda yayınlarım ve sonrasında da destek verebilirim.' },
+    ],
   },
   faq: {
     title: "Sorular ve yanıtlar",
     items: [
-      { q: "Sizinle çalışmak mümkün mü?", a: "Evet. React Native lead mühendisi ya da ürün mühendisi rollerini, yarı zamanlı işleri ve freelance projeleri kabul ediyorum. Koşullar işe göre konuşulur." },
-      { q: "Ne tür React Native uygulama geliştirme işleri yapıyorsunuz?", a: "Sıfırdan iOS ve Android uygulamaları, akış halinde yapay zeka mesajlı sohbetler, native modüller, white-label uygulamalar, duraklamış uygulamaların kurtarılması ve ASO." },
+      { q: 'Bir uygulama ne kadara mal olur?', a: 'Projeye bağlı: kaç ekran olduğu, sunucu, ödeme ya da sistemlerinizle bağlantı gerekip gerekmediği. İşi anlatın, tahminimi söyleyeyim.' },
+      { q: 'Ne kadar sürer?', a: 'Kapsama bağlı. Şimdiden işe yarayan küçük bir ilk sürümle başlar, takvimde anlaşır, kalanını sonra ekleriz.' },
+      { q: 'Yayından sonra ne olur?', a: "Uygulamayla ilgilenmeye devam edebilirim: yeni iOS ve Android sürümleri için güncellemeler, düzeltmeler ve yeni özellikler. 2018'den beri Magisteria, 2019'dan beri hasta uygulaması üzerinde çalışıyorum." },
       { q: "Bugüne kadar neler çıkardınız?", a: "Magisteria: 2018'den beri tek mühendisi olduğum bir eğitim uygulaması; App Store'da 112 B indirme, 1269 değerlendirmeyle 4.9. 26 klinik markası için white-label bir hasta uygulaması. Kendi uygulamalarım CryptoC ve SportSoul. Geliştirdiğim uygulamaların toplamda 250 B+ kurulumu var." },
-      { q: "Hangi açık kaynak kütüphanelerin bakımını yapıyorsunuz?", a: "react-native-gifted-chat, react-native-chat, react-native-zoom-reanimated, react-native-background-downloader, react-native-action-cable ve react-native-cloud-sync. Toplamda {npm} npm kurulumları var." },
       { q: "Mevcut kodu devralıyor musunuz?", a: "Evet. react-native-gifted-chat ve react-native-background-downloader'ı sürümleri durduktan sonra devraldım; ikisi de yeniden sürüm çıkarıyor." },
-      { q: "Nasıl başlayabiliriz?", a: "Bana Telegram'dan, @kesha_antonov, ya da e-postayla yazın. Uygulamanın ne yaptığını ve nerede takıldığını anlatın. Bir gün içinde yanıt veririm." },
+      { q: 'Ekibimize tam zamanlı katılabilir misiniz?', a: 'Evet. React Native lead ya da ürün mühendisi olarak tam zamanlı çalışmaya açığım. Haftanın bir bölümü de olur.' },
     ],
   },
   contact: {
     title: "Uygulamanızı anlatın",
     lead: "Bir gün içinde yanıt veririm.",
-    body: "Telegram'dan ya da e-postayla yazın: uygulama ne yapıyor, şu an ne durumda ve bir React Native mühendisinden ne bekliyorsunuz.",
+    body: "Uygulamanın ne yapması gerektiğini ya da ekibinizin bir lead mühendisten ne beklediğini Telegram'dan veya e-postayla yazın. Başlamak için bir fikir yeterli.",
     back: "Portfolyoya dön",
   },
   homeLink: "Projeniz için React Native geliştirici",

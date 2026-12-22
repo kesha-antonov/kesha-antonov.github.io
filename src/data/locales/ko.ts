@@ -16,8 +16,8 @@ export const content: Dict = {
   hero: {
     kicker: 'React Native 리드 엔지니어, 프로덕트 매니저, 창업자',
     name: 'Kesha Antonov',
-    title: '멈춰 선 제품을 맡아 다시 성장시킵니다.',
-    sub: '14개월 동안 릴리스가 없던 react-native-gifted-chat을 되살렸습니다. 학습 앱을 유일한 엔지니어로서 20만+ 설치까지 키웠습니다. 2015년부터는 제 제품도 직접 출시하고 있습니다.',
+    title: 'iOS와 Android 앱을 아이디어부터 출시까지 만듭니다.',
+    sub: '8년째 Magisteria의 유일한 엔지니어입니다. 설치 20만+, App Store 평점 4.9입니다. 2019년부터 개발해 온 환자 앱은 26개 병원 브랜드가 씁니다. 새 앱을 만들고, 멈춘 앱을 살리고, 팀에 풀타임으로 합류합니다.',
     ctaHire: '일 의뢰하기',
     ctaWork: '작업 보기',
     score: '지금까지의 스코어',
@@ -75,7 +75,7 @@ export const content: Dict = {
     magisteria: {
       name: 'Magisteria',
       tag: '강의, 강좌, 오디오북. iOS, macOS, Android',
-      body: '2018년부터 유일한 엔지니어, 커밋 4823개. 오프라인 오디오, 결제, 푸시, 딥링크를 제 라이브러리 위에 만들었습니다.',
+      body: '강의와 강좌를 오프라인에서도 들을 수 있는 앱입니다. 2018년부터 혼자 개발하고 있습니다. 코드, 릴리스, 스토어 페이지는 물론 제품 결정의 상당 부분도 맡았습니다.',
       stats: [
         ['11.2만', 'App Store 다운로드'],
         ['9만+', 'Google Play 설치'],
@@ -97,7 +97,6 @@ export const content: Dict = {
       stats: [
         ['26', '코드베이스 하나로 운영하는 병원 브랜드'],
         ['6년 이상', '2019년부터 제 주 고객'],
-        ['5309', '제 커밋, 최다 기여자'],
         ['RU / EN / FR', '지원 언어'],
       ],
       highlights: [
@@ -210,11 +209,10 @@ export const content: Dict = {
     ],
   },
   contact: {
-    income: '월 소득 기준 IT 급여 중 (Habr Career, 2026년)',
     eyebrow: '연락처',
     title: '다음 편에 계속',
     lead: '다음에 성장할 제품을 함께 만듭시다.',
-    body: '일을 받고 있습니다. React Native 리드 엔지니어 또는 프로덕트 엔지니어, 파트타임 참여, 프로젝트 단위 프리랜서. 조건은 건에 따라 다릅니다. iOS와 Android용 React Native 앱 개발, AI 메시지 스트리밍이 있는 채팅, 네이티브 모듈, 멈춘 앱 살리기, ASO.',
+    body: '사업에 앱이 필요합니까, 아니면 지금 앱이 멈춰 있습니까? 이야기해 주세요. 팀에 React Native 리드가 필요하다면 풀타임도 가능합니다. 비용, 일정, 조건은 프로젝트에 따라 다릅니다.',
     email: '이메일 보내기',
     github: 'GitHub',
     sponsor: '후원하기',
@@ -235,7 +233,6 @@ export const content: Dict = {
     sponsors: 'GitHub 유료 후원자',
     company: '기업',
     goal: (n: number, g: number) => `월간 후원자 ${g}명 중 ${n}명`,
-    top10: '상위 10%',
     partnerProgram: '파트너 프로그램',
     rncDemo: 'react-native-chat 데모',
     prevScreen: '이전 화면',
@@ -273,7 +270,7 @@ export const hire: Hire = {
   hero: {
     kicker: 'React Native 개발자, 의뢰 받습니다',
     title: 'React Native 리드 엔지니어, 프리랜서',
-    sub: 'iOS와 Android용 React Native 앱을 코드, 릴리스, 스토어 페이지까지 처음부터 끝까지 만듭니다. react-native-gifted-chat을 유지보수하고 있고, 제가 만든 앱은 25만+ 설치를 기록했습니다.',
+    sub: 'iOS와 Android 앱을 처음부터 끝까지 만듭니다. 첫 화면부터 App Store와 Google Play 출시, 출시 후 지원까지 맡습니다. 프로젝트 전체를 맡거나 회사에 풀타임으로 합류합니다. 제가 만든 앱은 모두 25만+ 설치입니다.',
     cta: 'Telegram으로 연락',
     work: '작업 보기',
   },
@@ -298,27 +295,36 @@ export const hire: Hire = {
   ways: {
     title: '함께 일하는 세 가지 방식',
     items: [
-      { h: '리드 엔지니어', p: 'React Native 앱의 리드 엔지니어 또는 프로덕트 엔지니어로 합류합니다. 아키텍처, 코드, 릴리스, 제품 결정까지 맡습니다.' },
-      { h: '파트타임', p: '일주일 중 일부를 귀사 제품에 쓰고, 다른 일과 병행합니다. React Native 리드가 필요하지만 풀타임까지는 아닌 팀에 맞습니다.' },
-      { h: '프리랜서 프로젝트', p: '결과가 분명한 한 가지 작업: 채팅, 네이티브 모듈, New Architecture 마이그레이션, 멈춘 앱 살리기.' },
+      { h: '프로젝트', p: '처음부터 만드는 앱 전체 또는 개별 작업: 채팅, 네이티브 모듈, 멈춘 앱 살리기.' },
+      { h: '풀타임', p: '리드 또는 프로덕트 엔지니어로 회사에 합류합니다. 아키텍처, 코드, 릴리스, 제품 결정을 맡습니다.' },
+      { h: '일주일 중 일부', p: '정해진 요일에 제품을 맡습니다. React Native 리드가 필요하지만 풀타임까지는 아닌 팀에 맞습니다.' },
     ],
     note: '조건은 건에 따라 다릅니다. 필요한 것을 알려 주시면 어떻게 도울 수 있는지 말씀드리겠습니다.',
+  },
+  steps: {
+    title: '프로젝트 진행 방식',
+    items: [
+      { h: '상담', p: 'Telegram, 이메일 또는 통화로 작업을 설명해 주세요. 질문을 드리고, 도울 수 있는지 솔직하게 말씀드립니다.' },
+      { h: '계획', p: '첫 버전에 무엇을 넣을지 정합니다. 그다음 프로젝트의 비용과 일정을 산정합니다.' },
+      { h: '개발', p: '짧은 단계로 나누어 작업하고, 단계마다 직접 휴대폰에서 써 보실 수 있습니다.' },
+      { h: '출시', p: '앱을 스토어에 출시하고, 이후 지원도 계속할 수 있습니다.' },
+    ],
   },
   faq: {
     title: '질문과 답변',
     items: [
-      { q: '일을 맡길 수 있습니까?', a: '네. React Native 리드 엔지니어 또는 프로덕트 엔지니어 역할, 파트타임 참여, 프리랜서 프로젝트를 받습니다. 조건은 건마다 협의합니다.' },
-      { q: '어떤 React Native 앱 개발을 합니까?', a: 'iOS와 Android 앱을 처음부터 만드는 일, AI 메시지 스트리밍이 있는 채팅, 네이티브 모듈, 화이트 라벨 앱, 멈춘 앱 살리기, ASO입니다.' },
+      { q: '앱 개발 비용은 얼마입니까?', a: '프로젝트에 따라 다릅니다. 화면이 몇 개인지, 서버나 결제, 기존 시스템 연동이 필요한지에 달려 있습니다. 작업을 알려 주시면 산정해 드리겠습니다.' },
+      { q: '얼마나 걸립니까?', a: '범위에 따라 다릅니다. 이미 쓸모 있는 작은 첫 버전으로 시작해 일정을 정하고, 나머지를 더해 갑니다.' },
+      { q: '출시 후에는 어떻게 됩니까?', a: '앱을 계속 맡을 수 있습니다. 새 iOS와 Android 버전 대응, 수정, 새 기능 추가 등입니다. Magisteria는 2018년부터, 환자 앱은 2019년부터 맡고 있습니다.' },
       { q: '지금까지 무엇을 출시했습니까?', a: '학습 앱 Magisteria. 2018년부터 제가 유일한 엔지니어이고, App Store 다운로드 11.2만, 평가 1269개에 4.9입니다. 26개 병원 브랜드용 화이트 라벨 환자 앱. 제 앱 CryptoC와 SportSoul. 제가 만든 앱을 모두 합치면 25만+ 설치입니다.' },
-      { q: '어떤 오픈소스 라이브러리를 유지보수합니까?', a: 'react-native-gifted-chat, react-native-chat, react-native-zoom-reanimated, react-native-background-downloader, react-native-action-cable, react-native-cloud-sync입니다. 모두 합쳐 npm 설치 {npm}회입니다.' },
       { q: '기존 코드를 이어받기도 합니까?', a: '네. react-native-gifted-chat과 react-native-background-downloader는 릴리스가 끊긴 뒤에 제가 이어받았고, 둘 다 다시 릴리스되고 있습니다.' },
-      { q: '어떻게 시작하면 됩니까?', a: 'Telegram @kesha_antonov 또는 이메일로 연락해 주세요. 앱이 무엇을 하는지, 어디에서 막혔는지 알려 주세요. 하루 안에 답장합니다.' },
+      { q: '우리 팀에 풀타임으로 합류할 수 있습니까?', a: '네. React Native 리드 또는 프로덕트 엔지니어로 풀타임 근무가 가능합니다. 일주일 중 일부만 일하는 방식도 됩니다.' },
     ],
   },
   contact: {
     title: '앱 이야기를 들려주세요',
     lead: '하루 안에 답장합니다.',
-    body: 'Telegram이나 이메일로 알려 주세요. 앱이 무엇을 하는지, 지금 어떤 상태인지, React Native 엔지니어에게 무엇이 필요한지.',
+    body: '앱이 무엇을 해야 하는지, 또는 팀이 리드 엔지니어에게 무엇을 원하는지 Telegram이나 이메일로 알려 주세요. 아이디어만 있어도 시작할 수 있습니다.',
     back: '포트폴리오로 돌아가기',
   },
   homeLink: 'React Native 개발자 채용',

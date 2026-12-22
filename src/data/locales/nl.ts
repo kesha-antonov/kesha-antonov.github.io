@@ -16,8 +16,8 @@ export const content: Dict = {
   hero: {
     kicker: 'React Native lead engineer, productmanager, oprichter',
     name: 'Kesha Antonov',
-    title: 'Ik pak vastgelopen producten op en laat ze groeien.',
-    sub: 'Ik bracht react-native-gifted-chat weer tot leven na 14 maanden zonder release. Als enige engineer bracht ik een leerapp naar 200K+ installaties. Sinds 2015 lanceer ik mijn eigen producten.',
+    title: 'Ik bouw apps voor iOS en Android, van idee tot release.',
+    sub: 'Ik ben al 8 jaar de enige engineer van Magisteria: 200K+ installaties en een 4.9 in de App Store. De patiëntenapp waar ik sinds 2019 aan werk, wordt gebruikt door 26 kliniekmerken. Ik bouw nieuwe apps, red vastgelopen apps en kom fulltime in teams werken.',
     ctaHire: 'Huur me in',
     ctaWork: 'Bekijk het werk',
     score: 'De stand tot nu toe',
@@ -75,7 +75,7 @@ export const content: Dict = {
     magisteria: {
       name: 'Magisteria',
       tag: 'Colleges, cursussen en luisterboeken. iOS, macOS, Android',
-      body: 'De enige engineer sinds 2018, 4823 commits. Offline audio, aankopen, push en deep links, gebouwd op mijn eigen libraries.',
+      body: "Een app om lezingen en cursussen te beluisteren, ook offline. Ik bouw hem sinds 2018 alleen: de code, de releases, de storepagina's en veel van de productbeslissingen.",
       stats: [
         ['112K', 'downloads in de App Store'],
         ['90K+', 'installaties via Google Play'],
@@ -97,7 +97,6 @@ export const content: Dict = {
       stats: [
         ['26', 'kliniekmerken uit één codebase'],
         ['6+ jaar', 'mijn grootste klant, sinds 2019'],
-        ['5309', 'commits van mij, de meeste in het project'],
         ['RU / EN / FR', 'talen'],
       ],
       highlights: [
@@ -210,11 +209,10 @@ export const content: Dict = {
     ],
   },
   contact: {
-    income: 'van de IT-salarissen naar maandinkomen (Habr Career, 2026)',
     eyebrow: 'Contact',
     title: 'Wordt vervolgd',
     lead: 'Laten we het volgende bouwen dat groeit.',
-    body: 'Beschikbaar voor werk: als React Native lead of product engineer, parttime, of als freelancer op een project. De voorwaarden hangen af van de opdracht. React Native-apps ontwikkelen voor iOS en Android, chats met streamende AI-berichten, native modules, vastgelopen apps redden, ASO.',
+    body: 'Heb je een app nodig voor je bedrijf, of zit je huidige app vast? Vertel me erover. Zoek je een React Native lead voor je team? Ik sta ook open voor fulltime werk. Prijs, planning en voorwaarden hangen af van het project.',
     email: 'Mail me',
     github: 'GitHub',
     sponsor: 'Sponsor',
@@ -235,7 +233,6 @@ export const content: Dict = {
     sponsors: 'Betalende sponsors op GitHub',
     company: 'bedrijf',
     goal: (n: number, g: number) => `${n} van ${g} maandelijkse sponsors`,
-    top10: 'Top 10%',
     partnerProgram: 'Partnerprogramma',
     rncDemo: 'Demo van react-native-chat',
     prevScreen: 'Vorig scherm',
@@ -273,7 +270,7 @@ export const hire: Hire = {
   hero: {
     kicker: 'React Native-ontwikkelaar inhuren',
     title: 'React Native lead engineer en freelancer',
-    sub: 'Ik bouw React Native-apps voor iOS en Android van begin tot eind: code, releases en storepagina\'s. Ik onderhoud react-native-gifted-chat, en de apps die ik bouwde hebben 250K+ installaties.',
+    sub: 'Ik bouw apps voor iOS en Android van begin tot eind: van de eerste schermen tot de App Store, Google Play en ondersteuning na de release. Ik neem hele projecten aan en kom fulltime bij bedrijven werken. De apps die ik bouwde hebben 250K+ installaties.',
     cta: 'Stuur een bericht op Telegram',
     work: 'Bekijk het werk',
   },
@@ -298,27 +295,36 @@ export const hire: Hire = {
   ways: {
     title: 'Drie manieren om met me te werken',
     items: [
-      { h: 'Lead engineer', p: 'Ik stap in als lead of product engineer van je React Native-app: architectuur, code, releases en productkeuzes.' },
-      { h: 'Parttime', p: 'Een deel van de week aan jouw product, naast mijn andere werk. Voor een team dat een React Native lead nodig heeft, maar niet fulltime.' },
-      { h: 'Freelance project', p: 'Een afgebakend stuk werk met een duidelijk resultaat: een chat, een native module, een migratie naar de New Architecture, een reddingsklus.' },
+      { h: 'Project', p: 'Een hele app vanaf nul of een losse taak: een chat, een native module, een vastgelopen app redden.' },
+      { h: 'Fulltime', p: 'Ik kom bij je bedrijf werken als lead of product engineer: architectuur, code, releases en productbeslissingen.' },
+      { h: 'Deel van de week', p: 'Vaste dagen aan je product, voor een team dat een React Native lead nodig heeft, maar niet fulltime.' },
     ],
     note: 'De voorwaarden hangen af van de opdracht. Vertel me wat je nodig hebt en ik zeg hoe ik kan helpen.',
+  },
+  steps: {
+    title: 'Zo verloopt een project',
+    items: [
+      { h: 'We praten', p: 'Je beschrijft de opdracht op Telegram, per mail of in een gesprek. Ik stel vragen en zeg eerlijk of ik kan helpen.' },
+      { h: 'We plannen', p: 'We spreken af wat er in de eerste versie komt. Daarna schat ik de prijs en de planning van je project.' },
+      { h: 'Ik bouw', p: 'Ik werk in korte stappen, en je probeert elke stap op je eigen telefoon.' },
+      { h: 'Ik breng uit', p: 'Ik zet de app in de stores en kan hem daarna blijven ondersteunen.' },
+    ],
   },
   faq: {
     title: 'Vragen en antwoorden',
     items: [
-      { q: 'Kan ik je inhuren?', a: 'Ja. Ik neem rollen aan als React Native lead of product engineer, parttime werk en freelance projecten. De voorwaarden bespreken we per geval.' },
-      { q: 'Wat voor React Native-ontwikkeling doe je?', a: 'Apps voor iOS en Android vanaf nul, chats met streamende AI-berichten, native modules, white-label apps, vastgelopen apps redden en ASO.' },
+      { q: 'Wat kost een app?', a: 'Dat hangt af van het project: hoeveel schermen er zijn en of er een server, betalingen of een koppeling met je systemen nodig is. Vertel me over de opdracht en ik maak een schatting.' },
+      { q: 'Hoe lang duurt het?', a: 'Dat hangt af van de omvang. We beginnen met een kleine eerste versie die al nuttig is, spreken een planning af en voegen daarna de rest toe.' },
+      { q: 'Wat gebeurt er na de release?', a: 'Ik kan bij de app betrokken blijven: updates voor nieuwe versies van iOS en Android, fixes en nieuwe functies. Aan Magisteria werk ik sinds 2018, aan de patiëntenapp sinds 2019.' },
       { q: 'Wat heb je opgeleverd?', a: 'Magisteria, een leerapp waarvan ik sinds 2018 de enige engineer ben: 112K downloads in de App Store, 4.9 uit 1269 beoordelingen. Een white-label patiëntenapp voor 26 kliniekmerken. Mijn eigen apps CryptoC en SportSoul. Samen hebben de apps die ik bouwde 250K+ installaties.' },
-      { q: 'Welke open source-libraries onderhoud je?', a: 'react-native-gifted-chat, react-native-chat, react-native-zoom-reanimated, react-native-background-downloader, react-native-action-cable en react-native-cloud-sync. Samen hebben ze {npm} npm-installaties.' },
       { q: 'Neem je bestaande code over?', a: 'Ja. Ik pakte react-native-gifted-chat en react-native-background-downloader op toen hun releases stilvielen, en van beide komen weer releases uit.' },
-      { q: 'Hoe begin ik?', a: 'Stuur me een bericht op Telegram, @kesha_antonov, of mail me. Vertel wat de app doet en waar hij vastloopt. Ik antwoord binnen een dag.' },
+      { q: 'Kun je fulltime in ons team komen?', a: 'Ja. Ik sta open voor fulltime werk als React Native lead of product engineer. Een deel van de week kan ook.' },
     ],
   },
   contact: {
     title: 'Vertel me over je app',
     lead: 'Ik antwoord binnen een dag.',
-    body: 'Stuur een bericht op Telegram of mail: wat de app doet, waar hij nu staat en wat je nodig hebt van een React Native-engineer.',
+    body: 'Stuur een bericht op Telegram of mail me: wat de app moet doen, of wat je team van een lead engineer nodig heeft. Een idee is genoeg om te beginnen.',
     back: 'Terug naar het portfolio',
   },
   homeLink: 'React Native-ontwikkelaar inhuren',

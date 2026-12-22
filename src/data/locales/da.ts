@@ -16,8 +16,8 @@ export const content: Dict = {
   hero: {
     kicker: 'React Native lead engineer, produktchef, stifter',
     name: 'Kesha Antonov',
-    title: 'Jeg tager produkter, der er gået i stå, og får dem til at vokse.',
-    sub: 'Jeg genoplivede react-native-gifted-chat efter 14 måneder uden en release. Jeg løftede en læringsapp til 200 t.+ installationer som dens eneste udvikler. Siden 2015 har jeg lanceret mine egne produkter.',
+    title: 'Jeg bygger apps til iOS og Android, fra idé til udgivelse.',
+    sub: 'I 8 år har jeg været den eneste udvikler på Magisteria: 200 t.+ installationer og 4.9 i App Store. Patientappen, som jeg har arbejdet på siden 2019, bruges af 26 klinikbrands. Jeg bygger nye apps, redder dem, der er gået i stå, og går ind i teams på fuld tid.',
     ctaHire: 'Hyr mig',
     ctaWork: 'Se arbejdet',
     score: 'Stillingen indtil nu',
@@ -75,7 +75,7 @@ export const content: Dict = {
     magisteria: {
       name: 'Magisteria',
       tag: 'Forelæsninger, kurser og lydbøger. iOS, macOS, Android',
-      body: 'Den eneste udvikler siden 2018, 4823 commits. Offline-lyd, køb, push og deep links, bygget på mine egne biblioteker.',
+      body: 'En app til at høre foredrag og kurser, også offline. Jeg har udviklet den alene siden 2018: koden, udgivelserne, siderne i app-butikkerne og mange af produktbeslutningerne.',
       stats: [
         ['112 t.', 'downloads i App Store'],
         ['90 t.+', 'installationer på Google Play'],
@@ -97,7 +97,6 @@ export const content: Dict = {
       stats: [
         ['26', 'klinikbrands fra én kodebase'],
         ['6+ år', 'min største kunde, siden 2019'],
-        ['5309', 'commits fra mig, flest i projektet'],
         ['RU / EN / FR', 'sprog'],
       ],
       highlights: [
@@ -210,11 +209,10 @@ export const content: Dict = {
     ],
   },
   contact: {
-    income: 'af it-lønninger målt på månedlig indkomst (Habr Career, 2026)',
     eyebrow: 'Kontakt',
     title: 'Fortsættelse følger',
     lead: 'Lad os bygge det næste, der vokser.',
-    body: 'Åben for arbejde: som React Native lead eller product engineer, på deltid eller som freelancer på et projekt. Vilkårene afhænger af opgaven. Appudvikling i React Native til iOS og Android, chats med streamede AI-beskeder, native moduler, redning af apps, der er gået i stå, ASO.',
+    body: 'Har du brug for en app til din virksomhed, eller er den nuværende gået i stå? Fortæl mig om den. Søger du en React Native lead til dit team? Jeg er også åben for fuldtidsarbejde. Pris, tidsplan og vilkår afhænger af projektet.',
     email: 'Send en e-mail',
     github: 'GitHub',
     sponsor: 'Sponsorer',
@@ -235,7 +233,6 @@ export const content: Dict = {
     sponsors: 'Betalende sponsorer på GitHub',
     company: 'virksomhed',
     goal: (n: number, g: number) => `${n} af ${g} månedlige sponsorer`,
-    top10: 'Top 10%',
     partnerProgram: 'Partnerprogram',
     rncDemo: 'Demo af react-native-chat',
     prevScreen: 'Forrige skærm',
@@ -273,7 +270,7 @@ export const hire: Hire = {
   hero: {
     kicker: 'Hyr en React Native-udvikler',
     title: 'React Native lead engineer og freelancer',
-    sub: 'Jeg bygger React Native-apps til iOS og Android fra start til slut: kode, releases og butikssider. Jeg vedligeholder react-native-gifted-chat, og de apps, jeg har bygget, har 250 t.+ installationer.',
+    sub: 'Jeg bygger apps til iOS og Android fra start til slut: fra de første skærme til App Store, Google Play og support efter udgivelsen. Jeg tager hele projekter og går ind i virksomheder på fuld tid. De apps, jeg har bygget, har 250 t.+ installationer.',
     cta: 'Skriv på Telegram',
     work: 'Se arbejdet',
   },
@@ -298,27 +295,36 @@ export const hire: Hire = {
   ways: {
     title: 'Tre måder at arbejde med mig på',
     items: [
-      { h: 'Lead engineer', p: 'Jeg går ind som lead eller product engineer på din React Native-app: arkitektur, kode, releases og produktbeslutninger.' },
-      { h: 'Deltid', p: 'En del af ugen på dit produkt ved siden af mit øvrige arbejde. Til et team, der har brug for en React Native lead, men ikke på fuld tid.' },
-      { h: 'Freelanceprojekt', p: 'En afgrænset opgave med et klart resultat: en chat, et native modul, en migrering til New Architecture, en redningsopgave.' },
+      { h: 'Projekt', p: 'En hel app fra bunden eller en enkelt opgave: en chat, et nativt modul, redning af en app, der er gået i stå.' },
+      { h: 'Fuld tid', p: 'Jeg starter i din virksomhed som lead eller product engineer: arkitektur, kode, udgivelser og produktbeslutninger.' },
+      { h: 'En del af ugen', p: 'Faste dage på dit produkt, til et team, der har brug for en React Native lead, men ikke på fuld tid.' },
     ],
     note: 'Vilkårene afhænger af opgaven. Fortæl mig, hvad du har brug for, så siger jeg, hvordan jeg kan hjælpe.',
+  },
+  steps: {
+    title: 'Sådan forløber et projekt',
+    items: [
+      { h: 'Vi taler sammen', p: 'Du beskriver opgaven på Telegram, på e-mail eller i et opkald. Jeg stiller spørgsmål og siger ærligt, om jeg kan hjælpe.' },
+      { h: 'Vi planlægger', p: 'Vi aftaler, hvad der skal med i første version. Derefter vurderer jeg pris og tid for dit projekt.' },
+      { h: 'Jeg bygger', p: 'Jeg arbejder i korte etaper, og du prøver hver af dem på din egen telefon.' },
+      { h: 'Jeg udgiver', p: 'Jeg lægger appen i app-butikkerne og kan fortsætte med at vedligeholde den.' },
+    ],
   },
   faq: {
     title: 'Spørgsmål og svar',
     items: [
-      { q: 'Kan man hyre dig?', a: 'Ja. Jeg tager roller som React Native lead eller product engineer, deltidsopgaver og freelanceprojekter. Vilkårene aftaler vi fra sag til sag.' },
-      { q: 'Hvilken slags React Native-udvikling laver du?', a: 'Apps til iOS og Android fra bunden, chats med streamede AI-beskeder, native moduler, white-label-apps, redning af apps, der er gået i stå, og ASO.' },
+      { q: 'Hvad koster en app?', a: 'Det afhænger af projektet: hvor mange skærme der er, og om der er brug for en server, betalinger eller en forbindelse til dine systemer. Fortæl mig om opgaven, så giver jeg et skøn.' },
+      { q: 'Hvor lang tid tager det?', a: 'Det afhænger af omfanget. Vi starter med en lille første version, der allerede er nyttig, aftaler en tidsplan og tilføjer derefter resten.' },
+      { q: 'Hvad sker der efter udgivelsen?', a: 'Jeg kan blive på appen: opdateringer til nye versioner af iOS og Android, rettelser og nye funktioner. Jeg har arbejdet på Magisteria siden 2018 og på patientappen siden 2019.' },
       { q: 'Hvad har du udgivet?', a: 'Magisteria, en læringsapp, hvor jeg har været den eneste udvikler siden 2018: 112 t. downloads i App Store, 4.9 ud fra 1269 vurderinger. En white-label patientapp til 26 klinikbrands. Mine egne apps CryptoC og SportSoul. Tilsammen har de apps, jeg har bygget, 250 t.+ installationer.' },
-      { q: 'Hvilke open source-biblioteker vedligeholder du?', a: 'react-native-gifted-chat, react-native-chat, react-native-zoom-reanimated, react-native-background-downloader, react-native-action-cable og react-native-cloud-sync. Tilsammen har de {npm} npm-installationer.' },
       { q: 'Overtager du eksisterende kode?', a: 'Ja. Jeg tog react-native-gifted-chat og react-native-background-downloader op, da deres releases gik i stå, og begge udkommer igen.' },
-      { q: 'Hvordan kommer jeg i gang?', a: 'Skriv til mig på Telegram, @kesha_antonov, eller på e-mail. Fortæl, hvad appen gør, og hvor den sidder fast. Jeg svarer inden for et døgn.' },
+      { q: 'Kan du komme på fuld tid i vores team?', a: 'Ja. Jeg er åben for fuldtidsarbejde som React Native lead eller product engineer. En del af ugen er også en mulighed.' },
     ],
   },
   contact: {
     title: 'Fortæl mig om din app',
     lead: 'Jeg svarer inden for et døgn.',
-    body: 'Skriv på Telegram eller e-mail: hvad appen gør, hvor den står nu, og hvad du har brug for fra en React Native-udvikler.',
+    body: 'Skriv på Telegram eller e-mail, hvad appen skal kunne, eller hvad dit team har brug for fra en lead engineer. En idé er nok til at komme i gang.',
     back: 'Tilbage til porteføljen',
   },
   homeLink: 'Hyr en React Native-udvikler',

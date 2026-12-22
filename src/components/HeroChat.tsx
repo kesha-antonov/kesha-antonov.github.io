@@ -14,11 +14,12 @@ interface Props {
   replies: Reply[]
   placeholder: string
   showLabel: string
+  telegram: string
 }
 
 const TOKEN_MS = 28
 
-export default function HeroChat({ name, title, online, intro, replies, placeholder, showLabel }: Props) {
+export default function HeroChat({ name, title, online, intro, replies, placeholder, showLabel, telegram }: Props) {
   const [messages, setMessages] = useState<Msg[]>([])
   const [typing, setTyping] = useState(false)
   const [used, setUsed] = useState<string[]>([])
@@ -87,7 +88,7 @@ export default function HeroChat({ name, title, online, intro, replies, placehol
         <div className="balloons" ref={listRef} aria-live="polite">
           {messages.map((m) => (
             <div key={m.id} className={`balloon ${m.from}`}>
-              {keepNumbers(m.text)}
+              {linkHandle(m.text, telegram)}
               {m.done && m.target && (
                 <><br /><a className="balloon-link" href={`#${m.target}`} onClick={() => goal('chat_show_click', { topic: m.target! })}>{showLabel}</a></>
               )}
@@ -116,6 +117,14 @@ export default function HeroChat({ name, title, online, intro, replies, placehol
 }
 
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms))
+
+// The Telegram handle in an answer opens the chat.
+const HANDLE = '@kesha_antonov'
+function linkHandle(text: string, href: string) {
+  const i = text.indexOf(HANDLE)
+  if (i < 0) return keepNumbers(text)
+  return <>{keepNumbers(text.slice(0, i))}<a className="balloon-link" href={href} target="_blank" rel="noopener">{HANDLE}</a>{keepNumbers(text.slice(i + HANDLE.length))}</>
+}
 
 // Keep numbers like "250 тыс.+" or "1 269" on one line (same rule as the static HTML).
 function keepNumbers(text: string) {

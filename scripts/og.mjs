@@ -28,7 +28,7 @@ const copy = {
   en: {
     name: 'Kesha Antonov',
     role: 'Lead software engineer, product manager, founder',
-    line: 'I take stalled products and make them grow.',
+    line: 'I build iOS and Android apps, from idea to release.',
     pill: 'react-native-gifted-chat maintainer',
     scores: [
       [compact(stats.totals.allTime, false), 'npm installs of my libraries'],
@@ -39,7 +39,7 @@ const copy = {
   ru: {
     name: 'Кеша Антонов',
     role: 'Ведущий разработчик, продакт-менеджер, основатель',
-    line: 'Беру буксующие продукты и делаю так, чтобы они росли.',
+    line: 'Делаю приложения для iOS и Android: от идеи до релиза.',
     pill: 'мейнтейнер react-native-gifted-chat',
     scores: [
       [compact(stats.totals.allTime, true), 'установок библиотек в npm'],

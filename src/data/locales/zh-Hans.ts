@@ -16,8 +16,8 @@ export const content: Dict = {
   hero: {
     kicker: 'React Native 技术负责人、产品经理、创始人',
     name: 'Kesha Antonov',
-    title: '我接手停滞的产品，让它重新增长。',
-    sub: 'react-native-gifted-chat 曾 14 个月没有发版，是我把它救了回来。我作为唯一的工程师，把一款学习应用做到了 20万+ 安装量。从 2015 年起，我一直在做自己的产品。',
+    title: '我开发 iOS 和 Android 应用，从想法到上线。',
+    sub: '8 年来我是 Magisteria 唯一的工程师：20万+ 安装量，App Store 评分 4.9。我从 2019 年起开发的患者应用，有 26 个诊所品牌在使用。我开发新应用、挽救停滞的应用，也可以全职加入团队。',
     ctaHire: '聘用我',
     ctaWork: '查看项目',
     score: '目前的成绩',
@@ -75,7 +75,7 @@ export const content: Dict = {
     magisteria: {
       name: 'Magisteria',
       tag: '讲座、课程和有声书。iOS、macOS、Android',
-      body: '自 2018 年起担任唯一的工程师，4823 次提交。离线音频、内购、推送和深度链接，都基于我自己的开源库实现。',
+      body: '一款收听讲座和课程的应用，离线也能听。自 2018 年起由我一人开发：代码、发版、商店页面，以及许多产品决策。',
       stats: [
         ['11.2万', 'App Store 下载量'],
         ['9万+', 'Google Play 安装量'],
@@ -97,7 +97,6 @@ export const content: Dict = {
       stats: [
         ['26', '个诊所品牌共用一套代码'],
         ['6 年以上', '我的主要客户，自 2019 年起'],
-        ['5309', '次我的提交，贡献第一'],
         ['RU / EN / FR', '支持语言'],
       ],
       highlights: [
@@ -210,11 +209,10 @@ export const content: Dict = {
     ],
   },
   contact: {
-    income: '按月收入计算，在 IT 薪资中的位置（Habr Career，2026）',
     eyebrow: '联系',
     title: '未完待续',
     lead: '一起来做下一个会增长的产品。',
-    body: '目前接受合作：React Native 技术负责人或产品工程师、兼职，或以自由职业者身份参与项目。条件视具体情况而定。面向 iOS 和 Android 的 React Native 应用开发、带 AI 消息流式输出的聊天、原生模块、挽救停滞的应用、ASO。',
+    body: '您的业务需要一款应用，或者现有的应用停滞了？跟我说说。您的团队在找 React Native 技术负责人？我也可以全职加入。价格、周期和条件视项目而定。',
     email: '给我发邮件',
     github: 'GitHub',
     sponsor: '赞助',
@@ -235,7 +233,6 @@ export const content: Dict = {
     sponsors: 'GitHub 付费赞助者',
     company: '公司',
     goal: (n: number, g: number) => `月度赞助者 ${n} / ${g}`,
-    top10: '前 10%',
     partnerProgram: '合作伙伴计划',
     rncDemo: 'react-native-chat 演示',
     prevScreen: '上一屏',
@@ -273,7 +270,7 @@ export const hire: Hire = {
   hero: {
     kicker: 'React Native 开发者，接受聘用',
     title: 'React Native 技术负责人、自由开发者',
-    sub: '我完整负责 iOS 和 Android 的 React Native 应用：代码、发版和商店页面。我维护着 react-native-gifted-chat，我开发的应用累计安装 25万+ 次。',
+    sub: '我完整开发 iOS 和 Android 应用：从最初的界面，到 App Store 和 Google Play 上线，以及上线后的维护。我承接整个项目，也可以全职加入公司。我开发的应用合计安装 25万+ 次。',
     cta: '在 Telegram 上联系',
     work: '查看项目',
   },
@@ -298,27 +295,36 @@ export const hire: Hire = {
   ways: {
     title: '三种合作方式',
     items: [
-      { h: '技术负责人', p: '我以技术负责人或产品工程师的身份加入您的 React Native 应用：架构、代码、发版和产品决策。' },
-      { h: '兼职', p: '每周拿出一部分时间投入您的产品，与我的其他工作并行。适合需要 React Native 技术负责人、但不需要全职的团队。' },
-      { h: '外包项目', p: '一项目标明确、结果清晰的工作：聊天功能、原生模块、迁移到 New Architecture、挽救项目。' },
+      { h: '项目', p: '从零打造整个应用，或单独一项任务：聊天、原生模块、挽救停滞的应用。' },
+      { h: '全职', p: '我以技术负责人或产品工程师的身份加入贵公司：架构、代码、发版和产品决策。' },
+      { h: '每周部分时间', p: '每周固定几天投入您的产品，适合需要 React Native 技术负责人、但不需要全职的团队。' },
     ],
     note: '条件视具体情况而定。告诉我您的需求，我会说明我能提供哪些帮助。',
+  },
+  steps: {
+    title: '项目如何进行',
+    items: [
+      { h: '沟通', p: '您通过 Telegram、邮件或通话说明需求。我会提问，并坦率地告诉您我能否帮上忙。' },
+      { h: '规划', p: '我们先确定第一版包含什么，然后我估算您项目的价格和周期。' },
+      { h: '开发', p: '我分成短阶段推进，每个阶段您都可以在自己的手机上试用。' },
+      { h: '上线', p: '我把应用发布到商店，之后也可以继续维护。' },
+    ],
   },
   faq: {
     title: '常见问题',
     items: [
-      { q: '您现在接受聘用吗？', a: '接受。我承接 React Native 技术负责人或产品工程师的职位、兼职合作以及外包项目。合作条件视具体情况商定。' },
-      { q: '您做哪些 React Native 应用开发？', a: '从零开发 iOS 和 Android 应用、带 AI 消息流式输出的聊天、原生模块、白标应用、挽救停滞的应用，以及 ASO。' },
+      { q: '开发一款应用要多少钱？', a: '视项目而定：有多少界面，是否需要服务器、支付，或与您的系统对接。告诉我需求，我会给出估价。' },
+      { q: '需要多长时间？', a: '视范围而定。我们从一个小而实用的第一版开始，商定时间安排，再添加其余功能。' },
+      { q: '上线之后呢？', a: '我可以继续负责这款应用：适配 iOS 和 Android 新版本、修复问题、增加新功能。我自 2018 年起负责 Magisteria，自 2019 年起负责患者应用。' },
       { q: '您交付过哪些产品？', a: 'Magisteria，一款学习应用，我自 2018 年起是它唯一的工程师：App Store 下载量 11.2万，1269 个评分，4.9 分。面向 26 个诊所品牌的白标患者应用。我自己的应用 CryptoC 和 SportSoul。我开发的应用合计安装 25万+ 次。' },
-      { q: '您维护哪些开源库？', a: 'react-native-gifted-chat、react-native-chat、react-native-zoom-reanimated、react-native-background-downloader、react-native-action-cable 和 react-native-cloud-sync。它们的 npm 安装量合计 {npm}。' },
       { q: '您接手现有代码吗？', a: '接手。react-native-gifted-chat 和 react-native-background-downloader 都是在停止发版后由我接手的，现在两个库都恢复了发版。' },
-      { q: '怎么开始？', a: '请通过 Telegram @kesha_antonov 或邮件联系我。告诉我应用是做什么的、卡在了哪里。我会在一天内回复。' },
+      { q: '您可以全职加入我们的团队吗？', a: '可以。我愿意全职担任 React Native 技术负责人或产品工程师，每周部分时间也可以。' },
     ],
   },
   contact: {
     title: '和我说说您的应用',
     lead: '我会在一天内回复。',
-    body: '请通过 Telegram 或邮件联系：应用是做什么的、目前处于什么阶段，以及您需要 React Native 工程师做什么。',
+    body: '请通过 Telegram 或邮件告诉我，应用应该做什么，或者您的团队需要技术负责人做什么。有一个想法就可以开始。',
     back: '返回作品集',
   },
   homeLink: '聘请 React Native 开发者',

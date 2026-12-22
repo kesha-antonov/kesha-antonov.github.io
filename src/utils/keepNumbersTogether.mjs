@@ -10,9 +10,10 @@ export const NUMBER_RE = new RegExp(
   'gu',
 )
 
-// Wrap matches only in text between tags, never inside tags, <script> or <style>.
+// Wrap matches only in text between tags, never inside tags, <script>, <style> or
+// <svg>: an HTML span inside an SVG <text> makes the browser close the picture early.
 export function wrapNumbersInHtml(html) {
-  return html.replace(/(<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>)|([^<]+)/g, (m, tag, text) => {
+  return html.replace(/(<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<svg\b[\s\S]*?<\/svg>|<[^>]+>)|([^<]+)/g, (m, tag, text) => {
     if (tag) return tag
     return text.replace(NUMBER_RE, (n) => `<span class="nw">${n}</span>`)
   })
