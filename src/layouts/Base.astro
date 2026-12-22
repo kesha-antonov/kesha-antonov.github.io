@@ -160,9 +160,9 @@ const jsonLdText = JSON.stringify(jsonLd).replace(/</g, '\\u003c')
     <link rel="alternate" type="text/plain" title="llms.txt" href={abs('/llms.txt')} />
     {!page && fullLang(lang) === lang && <link rel="alternate" type="text/markdown" title="Markdown" href={abs(lang === 'ru' ? '/ru/index.md' : '/index.md')} />}
     <link rel="author" type="text/plain" href={abs('/humans.txt')} />
-    <link rel="icon" href="/favicon.ico" sizes="32x32" />
-    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" href="/favicon.ico?v=2" sizes="32x32" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=2" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
     <meta name="theme-color" content="#f6f3e6" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#14161b" media="(prefers-color-scheme: dark)" />
     <!-- Apply the saved theme before first paint; its hash is in the CSP (astro.config.mjs). -->
