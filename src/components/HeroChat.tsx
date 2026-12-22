@@ -79,7 +79,7 @@ export default function HeroChat({ name, title, online, intro, replies, placehol
     <div className="phone" aria-label={title}>
       <div className="phone-screen">
         <div className="phone-bar">
-          <img className="phone-avatar" src="/kesha-avatar.webp" alt={name} width="36" height="36" />
+          <img className="phone-avatar" src="/kesha-face.webp" alt={name} width="36" height="36" />
           <div>
             <div className="phone-name">Kesha</div>
             <div className="phone-status">{online}</div>
