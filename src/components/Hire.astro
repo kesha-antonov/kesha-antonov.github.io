@@ -1,5 +1,6 @@
 ---
 // The hire page: what I take on, how we can work, questions, contact.
+import { fitLine, fitWords } from '../utils/fit'
 import Masthead from './Masthead.astro'
 import stats from '../data/stats.json'
 import { dict, links, docs, compact, CONTEST_WINS, type Lang } from '../data/content'
@@ -28,7 +29,7 @@ const tones = ['white', 'sky', 'white', 'sand', 'white', 'sea']
   <section class="tier hero" aria-label={h.hero.title}>
     <div class="panel sky establishing">
       <span class="caption">{h.hero.kicker}</span>
-      <h1><span class="visually-hidden">{t.hero.name}: </span>{h.hero.title}</h1>
+      <h1 style={fitWords(h.hero.title)}><span class="visually-hidden">{t.hero.name}: </span>{h.hero.title}</h1>
       <p class="hero-sub">{h.hero.sub}</p>
       <div class="actions">
         <a class="btn red" target="_blank" rel="noopener" href={links.telegram}>{h.hero.cta}</a>
@@ -37,13 +38,13 @@ const tones = ['white', 'sky', 'white', 'sand', 'white', 'sea']
     </div>
     <ul class="scores">
       {scores.map((s) => (
-        <li class={`panel score ${s.cls}`}><span class="num">{s.n}</span><span>{s.l}</span></li>
+        <li class={`panel score ${s.cls}`}><span class="num" style={fitLine(s.n)}>{s.n}</span><span class="score-label" style={fitWords(s.l)}>{s.l}</span></li>
       ))}
     </ul>
   </section>
 
   <section id="services" class="chapter">
-    <h2>{h.services.title}</h2>
+    <h2 style={fitWords(h.services.title)}>{h.services.title}</h2>
     <div class="tier three">
       {h.services.items.map((x, i) => (
         <article class={`panel ${tones[i]}`}>
@@ -67,7 +68,7 @@ const tones = ['white', 'sky', 'white', 'sand', 'white', 'sea']
   </section>
 
   <section id="formats" class="chapter">
-    <h2>{h.ways.title}</h2>
+    <h2 style={fitWords(h.ways.title)}>{h.ways.title}</h2>
     <ol class="tier three ways">
       {h.ways.items.map((x, i) => (
         <li class={`panel ${['sand', 'white', 'sky'][i]}`}>
@@ -80,12 +81,12 @@ const tones = ['white', 'sky', 'white', 'sand', 'white', 'sea']
   </section>
 
   <section id="process" class="chapter">
-    <h2>{h.steps.title}</h2>
+    <h2 style={fitWords(h.steps.title)}>{h.steps.title}</h2>
     <ol class="tier steps">
       {h.steps.items.map((x, i) => (
         <li class={`panel ${['white', 'sky', 'white', 'sea'][i]}`}>
           <span class="num way-mark">{i + 1}</span>
-          <h3>{x.h}</h3>
+          <h3 style={fitWords(x.h)}>{x.h}</h3>
           <p>{x.p}</p>
         </li>
       ))}
@@ -93,7 +94,7 @@ const tones = ['white', 'sky', 'white', 'sand', 'white', 'sea']
   </section>
 
   <section id="faq" class="chapter">
-    <h2>{h.faq.title}</h2>
+    <h2 style={fitWords(h.faq.title)}>{h.faq.title}</h2>
     <div class="tier two">
       {h.faq.items.map((f) => (
         <article class="panel qa">
@@ -106,7 +107,7 @@ const tones = ['white', 'sky', 'white', 'sand', 'white', 'sea']
 
   <section id="contact" class="tier end">
     <div class="panel red finale">
-      <h2>{h.contact.title}</h2>
+      <h2 style={fitWords(h.contact.title)}>{h.contact.title}</h2>
       <p class="lead">{h.contact.lead}</p>
       <p>{h.contact.body}</p>
       <div class="actions">
@@ -136,18 +137,19 @@ const tones = ['white', 'sky', 'white', 'sand', 'white', 'sea']
 
 <style>
   /* First tier: the offer on the left, the proof numbers on the right. */
+  /* Text inside these is sized from their width (--w comes from utils/fit). */
+  .establishing, .score, .chapter, .finale, .steps .panel { container-type: inline-size; }
   .hero { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); align-items: stretch; }
   .establishing { display: flex; flex-direction: column; gap: 22px; padding-top: 64px; }
-  .establishing h1 { font-size: clamp(38px, 5vw, 72px); letter-spacing: -0.01em; text-wrap: balance; overflow-wrap: anywhere; }
-  :global(html:not([lang='en'])) .establishing h1 { font-size: clamp(32px, 4vw, 58px); }
+  .establishing h1 { font-size: min(clamp(38px, 5vw, 72px), 100cqi / var(--w)); letter-spacing: -0.01em; text-wrap: balance; overflow-wrap: anywhere; }
+  :global(html:not([lang='en'])) .establishing h1 { font-size: min(clamp(32px, 4vw, 58px), 100cqi / var(--w)); }
   .hero-sub { font-size: clamp(18px, 1.5vw, 21px); max-width: 52ch; }
   .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: auto; }
   .scores { list-style: none; margin: 0; padding: 0; display: grid; grid-template-rows: 1.4fr 1fr 1fr 1fr; gap: var(--gutter-panel); }
   .score { display: flex; flex-direction: column; justify-content: center; gap: 4px; padding: 14px 18px; font: 700 15px/1.2 var(--display); text-transform: uppercase; }
-  .score span { max-width: 100%; overflow-wrap: anywhere; }
-  @media (max-width: 640px) { .score span { hyphens: auto; } }
-  .score .num { font-size: clamp(32px, 3.4vw, 48px); white-space: nowrap; }
-  .score.big .num { font-size: clamp(42px, 4.6vw, 76px); }
+  .score-label { font-size: min(15px, 100cqi / var(--w)); }
+  .score .num { font-size: min(clamp(32px, 3.4vw, 48px), 100cqi / var(--w)); white-space: nowrap; }
+  .score.big .num { font-size: min(clamp(42px, 4.6vw, 76px), 100cqi / var(--w)); }
   @media (max-width: 900px) {
     .hero { grid-template-columns: 1fr; }
     .scores { grid-template-rows: none; grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -155,12 +157,12 @@ const tones = ['white', 'sky', 'white', 'sand', 'white', 'sea']
   }
   @media (max-width: 640px) {
     .score:not(.big) { padding: 12px; }
-    .score:not(.big) .num { font-size: clamp(22px, 7vw, 40px); }
+    .score:not(.big) .num { font-size: min(40px, 100cqi / var(--w)); }
   }
 
   /* Chapters */
   .chapter { padding-top: clamp(40px, 6vw, 72px); }
-  .chapter > h2 { font-size: clamp(30px, 4vw, 54px); margin-bottom: 18px; max-width: 24ch; text-wrap: balance; }
+  .chapter > h2 { font-size: min(clamp(30px, 4vw, 54px), 100cqi / var(--w)); margin-bottom: 18px; max-width: 24ch; text-wrap: balance; }
   .three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .three .panel p, .qa p { max-width: 60ch; }
@@ -173,7 +175,7 @@ const tones = ['white', 'sky', 'white', 'sand', 'white', 'sea']
   .ways .panel { display: flex; flex-direction: column; gap: 10px; }
   .steps { list-style: none; margin-top: 0; padding: 0; grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .steps .panel { display: flex; flex-direction: column; gap: 10px; }
-  .steps h3 { font-size: clamp(20px, 2vw, 26px); line-height: 1.1; overflow-wrap: break-word; }
+  .steps h3 { font-size: min(clamp(20px, 2vw, 26px), 100cqi / var(--w)); line-height: 1.1; }
   .way-mark { font-size: clamp(40px, 4.4vw, 64px); }
   .ways h3, .qa h3 { font-size: clamp(20px, 2vw, 26px); line-height: 1.1; }
   .qa { display: flex; flex-direction: column; gap: 10px; }
@@ -191,7 +193,7 @@ const tones = ['white', 'sky', 'white', 'sand', 'white', 'sea']
   .portrait img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
   @media (max-width: 900px) { .end { grid-template-columns: minmax(0, 1fr); } .portrait { order: -1; } .portrait img { aspect-ratio: 5 / 4; height: auto; } }
   .finale { display: flex; flex-direction: column; gap: 16px; padding: clamp(28px, 5vw, 64px); }
-  .finale h2 { font-size: clamp(30px, 5.4vw, 80px); overflow-wrap: break-word; text-wrap: balance; }
+  .finale h2 { font-size: min(clamp(30px, 5.4vw, 80px), 100cqi / var(--w)); text-wrap: balance; }
   .finale .lead { font: 700 clamp(20px, 2.2vw, 30px)/1.2 var(--display); text-transform: uppercase; }
   .finale p { max-width: 62ch; font-size: 19px; }
   .finale .actions { margin-top: 0; }

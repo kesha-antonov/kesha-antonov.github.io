@@ -14,7 +14,7 @@ const top = home ? '' : langPath(lang)
 <header class="page">
   <div class="masthead panel">
     <a class="mark" href={langPath(lang)} aria-label="Kesha Antonov">
-      <img class="avatar" src="/kesha-face.webp" alt={t.hero.name} width="44" height="44" />
+      <img class="avatar" src="/avatar.webp" alt={t.hero.name} width="44" height="44" />
       <span>Kesha Antonov</span>
     </a>
     <nav aria-label={t.ui.mainNav}>
@@ -110,4 +110,5 @@ const top = home ? '' : langPath(lang)
   @media (max-width: 960px) { nav > a:not(.btn) { display: none; } }
   @media (max-width: 760px) { .mark span { display: none; } }
   @media (max-width: 480px) { .masthead { gap: 10px; padding-inline: 10px; } nav { gap: 8px; } .lang-menu .globe { display: none; } nav .btn { padding: 0 12px; font-size: 15px; letter-spacing: 0; text-align: center; } }
+  @media (max-width: 350px) { .avatar { width: 30px; height: 30px; } .theme-toggle { width: 36px; } nav { gap: 6px; } .masthead { gap: 6px; padding-inline: 6px; } nav .btn { padding: 0 6px; font-size: 12px; } .lang-menu summary { padding: 0 6px; } }
 </style>

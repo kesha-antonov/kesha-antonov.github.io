@@ -1,4 +1,5 @@
 ---
+import { fitLine, fitWords } from '../utils/fit'
 import HeroChat from './HeroChat.tsx'
 import Masthead from './Masthead.astro'
 import WorldMap from './WorldMap.astro'
@@ -126,7 +127,7 @@ const SHOTS = {
   <section class="tier hero" aria-label={t.hero.title}>
     <div class="panel sky establishing">
       <span class="caption">{t.hero.kicker}</span>
-      <h1><span class="visually-hidden">{t.hero.name}: </span>{t.hero.title}</h1>
+      <h1 style={fitWords(t.hero.title)}><span class="visually-hidden">{t.hero.name}: </span>{t.hero.title}</h1>
       <p class="hero-sub">{t.hero.sub}</p>
       <div class="actions">
         <a class="btn red" target="_blank" rel="noopener" href={links.telegram}>{hire[lang].hero.cta}</a>
@@ -139,22 +140,22 @@ const SHOTS = {
     </div>
 
     <div class="scores" aria-label={L.score} role="group">
-      <a class="panel red score big" href="#work"><span class="num">{appsTotal}</span><span class="score-label"><svg class="score-icon" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" set:html={SCORE_ICONS[0]} />{L.apps}</span></a>
-      <a class="panel sand score" href="#work"><span class="num">{rating[0]}</span><span class="score-label"><svg class="score-icon" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" set:html={SCORE_ICONS[1]} /><span>{t.work.magisteria.name}<small>{rating[1]}</small></span></span></a>
-      <a class="panel sea score" href="#oss"><span class="num">{npmTotal}</span><span class="score-label"><svg class="score-icon" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" set:html={SCORE_ICONS[2]} />{L.npm}</span></a>
+      <a class="panel red score big" href="#work"><span class="num" style={fitLine(appsTotal)}>{appsTotal}</span><span class="score-label" style={fitWords(L.apps)}><svg class="score-icon" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" set:html={SCORE_ICONS[0]} />{L.apps}</span></a>
+      <a class="panel sand score" href="#work"><span class="num" style={fitLine(rating[0])}>{rating[0]}</span><span class="score-label" style={fitWords(`${t.work.magisteria.name} ${rating[1]}`)}><svg class="score-icon" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" set:html={SCORE_ICONS[1]} /><span>{t.work.magisteria.name}<small>{rating[1]}</small></span></span></a>
+      <a class="panel sea score" href="#oss"><span class="num" style={fitLine(npmTotal)}>{npmTotal}</span><span class="score-label" style={fitWords(L.npm)}><svg class="score-icon" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" set:html={SCORE_ICONS[2]} />{L.npm}</span></a>
       <a class="panel harbour score" href="#contests"><span class="num-row"><span class="num">{CONTEST_WINS}</span><svg class="score-tg" viewBox="0 0 48 48" width="44" height="44" role="img" aria-label="Telegram"><circle cx="24" cy="24" r="22" fill="#2aabee" stroke="var(--ink)" stroke-width="2.5" /><path d="M11 23.3l23.6-9.1c1.1-.4 2.1.3 1.7 2l-4 18.9c-.3 1.3-1.1 1.7-2.2 1l-6.1-4.5-2.9 2.8c-.3.3-.6.6-1.3.6l.4-6.2 11.3-10.2c.5-.4-.1-.7-.8-.3l-14 8.8-6-1.9c-1.3-.4-1.3-1.3.3-1.9z" fill="#fff" stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round" /></svg></span><span class="score-label"><svg class="score-icon" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" set:html={SCORE_ICONS[3]} />{L.wins}</span></a>
     </div>
   </section>
 
   <section id="work" class="chapter">
-    <h2>{t.work.title}</h2>
+    <h2 style={fitWords(t.work.title)}>{t.work.title}</h2>
     <div class="tier work">
       <article class="panel magisteria">
         <Shots items={SHOTS.magisteria} width={400} height={870} label={`${t.work.magisteria.name}: ${t.ui.appScreens}`} prev={t.ui.prevScreen} next={t.ui.nextScreen} />
         <div class="app-head">
           <img src="/icons/magisteria.png" alt={`${t.work.magisteria.name}: ${t.ui.appIcon}`} width="88" height="88" class="icon" loading="lazy" decoding="async" />
           <div>
-            <h3>{t.work.magisteria.name}</h3>
+            <h3 style={fitWords(t.work.magisteria.name)}>{t.work.magisteria.name}</h3>
             <p class="tag">{t.work.magisteria.tag}</p>
           </div>
         </div>
@@ -183,7 +184,7 @@ const SHOTS = {
             <path d="M38 44h12v12h12v12H50v12H38V68H26V56h12z" fill="var(--red)" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round" />
           </svg>
           <div>
-            <h3>{t.work.medical.name}</h3>
+            <h3 style={fitWords(t.work.medical.name)}>{t.work.medical.name}</h3>
             <p class="tag">{t.work.medical.tag}</p>
           </div>
         </div>
@@ -217,7 +218,7 @@ const SHOTS = {
               <img class="icon brand-tile" src="/logos/travelpayouts.svg" alt="Travelpayouts" width="56" height="56" style="background: #006dff" loading="lazy" decoding="async" />
             </div>
             <div>
-              <h3>{t.work.aviasales.name}</h3>
+              <h3 style={fitWords(t.work.aviasales.name)}>{t.work.aviasales.name}</h3>
               <p class="tag">{t.work.aviasales.tag}</p>
             </div>
           </div>
@@ -227,7 +228,7 @@ const SHOTS = {
         <article class="panel sand studio">
           <div class="app-head">
             <img src="/logos/skill-surf.webp" alt={`${t.work.studio.name}: ${t.ui.studioLogo}`} width="72" height="72" class="icon logo-tile" loading="lazy" decoding="async" />
-            <div><h3>{t.work.studio.name}</h3><p class="tag">{t.work.studio.tag}</p></div>
+            <div><h3 style={fitWords(t.work.studio.name)}>{t.work.studio.name}</h3><p class="tag">{t.work.studio.tag}</p></div>
           </div>
           <p>{t.work.studio.body}</p>
         </article>
@@ -236,7 +237,7 @@ const SHOTS = {
   </section>
 
   <section id="products" class="chapter">
-    <h2>{t.products.title}</h2>
+    <h2 style={fitWords(t.products.title)}>{t.products.title}</h2>
     <div class="tier">
       {(['cryptoc'] as const).map((k) => {
         const p = t.products.items[k]
@@ -245,7 +246,7 @@ const SHOTS = {
             <Shots small items={SHOTS.cryptoc} width={400} height={870} label={`${p.name}: ${t.ui.appScreens}`} prev={t.ui.prevScreen} next={t.ui.nextScreen} />
             <div class="app-head">
               <img src={`/icons/${k}.png`} alt={`${p.name}: ${t.ui.appIcon}`} width="72" height="72" class="icon" loading="lazy" decoding="async" />
-              <div><h3>{p.name}</h3><p class="tag">{p.tag}</p></div>
+              <div><h3 style={fitWords(p.name)}>{p.name}</h3><p class="tag">{p.tag}</p></div>
             </div>
             <p>{linkParts(p.body).map(({ part, href }) => (href ? <a class="inline-link" target="_blank" rel="noopener" href={href}>{part}</a> : part))}</p>
             <ul class="facts two">
@@ -276,7 +277,7 @@ const SHOTS = {
             <rect x="1.5" y="1.5" width="69" height="69" rx="16" fill="var(--sand)" stroke="var(--ink)" stroke-width="3" />
             <path d="M36 58V34" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" /><path d="M36 38c-12 0-18-7-18-17 10 0 18 6 18 17z" fill="var(--sea)" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round" /><path d="M36 34c0-10 6-17 18-17 0 10-6 17-18 17z" fill="var(--sea)" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round" /><path d="M20 58h32" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" />
           </svg>
-          <div><h3>{t.products.items.tmafarm.name}</h3><p class="tag">{t.products.items.tmafarm.tag}</p></div>
+          <div><h3 style={fitWords(t.products.items.tmafarm.name)}>{t.products.items.tmafarm.name}</h3><p class="tag">{t.products.items.tmafarm.tag}</p></div>
         </div>
         <p class="body">{t.products.items.tmafarm.body}</p>
         <p class="inline-stat"><span class="num">{t.products.items.tmafarm.stats[0][0]}</span> {t.products.items.tmafarm.stats[0][1]}</p>
@@ -297,7 +298,7 @@ const SHOTS = {
         return (
           <li class="product-row">
             {PRODUCT_LOGOS[k] ? <img class="icon" src={PRODUCT_LOGOS[k]} alt="" width="56" height="56" loading="lazy" decoding="async" /> : <span class="icon row-mark" aria-hidden="true"><svg viewBox="0 0 64 64" width="36" height="36" set:html={k === 'diary' ? ICON_CHECKLIST : ICON_BALLOON} /></span>}
-            <div class="row-name"><h3>{p.name}</h3><p class="tag">{p.tag}</p></div>
+            <div class="row-name"><h3 style={fitWords(p.name)}>{p.name}</h3><p class="tag">{p.tag}</p></div>
             <div class="row-text">
             <p>{linkParts(p.body).map(({ part, href }) => (href ? <a class="inline-link" target="_blank" rel="noopener" href={href}>{part}</a> : part))}</p>
             {p.stats.length > 0 && <ul class="row-stats">{p.stats.map(([n, l]) => <li><span class="num">{n}</span> {l}</li>)}</ul>}
@@ -323,7 +324,7 @@ const SHOTS = {
   </section>
 
   <section id="gifted" class="chapter">
-    <h2>{t.gifted.title}</h2>
+    <h2 style={fitWords(t.gifted.title)}>{t.gifted.title}</h2>
     <div class="tier narration">
       <div class="panel sand"><p>{t.gifted.problem}</p></div>
     </div>
@@ -392,7 +393,7 @@ const SHOTS = {
       </article>
     </div>
     {rv && (
-      <h2 class="sub-chapter">{t.oss.revival.title(compact(Math.floor(P['background-downloader'].allTime / 1e5) * 1e5, lang))}</h2>
+      <h2 class="sub-chapter" style={fitWords(t.oss.revival.title(compact(Math.floor(P['background-downloader'].allTime / 1e5) * 1e5, lang)))}>{t.oss.revival.title(compact(Math.floor(P['background-downloader'].allTime / 1e5) * 1e5, lang))}</h2>
     )}
     {rv && (
       <div class="tier">
@@ -432,7 +433,7 @@ const SHOTS = {
   </section>
 
   <section id="oss" class="chapter">
-    <h2>{t.oss.title}</h2>
+    <h2 style={fitWords(t.oss.title)}>{t.oss.title}</h2>
     <div class="tier">
       <div class="panel ledger">
         <table>
@@ -494,7 +495,7 @@ const SHOTS = {
   </section>
 
   <section id="contests" class="chapter">
-    <h2 class="with-logo">
+    <h2 class="with-logo" style={fitWords(t.contests.title)}>
       <svg class="tg-logo" viewBox="0 0 48 48" width="64" height="64" role="img" aria-label="Telegram">
         <circle cx="24" cy="24" r="22" fill="#2aabee" stroke="var(--ink)" stroke-width="2.5" />
         <path d="M11 23.3l23.6-9.1c1.1-.4 2.1.3 1.7 2l-4 18.9c-.3 1.3-1.1 1.7-2.2 1l-6.1-4.5-2.9 2.8c-.3.3-.6.6-1.3.6l.4-6.2 11.3-10.2c.5-.4-.1-.7-.8-.3l-14 8.8-6-1.9c-1.3-.4-1.3-1.3.3-1.9z" fill="#fff" stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round" />
@@ -524,7 +525,7 @@ const SHOTS = {
   </section>
 
   <section id="path" class="chapter">
-    <h2>{t.path.title}</h2>
+    <h2 style={fitWords(t.path.title)}>{t.path.title}</h2>
     <ol class="tier years">
       {t.path.items.map(([year, text], i) => (
         <li class={`panel ${['white', 'sky', 'white', 'sand', 'white', 'sea', 'white', 'sky'][i]}`}>
@@ -536,7 +537,7 @@ const SHOTS = {
   </section>
 
   <section id="about" class="chapter">
-    <h2>{t.about.title}</h2>
+    <h2 style={fitWords(t.about.title)}>{t.about.title}</h2>
     <div class="tier about">
       <div class="panel sea about-count">
         <span class="num">23</span>
@@ -544,7 +545,7 @@ const SHOTS = {
       </div>
       <div class="panel about-text">
         <p>{t.about.body}</p>
-        <ul class="likes">{t.about.likes.map((l, i) => <li><svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" set:html={ABOUT_ICONS[i]} /><span>{l}</span></li>)}</ul>
+        <ul class="likes">{t.about.likes.map((l, i) => <li><svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" set:html={ABOUT_ICONS[i]} /><span style={fitWords(l)}>{l}</span></li>)}</ul>
       </div>
     </div>
     <div class="tier">
@@ -554,7 +555,7 @@ const SHOTS = {
 
   <section id="contact" class="tier end">
     <div class="panel red finale">
-      <h2>{t.contact.title}</h2>
+      <h2 style={fitWords(t.contact.title)}>{t.contact.title}</h2>
       <p class="lead">{t.contact.lead}</p>
       <p>{t.contact.body}</p>
       <div class="actions">
@@ -615,10 +616,12 @@ const SHOTS = {
 
 <style>
   /* First tier */
+  /* Text inside these is sized from their width (--w comes from utils/fit). */
+  .establishing, .score, .chapter, .finale { container-type: inline-size; }
   .hero { grid-template-columns: minmax(0, 5fr) minmax(0, 3.2fr) minmax(0, 3.3fr); align-items: stretch; }
   .establishing { display: flex; flex-direction: column; gap: 22px; padding-top: 64px; }
-  .establishing h1 { font-size: clamp(38px, 4.5vw, 66px); letter-spacing: -0.01em; text-wrap: balance; overflow-wrap: anywhere; }
-  :global(html:not([lang='en'])) .establishing h1 { font-size: clamp(34px, 4vw, 60px); }
+  .establishing h1 { font-size: min(clamp(38px, 4.5vw, 66px), 100cqi / var(--w)); letter-spacing: -0.01em; text-wrap: balance; overflow-wrap: anywhere; }
+  :global(html:not([lang='en'])) .establishing h1 { font-size: min(clamp(34px, 4vw, 60px), 100cqi / var(--w)); }
   .hero-sub { font-size: clamp(18px, 1.5vw, 21px); max-width: 34ch; }
   .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: auto; }
   .phone-panel { display: flex; align-items: center; padding: 18px; background: var(--paper-deep); }
@@ -630,16 +633,15 @@ const SHOTS = {
   a.score:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--ink); }
   a.score:active { transform: none; box-shadow: none; }
   .score { display: flex; flex-direction: column; justify-content: center; gap: 4px; padding: 14px 18px; font: 700 15px/1.2 var(--display); text-transform: uppercase; }
-  .score .num { font-size: clamp(34px, 3.6vw, 52px); }
+  .score .num { font-size: min(clamp(34px, 3.6vw, 52px), 100cqi / var(--w, 1)); }
   .score .num { white-space: nowrap; }
-  .score.big .num { font-size: clamp(44px, 4.8vw, 84px); }
-  :global(html:not([lang='en'])) .score.big .num { font-size: clamp(40px, 4vw, 70px); }
-  .score-label { display: flex; align-items: center; gap: 8px; max-width: 100%; overflow-wrap: anywhere; }
-  @media (max-width: 640px) { .score-label { hyphens: auto; } }
+  .score.big .num { font-size: min(clamp(44px, 4.8vw, 84px), 100cqi / var(--w)); }
+  :global(html:not([lang='en'])) .score.big .num { font-size: min(clamp(40px, 4vw, 70px), 100cqi / var(--w)); }
+  .score-label { display: flex; align-items: center; gap: 8px; max-width: 100%; font-size: min(15px, (100cqi - 38px) / var(--w)); }
   .score-icon { flex: none; width: 30px; height: 30px; }
   /* On the dark accent panels the line is drawn in the panel's text color. */
   .score.red .score-icon, .score.harbour .score-icon { --ink: var(--on-accent); }
-  .score small { display: block; font: 400 15px/1.2 var(--hand); text-transform: none; }
+  .score small { display: block; overflow-wrap: anywhere; font: 400 15px/1.2 var(--hand); font-size: min(15px, 135cqi / var(--w)); text-transform: none; }
   @media (max-width: 1080px) {
     .hero { grid-template-columns: 1fr 1fr; }
     .establishing { grid-column: 1 / -1; }
@@ -649,8 +651,8 @@ const SHOTS = {
     .scores { grid-template-rows: none; grid-template-columns: 1fr 1fr; }
     .score.big, .score:last-child { grid-column: 1 / -1; }
     .score:not(.big) { padding: 12px; }
-    .score:not(.big) .num { font-size: clamp(22px, 7vw, 40px); }
-    .score-label { flex-direction: column; align-items: flex-start; gap: 6px; }
+    .score:not(.big) .num { font-size: min(40px, 100cqi / var(--w, 1)); }
+    .score-label { flex-direction: column; align-items: flex-start; gap: 6px; font-size: min(15px, 100cqi / var(--w)); }
     .phone-panel { order: 3; }
     .phone-panel :global(.phone) { aspect-ratio: auto; height: 540px; }
   }
@@ -664,8 +666,9 @@ const SHOTS = {
 
   /* Chapters */
   .chapter { padding-top: clamp(40px, 6vw, 72px); }
-  .chapter > h2 { font-size: clamp(30px, 4vw, 54px); margin-bottom: 18px; max-width: 22ch; text-wrap: balance; }
-  .chapter > h2.with-logo { display: flex; align-items: center; gap: 18px; max-width: none; }
+  .chapter > h2 { font-size: min(clamp(30px, 4vw, 54px), 100cqi / var(--w)); margin-bottom: 18px; max-width: 22ch; text-wrap: balance; }
+  .chapter > h2.with-logo { display: flex; align-items: center; gap: 18px; max-width: none; font-size: min(clamp(30px, 4vw, 54px), (100cqi - 90px) / var(--w)); }
+  @media (max-width: 640px) { .chapter > h2.with-logo { flex-direction: column; align-items: flex-start; gap: 10px; font-size: min(30px, 100cqi / var(--w)); } }
   .with-logo span { max-width: 24ch; }
   .tg-logo { flex: none; width: clamp(52px, 5.4vw, 80px); height: auto; }
   .narration .panel p { font: 700 clamp(18px, 1.8vw, 24px)/1.3 var(--display); text-transform: uppercase; max-width: 60ch; }
@@ -680,7 +683,7 @@ const SHOTS = {
   :global(html:not([lang='en'])) .step-icon { margin-top: 0; }
   .inline-link { font-weight: 700; text-decoration-thickness: 2px; }
   .inline-link:hover { background: var(--white); }
-  @media (max-width: 900px) { .four { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 1100px) { .four { grid-template-columns: 1fr 1fr; } }
   @media (max-width: 560px) { .four { grid-template-columns: 1fr; } }
 
   .chart-panel { margin: 0; }
@@ -729,11 +732,14 @@ const SHOTS = {
   .magisteria, .wide { grid-column: 1 / -1; display: flex; flex-direction: column; gap: 18px; }
   .brand-stack { flex: none; }
   .medical .facts .num { overflow-wrap: anywhere; }
-  .work h3, .work .tag, .product h3, .product-row h3, .product-row .tag { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
+  .work h3, .work .tag, .product h3, .product-row h3, .product-row .tag { min-width: 0; overflow-wrap: break-word; }
+  .app-head > div:last-child, .row-name { flex: 1; min-width: 0; container-type: inline-size; }
+  @media (max-width: 480px) { .medical .app-head, .aviasales .app-head { flex-wrap: wrap; } .medical .app-head > div:last-child, .aviasales .app-head > div:last-child { flex-basis: 100%; } }
   /* Ink shows through the gaps, so every divider is exactly one line. */
   .highlights { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--line); border: var(--line) solid var(--ink); background: var(--ink); }
-  .highlights li { min-width: 0; overflow-wrap: anywhere; hyphens: auto; padding: 14px 18px 16px; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; background: var(--white); }
-  .hl-head { display: flex; align-items: center; gap: 10px; }
+  .highlights li { min-width: 0; overflow-wrap: break-word; padding: 14px 18px 16px; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; background: var(--white); }
+  .hl-head { display: flex; align-items: center; gap: 10px; max-width: 100%; }
+  .hl-head .caption { min-width: 0; overflow-wrap: anywhere; }
   .hl-icon { flex: none; width: 36px; height: 36px; }
   .highlights li:first-child, .highlights li:last-child { grid-column: 1 / -1; }
   .highlights li:first-child p { font-size: 19px; max-width: 80ch; }
@@ -747,13 +753,13 @@ const SHOTS = {
   .highlights.three-up li { grid-column: auto; }
   .highlights.three-up li:first-child p { font-size: 16px; }
   .tmafarm .highlights li { color: var(--ink); }
-  @media (max-width: 900px) { .highlights.three-up { grid-template-columns: 1fr; } }
+  @media (max-width: 1100px) { .highlights.three-up { grid-template-columns: 1fr; } }
   @media (max-width: 700px) {
     .highlights { grid-template-columns: 1fr; }
   }
     .app-head { display: flex; gap: 16px; align-items: center; }
   .icon { border: var(--line) solid var(--ink); border-radius: 22%; flex: none; }
-  .app-head h3, .product h3, .studio h3, .progulki h3 { font-size: clamp(24px, 2.4vw, 34px); }
+  .app-head h3, .product h3, .studio h3, .progulki h3 { font-size: min(clamp(24px, 2.4vw, 34px), 100cqi / var(--w, 1)); }
   .tag { font-size: 16px; opacity: 0.85; }
   .body { max-width: 62ch; }
   .facts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
@@ -762,8 +768,8 @@ const SHOTS = {
   .tmafarm { width: 100%; }
   .facts li { border: var(--line) solid var(--ink); padding: 10px 12px; font-size: 15px; line-height: 1.25; background: var(--white); }
   .facts li.sky { background: var(--sky); } .facts li.sea { background: var(--sea-pale); } .facts li.sand { background: var(--sand); } .facts li.paper { background: var(--paper); }
-  .facts .num { display: block; font-size: clamp(26px, 2.6vw, 38px); margin-bottom: 4px; }
-  .facts li { overflow-wrap: break-word; hyphens: auto; }
+  .facts .num { display: block; font-size: clamp(26px, 2.4vw, 34px); margin-bottom: 4px; }
+  .facts li { overflow-wrap: anywhere; }
   @media (max-width: 1000px) { .facts, .facts.three { grid-template-columns: 1fr 1fr; } .facts.three li:last-child { grid-column: 1 / -1; } }
   @media (max-width: 480px) { .facts li { padding-inline: 10px; } .facts .num { font-size: 24px; } }
   .links { display: flex; flex-wrap: wrap; gap: 4px 18px; font: 700 15px/1 var(--display); text-transform: uppercase; }
@@ -791,7 +797,7 @@ const SHOTS = {
   .product-rows { list-style: none; margin: 0; padding-block: 0; }
   .product-row { display: grid; grid-template-columns: 56px minmax(0, 4fr) minmax(0, 7fr); gap: 8px 18px; align-items: start; padding: 18px 0; }
   .product-row + .product-row { border-top: var(--line) solid var(--ink); }
-  .product-row h3 { font-size: 22px; }
+  .product-row h3 { font-size: min(22px, 100cqi / var(--w)); }
   .product-row .icon { width: 56px; height: 56px; }
   .row-mark { display: grid; place-items: center; background: var(--paper); }
   .row-text { display: flex; flex-direction: column; gap: 8px; }
@@ -848,6 +854,7 @@ const SHOTS = {
     .ledger td { border-bottom: 0; text-align: start; padding-top: 4px; padding-inline-end: 0; font-size: clamp(17px, 5vw, 20px); }
     .ledger td .m-label { display: flex; align-items: center; gap: 5px; margin-bottom: 4px; font: 700 12px/1.2 var(--display); text-transform: uppercase; white-space: normal; }
     .ledger td .m-label svg { flex: none; }
+    @media (max-width: 350px) { .ledger td .m-label { font-size: 10.5px; gap: 3px; } }
   }
 
   /* Sponsors */
@@ -875,7 +882,7 @@ const SHOTS = {
   .contest:hover h3 { text-decoration: underline; text-decoration-thickness: 3px; }
   .medal { flex: none; }
   .medal-num { font: 700 44px var(--display); fill: var(--ink); direction: ltr; }
-  #contests h2 span { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
+  #contests h2 span { min-width: 0; }
   .place { font: 700 15px/1 var(--display); text-transform: uppercase; }
   .place .num { color: var(--mark-red); font-size: 22px; margin-inline-start: 6px; }
   .aside { font-size: 15px; margin-top: 4px; opacity: 0.85; }
@@ -885,6 +892,7 @@ const SHOTS = {
   .years .panel { display: flex; flex-direction: column; gap: 8px; padding: 16px; }
   .year-icon { position: absolute; top: 14px; inset-inline-end: 14px; width: 36px; height: 36px; }
   .year { font-size: 40px; }
+  .years p, #contests p { overflow-wrap: anywhere; }
   .years p { font-size: 16px; line-height: 1.35; }
   @media (max-width: 900px) { .years { grid-template-columns: 1fr 1fr; } }
 
@@ -894,16 +902,17 @@ const SHOTS = {
   .portrait img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
   @media (max-width: 900px) { .end { grid-template-columns: minmax(0, 1fr); } .portrait { order: -1; } .portrait img { aspect-ratio: 5 / 4; height: auto; } }
   .finale { display: flex; flex-direction: column; gap: 16px; padding: clamp(28px, 5vw, 64px); }
-  .finale h2 { font-size: clamp(44px, 7vw, 104px); overflow-wrap: break-word; }
-  @media (max-width: 640px) { .finale h2 { font-size: clamp(30px, 9vw, 52px); } }
+  .finale h2 { font-size: min(clamp(44px, 7vw, 104px), 100cqi / var(--w)); }
   .about { grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); }
   .about-count { display: flex; flex-direction: column; justify-content: center; gap: 4px; font: 700 16px/1.2 var(--display); text-transform: uppercase; }
   .about-count .num { font-size: clamp(64px, 7vw, 96px); }
   .likes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
   .likes li { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 12px 6px 10px; border: var(--line) solid var(--ink); border-radius: var(--radius-panel); background: var(--paper); text-align: center; font: 700 14px/1.15 var(--display); text-transform: uppercase; }
+  .likes li { container-type: inline-size; }
+  .likes span { font-size: min(14px, 100cqi / var(--w)); }
   .likes svg { width: 76px; height: 76px; }
   .likes :global(.icon-text) { font: 700 11px var(--display); fill: var(--on-accent); }
-  @media (max-width: 900px) { .likes { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (max-width: 1100px) { .likes { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   @media (max-width: 520px) { .likes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   .about-text { display: flex; flex-direction: column; justify-content: center; gap: 14px; font-size: 19px; }
   @media (max-width: 700px) { .about { grid-template-columns: 1fr; } }
