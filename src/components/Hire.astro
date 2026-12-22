@@ -119,6 +119,7 @@ const tones = ['white', 'sky', 'white', 'sand', 'white', 'sea']
         <li><a target="_blank" rel="noopener" href={links.github}>{t.contact.github}</a></li>
       </ul>
     </div>
+    <div class="panel portrait"><img src="/kesha.webp" alt={t.hero.name} width="712" height="890" loading="lazy" decoding="async" /></div>
   </section>
 </main>
 
@@ -184,7 +185,10 @@ const tones = ['white', 'sky', 'white', 'sand', 'white', 'sea']
   @media (max-width: 560px) { .steps { grid-template-columns: 1fr; } }
 
   /* Last panel */
-  .end { margin-top: clamp(40px, 6vw, 72px); }
+  .end { margin-top: clamp(40px, 6vw, 72px); grid-template-columns: minmax(0, 1fr) minmax(0, 340px); }
+  .portrait { padding: 0; overflow: hidden; filter: none !important; }
+  .portrait img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+  @media (max-width: 900px) { .end { grid-template-columns: minmax(0, 1fr); } .portrait { order: -1; } .portrait img { aspect-ratio: 5 / 4; height: auto; } }
   .finale { display: flex; flex-direction: column; gap: 16px; padding: clamp(28px, 5vw, 64px); }
   .finale h2 { font-size: clamp(30px, 5.4vw, 80px); overflow-wrap: break-word; text-wrap: balance; }
   .finale .lead { font: 700 clamp(20px, 2.2vw, 30px)/1.2 var(--display); text-transform: uppercase; }
