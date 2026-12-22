@@ -144,7 +144,8 @@ const tones = ['white', 'sky', 'white', 'sand', 'white', 'sea']
   .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: auto; }
   .scores { list-style: none; margin: 0; padding: 0; display: grid; grid-template-rows: 1.4fr 1fr 1fr 1fr; gap: var(--gutter-panel); }
   .score { display: flex; flex-direction: column; justify-content: center; gap: 4px; padding: 14px 18px; font: 700 15px/1.2 var(--display); text-transform: uppercase; }
-  .score span { max-width: 100%; overflow-wrap: anywhere; hyphens: auto; }
+  .score span { max-width: 100%; overflow-wrap: anywhere; }
+  @media (max-width: 640px) { .score span { hyphens: auto; } }
   .score .num { font-size: clamp(32px, 3.4vw, 48px); white-space: nowrap; }
   .score.big .num { font-size: clamp(42px, 4.6vw, 76px); }
   @media (max-width: 900px) {

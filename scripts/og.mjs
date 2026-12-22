@@ -39,11 +39,11 @@ const copy = {
   ru: {
     name: 'Кеша Антонов',
     role: 'Ведущий разработчик, продакт-менеджер, основатель',
-    line: 'Делаю приложения для iOS и Android: от идеи до релиза.',
+    line: 'Делаю приложения для iOS и Android, от идеи до релиза',
     pill: 'мейнтейнер react-native-gifted-chat',
     scores: [
       [compact(stats.totals.allTime, true), 'установок библиотек в npm'],
-      ['250 тыс.+', 'установок моих приложений'],
+      ['250 тыс.+', 'установок приложений, которые я сделал'],
       [compact(stats.packages['gifted-chat'].stars, true), 'звёзд Gifted Chat на GitHub'],
     ],
   },

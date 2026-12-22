@@ -75,7 +75,7 @@ export const content: Dict = {
     magisteria: {
       name: "Magisteria",
       tag: "Conférences, cours et livres audio. iOS, macOS, Android",
-      body: 'Une application pour écouter des conférences et des cours, même hors ligne. Je l'ai développée seul pendant 8 ans: le code, les versions, les fiches des stores et beaucoup de décisions produit.',
+      body: 'Une application pour écouter des conférences et des cours, même hors ligne. Je l\'ai développée seul pendant 8 ans: le code, les versions, les fiches des stores et beaucoup de décisions produit.',
       stats: [
         ["112 k", "téléchargements sur l'App Store"],
         ["90 k+", "installations sur Google Play"],

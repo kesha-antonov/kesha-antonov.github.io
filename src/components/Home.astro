@@ -634,7 +634,8 @@ const SHOTS = {
   .score .num { white-space: nowrap; }
   .score.big .num { font-size: clamp(44px, 4.8vw, 84px); }
   :global(html:not([lang='en'])) .score.big .num { font-size: clamp(40px, 4vw, 70px); }
-  .score-label { display: flex; align-items: center; gap: 8px; max-width: 100%; overflow-wrap: anywhere; hyphens: auto; }
+  .score-label { display: flex; align-items: center; gap: 8px; max-width: 100%; overflow-wrap: anywhere; }
+  @media (max-width: 640px) { .score-label { hyphens: auto; } }
   .score-icon { flex: none; width: 30px; height: 30px; }
   /* On the dark accent panels the line is drawn in the panel's text color. */
   .score.red .score-icon, .score.harbour .score-icon { --ink: var(--on-accent); }
