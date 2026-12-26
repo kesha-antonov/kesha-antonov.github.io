@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "packages": {
     "gifted-chat": {
       "npm": "react-native-gifted-chat",
       "repo": "FaridSafi/react-native-gifted-chat",
-      "allTime": 16476661,
-      "lastMonth": 418811,
+      "allTime": 16490182,
+      "lastMonth": 414191,
       "peakMonth": {
         "month": "2026-01",
         "value": 525460
       },
-      "sinceMaintenance": 8827169,
+      "sinceMaintenance": 8840690,
       "series": [
         [
           "2023-01",
@@ -206,8 +206,8 @@
     "react-native-chat": {
       "npm": "@kesha-antonov/react-native-chat",
       "repo": "kesha-antonov/react-native-chat",
-      "allTime": 138065,
-      "lastMonth": 42707,
+      "allTime": 139761,
+      "lastMonth": 42739,
       "peakMonth": {
         "month": "2026-11",
         "value": 42746
@@ -217,8 +217,8 @@
     "zoom-reanimated": {
       "npm": "react-native-zoom-reanimated",
       "repo": "kesha-antonov/react-native-zoom-reanimated",
-      "allTime": 2603665,
-      "lastMonth": 279388,
+      "allTime": 2613420,
+      "lastMonth": 278070,
       "peakMonth": {
         "month": "2026-11",
         "value": 272864
@@ -228,8 +228,8 @@
     "background-downloader": {
       "npm": "@kesha-antonov/react-native-background-downloader",
       "repo": "kesha-antonov/react-native-background-downloader",
-      "allTime": 1684752,
-      "lastMonth": 153689,
+      "allTime": 1693065,
+      "lastMonth": 155094,
       "peakMonth": {
         "month": "2026-11",
         "value": 133389
@@ -239,8 +239,8 @@
     "action-cable": {
       "npm": "@kesha-antonov/react-native-action-cable",
       "repo": "kesha-antonov/react-native-action-cable",
-      "allTime": 705359,
-      "lastMonth": 27455,
+      "allTime": 706287,
+      "lastMonth": 27408,
       "peakMonth": {
         "month": "2024-11",
         "value": 26984
@@ -250,7 +250,7 @@
     "cloud-sync": {
       "npm": "react-native-cloud-sync",
       "repo": "kesha-antonov/react-native-cloud-sync",
-      "allTime": 3076,
+      "allTime": 3086,
       "lastMonth": 570,
       "peakMonth": {
         "month": "2026-11",
@@ -287,7 +287,7 @@
     "releases": 73
   },
   "totals": {
-    "allTime": 21611578,
-    "lastMonth": 922620
+    "allTime": 21645801,
+    "lastMonth": 918072
   }
 }
