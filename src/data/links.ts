@@ -9,7 +9,7 @@ export const links = {
   youtube: 'https://www.youtube.com/@reactnative4749',
   telegram: 'https://t.me/kesha_antonov',
   linkedin: 'https://www.linkedin.com/in/kesha-antonov',
-  instagram: 'https://instagram.com/bekindgoddamnit',
+  instagram: 'https://instagram.com/kesha_antonov__',
 }
 
 // Docs sites of the libraries, served under this domain from their own repos. Keys as in stats.json.
