@@ -12,6 +12,7 @@ Static Astro site with a React island for the hero chat. English at `/`, Russian
 ## Where things live
 
 - `src/data/content.ts` - all copy in EN and RU, plus hand-checked app and contest numbers
+- `src/content/articles/*.md` - articles in English, one file each; the file name is the address under `/articles`
 - `src/data/links.ts` - contact links, library docs and store listings of the apps
 - `src/data/stats.json` - generated npm and GitHub numbers; a failed or suspicious fetch keeps the previous value
 - `src/components/Home.astro` - page sections

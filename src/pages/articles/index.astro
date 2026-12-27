@@ -1,0 +1,69 @@
+---
+import Base from '../../layouts/Base.astro'
+import Masthead from '../../components/Masthead.astro'
+import { dict } from '../../data/content'
+import { fitWords } from '../../utils/fit'
+import { ARTICLES_DESCRIPTION, ARTICLES_PATH, ARTICLES_RSS, ARTICLES_TITLE, ARTICLE_LANGS, articlePath, getArticles, isoDay, showDay } from '../../data/articles'
+
+const articles = await getArticles()
+const abs = (p: string) => new URL(p, Astro.site).href
+const page = {
+  path: ARTICLES_PATH,
+  title: ARTICLES_TITLE,
+  description: ARTICLES_DESCRIPTION,
+  langs: ARTICLE_LANGS,
+  graph: ({ personId, websiteId, pageUrl }: { personId: string; websiteId: string; pageUrl: string }) => [
+    {
+      '@type': 'CollectionPage',
+      '@id': `${pageUrl}#webpage`,
+      url: pageUrl,
+      name: ARTICLES_TITLE,
+      description: ARTICLES_DESCRIPTION,
+      inLanguage: 'en',
+      isPartOf: { '@id': websiteId },
+      author: { '@id': personId },
+      mainEntity: {
+        '@type': 'ItemList',
+        itemListElement: articles.map((a, i) => ({ '@type': 'ListItem', position: i + 1, name: a.data.title, url: abs(articlePath(a)) })),
+      },
+    },
+  ],
+}
+---
+<Base lang="en" page={page}>
+  <Masthead lang="en" path={ARTICLES_PATH} langs={ARTICLE_LANGS} />
+  <main class="page">
+    <section class="tier">
+      <div class="panel sky head">
+        <h1 style={fitWords('Articles')}>Articles</h1>
+        <p>What I learned building React Native apps and libraries. <a href={ARTICLES_RSS}>RSS</a></p>
+      </div>
+    </section>
+    <ul class="tier list">
+      {articles.map((a) => (
+        <li class="panel">
+          <h2><a href={articlePath(a)}>{a.data.title}</a></h2>
+          <p>{a.data.description}</p>
+          <time datetime={isoDay(a.data.published)}>{showDay(a.data.published)}</time>
+        </li>
+      ))}
+    </ul>
+  </main>
+  <footer class="page foot"><p>{dict.en.footer}</p></footer>
+</Base>
+
+<style>
+  .head { container-type: inline-size; display: flex; flex-direction: column; gap: 16px; }
+  .head h1 { font-size: min(clamp(38px, 5vw, 72px), 100cqi / var(--w)); }
+  .head p { font-size: clamp(18px, 1.5vw, 21px); }
+  .list { list-style: none; margin-top: 0; padding: 0; }
+  .list li { display: flex; flex-direction: column; gap: 10px; }
+  .list h2 { font-size: clamp(22px, 2.6vw, 34px); line-height: 1.12; text-wrap: balance; max-width: 32ch; }
+  .list a { text-decoration: none; }
+  /* The whole panel opens the article. */
+  .list a::after { content: ''; position: absolute; inset: 0; }
+  .list li:hover { background: var(--sky-pale); }
+  .list p { max-width: 68ch; }
+  .list time { font: 700 15px/1.2 var(--display); }
+  .foot { padding-top: 6px; padding-bottom: 40px; font-size: 15px; opacity: 0.85; }
+</style>

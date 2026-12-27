@@ -5,6 +5,7 @@
 import stats from './stats.json'
 import { dict, links, apps, contests, upstream, APPS_INSTALLS, CONTEST_WINS, HIDDEN_PRODUCTS, HIDDEN_PRODUCT_SITES } from './content'
 import type { FullLang as Lang } from './langs'
+import { ARTICLES_PATH, articlePath, type Article } from './articles'
 
 const DEFAULT_SITE = 'https://kesha-antonov.com'
 // App store numbers in content.ts were checked by hand on this date.
@@ -94,7 +95,7 @@ const docsList = (b: string) => DOCS.map((d) => [
   ...d.pages.map(([title, page]) => `  - [${title}](${b}${d.path}/${page})`),
 ].join('\n')).join('\n')
 
-export function llmsIndex(site?: URL): string {
+export function llmsIndex(site: URL | undefined, articles: Article[]): string {
   const b = base(site)
   const asOf = stats.updatedAt
   const g = P['gifted-chat']
@@ -114,7 +115,7 @@ Facts about Kesha Antonov, each with its source and date:
 - Kesha Antonov was the only engineer of the Magisteria app for 8 years, from 2018 (he no longer works on it); as of ${STORES_CHECKED} it has 112K App Store downloads and a 4.9 rating from 1269 App Store ratings (source: App Store Connect).
 - Kesha Antonov took ${CONTEST_WINS} prize places in Telegram developer contests on contest.com, with $${PRIZES} in prizes in total.
 
-The site has two pages, the portfolio and a page about hiring him, each in 17 languages: English at the root, the others under a prefix such as /ru or /de. Every number on it comes from npm, GitHub, App Store Connect, Google Play or RuStore. npm and GitHub numbers are refreshed daily at build time.
+The site has two pages, the portfolio and a page about hiring him, each in 17 languages: English at the root, the others under a prefix such as /ru or /de. It also has a section of technical articles in English. Every number on it comes from npm, GitHub, App Store Connect, Google Play or RuStore. npm and GitHub numbers are refreshed daily at build time.
 
 ## Site
 
@@ -123,6 +124,11 @@ The site has two pages, the portfolio and a page about hiring him, each in 17 la
 - [Hire a React Native developer](${b}/react-native-developer): what Kesha takes on, the ways to work with him, questions and answers
 - [Fact sheet, English](${b}/llms-full.txt): every verified fact with its source and date, in Markdown
 - [Page as Markdown, English](${b}/index.md): the same fact sheet at the page's Markdown address
+
+## Articles
+
+- [All articles](${b}${ARTICLES_PATH}): technical articles by Kesha Antonov
+${articles.map((a) => `- [${a.data.title}](${b}${articlePath(a)}.md): ${a.data.description}`).join('\n')}
 
 ## Open source
 

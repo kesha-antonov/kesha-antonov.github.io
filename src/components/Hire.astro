@@ -6,6 +6,7 @@ import stats from '../data/stats.json'
 import { dict, links, docs, compact, CONTEST_WINS, type Lang } from '../data/content'
 import { langPath } from '../data/langs'
 import { hire, HIRE_PATH } from '../data/hire'
+import { ARTICLES_PATH, articlePath, getArticles } from '../data/articles'
 
 interface Props { lang: Lang }
 const { lang } = Astro.props
@@ -21,6 +22,7 @@ const scores = [
   { n: npmTotal, l: t.numbers.npm, cls: 'sea' },
   { n: String(CONTEST_WINS), l: t.numbers.contests, cls: 'harbour' },
 ]
+const articles = lang === 'en' ? (await getArticles()).slice(0, 3) : []
 const tones = ['white', 'sky', 'white', 'sand', 'white', 'sea']
 ---
 <Masthead lang={lang} path={HIRE_PATH} />
@@ -65,6 +67,14 @@ const tones = ['white', 'sky', 'white', 'sand', 'white', 'sea']
         {Object.entries(docs).map(([k, href]) => <a class="lib" href={href}>{stats.packages[k as keyof typeof stats.packages].npm.replace('@kesha-antonov/', '')}</a>)}
       </p>
     </div>
+    {articles.length > 0 && (
+      <div class="tier">
+        <p class="panel paper cases">
+          <span>Articles:</span>
+          {articles.map((a) => <a class="lib" href={articlePath(a)}>{a.data.title}</a>)}
+        </p>
+      </div>
+    )}
   </section>
 
   <section id="formats" class="chapter">
@@ -125,7 +135,8 @@ const tones = ['white', 'sky', 'white', 'sand', 'white', 'sea']
 </main>
 
 <footer class="page foot">
-  <p>{t.footer}</p>
+  {/* The articles are in English only; the header hides its links on small screens. */}
+  <p>{t.footer}{lang === 'en' && <> <a href={ARTICLES_PATH}>Articles</a></>}</p>
 </footer>
 
 <script>

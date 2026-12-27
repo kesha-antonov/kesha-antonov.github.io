@@ -3,11 +3,13 @@
 // On the home page the section links are in-page anchors; elsewhere they lead back to it.
 import { dict, type Lang } from '../data/content'
 import { LANGS, LANG_INFO, langPath, langLabel } from '../data/langs'
-import { hirePath } from '../data/hire'
+import { HIRE_PATH, hirePath } from '../data/hire'
+import { ARTICLES_PATH } from '../data/articles'
 
 // path: the page's address without the language, for the language menu.
-interface Props { lang: Lang; home?: boolean; path?: string }
-const { lang, home = false, path = '/' } = Astro.props
+// langs: languages the page exists in; the menu leads to the home page for the others.
+interface Props { lang: Lang; home?: boolean; path?: string; langs?: Lang[] }
+const { lang, home = false, path = '/', langs = LANGS } = Astro.props
 const t = dict[lang]
 const top = home ? '' : langPath(lang)
 ---
@@ -21,6 +23,8 @@ const top = home ? '' : langPath(lang)
       <a href={`${top}#work`}>{t.nav.work}</a>
       <a href={`${top}#products`}>{t.nav.products}</a>
       <a href={`${top}#oss`}>{t.nav.oss}</a>
+      {/* The articles are in English only. */}
+      {lang === 'en' && <a href={ARTICLES_PATH}>Articles</a>}
       <button type="button" class="theme-toggle" aria-label={t.ui.theme.system} title={t.ui.theme.system} data-l-system={t.ui.theme.system} data-l-light={t.ui.theme.light} data-l-dark={t.ui.theme.dark}>
         <svg class="icon-auto" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="9.4" fill="var(--white)" stroke="var(--ink)" stroke-width="2.2" /><path d="M12 2.6a9.4 9.4 0 0 1 0 18.8z" fill="var(--ink)" /></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="var(--sand)" stroke="var(--ink)" stroke-width="2.2" /><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="var(--ink)" stroke-width="2.2" stroke-linecap="round" /></svg>
@@ -36,11 +40,11 @@ const top = home ? '' : langPath(lang)
           <svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true" class="caret"><path d="M1.5 1.5L6 6l4.5-4.5" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></svg>
         </summary>
         <ul>
-          {LANGS.map((l) => <li><a href={langPath(l, path)} hreflang={l} lang={l} dir={LANG_INFO[l].dir} aria-current={l === lang ? 'true' : undefined}>{LANG_INFO[l].name}</a></li>)}
+          {LANGS.map((l) => <li><a href={langPath(l, langs.includes(l) ? path : '/')} hreflang={l} lang={l} dir={LANG_INFO[l].dir} aria-current={l === lang ? 'true' : undefined}>{LANG_INFO[l].name}</a></li>)}
         </ul>
       </details>
-      {/* On the home page the button leads to the hire page; there it jumps to the contacts. */}
-      <a class="btn red" href={home ? hirePath(lang) : '#contact'}>{t.hero.ctaHire}</a>
+      {/* The button leads to the hire page; there it jumps to the contacts. */}
+      <a class="btn red" href={path === HIRE_PATH ? '#contact' : hirePath(lang)}>{t.hero.ctaHire}</a>
     </nav>
   </div>
 </header>

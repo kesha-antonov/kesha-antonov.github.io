@@ -1,0 +1,124 @@
+---
+import { render } from 'astro:content'
+import Base from '../../layouts/Base.astro'
+import Masthead from '../../components/Masthead.astro'
+import { dict, links } from '../../data/content'
+import { hirePath } from '../../data/hire'
+import { ARTICLES_PATH, ARTICLE_LANGS, articlePath, changed, getArticles, isoDay, showDay, type Article } from '../../data/articles'
+
+export async function getStaticPaths() {
+  return (await getArticles()).map((article) => ({ params: { slug: article.id }, props: { article } }))
+}
+interface Props { article: Article }
+const { article } = Astro.props
+const { title, description, published, updated, tags } = article.data
+const { Content, headings } = await render(article)
+const toc = headings.filter((h) => h.depth === 2)
+
+const page = {
+  path: articlePath(article),
+  title: `${title} - Kesha Antonov`,
+  description,
+  langs: ARTICLE_LANGS,
+  article: { published: isoDay(published), modified: isoDay(changed(article)), tags },
+  graph: ({ personId, websiteId, pageUrl }: { personId: string; websiteId: string; pageUrl: string }) => [
+    {
+      '@type': 'TechArticle',
+      '@id': `${pageUrl}#article`,
+      headline: title,
+      description,
+      url: pageUrl,
+      mainEntityOfPage: pageUrl,
+      image: new URL('/og.png', pageUrl).href,
+      datePublished: isoDay(published),
+      dateModified: isoDay(changed(article)),
+      inLanguage: 'en',
+      keywords: tags,
+      isPartOf: { '@id': websiteId },
+      author: { '@id': personId },
+      publisher: { '@id': personId },
+      breadcrumb: { '@id': `${pageUrl}#breadcrumb` },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${pageUrl}#breadcrumb`,
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Kesha Antonov', item: new URL('/', pageUrl).href },
+        { '@type': 'ListItem', position: 2, name: 'Articles', item: new URL(ARTICLES_PATH, pageUrl).href },
+        { '@type': 'ListItem', position: 3, name: title, item: pageUrl },
+      ],
+    },
+  ],
+}
+---
+<Base lang="en" page={page}>
+  <Masthead lang="en" path={page.path} langs={ARTICLE_LANGS} />
+  <main class="page">
+    <article>
+      <header class="tier">
+        <div class="panel sky head">
+          <a class="up" href={ARTICLES_PATH}>All articles</a>
+          <h1>{title}</h1>
+          <p>
+            By <a href="/">Kesha Antonov</a>, <time datetime={isoDay(published)}>{showDay(published)}</time>
+            {updated && <>, updated <time datetime={isoDay(updated)}>{showDay(updated)}</time></>}
+          </p>
+        </div>
+      </header>
+      <div class="tier body">
+        <nav class="panel paper toc" aria-label="On this page">
+          <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+        </nav>
+        <div class="panel prose"><Content /></div>
+      </div>
+    </article>
+    <aside class="tier">
+      <div class="panel red end">
+        <h2>Need help with your app?</h2>
+        <p>I am a React Native lead engineer. I take on chats, migrations, native modules and stalled apps.</p>
+        <div class="actions">
+          <a class="btn" href={hirePath('en')}>How I work</a>
+          <a class="btn" target="_blank" rel="noopener" href={links.telegram}>Write on Telegram</a>
+        </div>
+      </div>
+    </aside>
+  </main>
+  <footer class="page foot"><p>{dict.en.footer}</p></footer>
+</Base>
+
+<style>
+  .head { display: flex; flex-direction: column; gap: 16px; }
+  .head h1 { font-size: clamp(30px, 4.4vw, 58px); line-height: 1.06; text-wrap: balance; max-width: 24ch; overflow-wrap: break-word; }
+  .up { align-self: flex-start; font: 700 15px/1.2 var(--display); text-transform: uppercase; }
+  .body { grid-template-columns: minmax(0, 260px) minmax(0, 1fr); align-items: start; }
+  /* Reading, not browsing: the panels here do not fade on hover. */
+  .body > .panel { filter: none !important; }
+  .toc { position: sticky; top: 14px; max-height: calc(100vh - 28px); overflow-y: auto; font-size: 16px; line-height: 1.3; }
+  .toc ol { margin: 0; padding-inline-start: 1.3em; display: grid; gap: 10px; }
+  .toc a { text-decoration: none; }
+  .toc a:hover { text-decoration: underline; }
+  @media (max-width: 900px) { .body { grid-template-columns: minmax(0, 1fr); } .toc { position: static; max-height: none; } }
+
+  .prose { padding: clamp(18px, 3.4vw, 48px); }
+  .prose :global(> *) { max-width: 72ch; margin: 0 0 18px; }
+  .prose :global(> :last-child) { margin-bottom: 0; }
+  .prose :global(h2) { font-size: clamp(24px, 2.6vw, 34px); line-height: 1.12; margin-top: 44px; scroll-margin-top: 20px; text-wrap: balance; }
+  .prose :global(h3) { font-size: clamp(19px, 1.8vw, 23px); line-height: 1.2; margin-top: 30px; text-transform: none; scroll-margin-top: 20px; }
+  .prose :global(li) { margin-bottom: 8px; }
+  .prose :global(ul), .prose :global(ol) { padding-inline-start: 1.4em; }
+  .prose :global(code) { font: 0.84em/1.5 ui-monospace, 'SF Mono', Menlo, Consolas, monospace; background: var(--paper-deep); padding: 1px 5px; border-radius: 3px; overflow-wrap: break-word; }
+  .prose :global(pre) { max-width: 100%; overflow-x: auto; padding: 16px 18px; border: var(--line) solid var(--ink); border-radius: var(--radius-panel); background: var(--paper); font-size: 16px; }
+  .prose :global(pre code) { padding: 0; background: none; overflow-wrap: normal; }
+  .prose :global(table) { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
+  .prose :global(th), .prose :global(td) { border: 2px solid var(--ink); padding: 8px 12px; text-align: start; vertical-align: top; }
+  .prose :global(th) { font-family: var(--display); background: var(--sand-pale); }
+  .prose :global(img) { border: var(--line) solid var(--ink); border-radius: var(--radius-panel); height: auto; }
+
+  .end { display: flex; flex-direction: column; gap: 14px; padding: clamp(24px, 4vw, 48px); }
+  .end h2 { font-size: clamp(26px, 3.6vw, 48px); }
+  .end p { max-width: 60ch; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .end .btn { background: var(--white); color: var(--ink); }
+  .end .btn:hover { background: var(--sand); }
+  .foot { padding-top: 6px; padding-bottom: 40px; font-size: 15px; opacity: 0.85; }
+</style>

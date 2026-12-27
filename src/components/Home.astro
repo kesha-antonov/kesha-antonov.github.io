@@ -7,6 +7,7 @@ import Shots from './Shots.astro'
 import stats from '../data/stats.json'
 import { hire, hirePath } from '../data/hire'
 import { dict, links, apps, docs, contests, upstream, compact, groupInt, CONTEST_WINS, HIDDEN_PRODUCTS, type Lang } from '../data/content'
+import { ARTICLES_PATH } from '../data/articles'
 
 interface Props { lang: Lang }
 const { lang } = Astro.props
@@ -627,7 +628,8 @@ const SHOTS = {
 </script>
 
 <footer class="page foot">
-  <p>{t.footer}</p>
+  {/* The articles are in English only; the header hides its links on small screens. */}
+  <p>{t.footer}{lang === 'en' && <> <a href={ARTICLES_PATH}>Articles</a></>}</p>
 </footer>
 
 <style>

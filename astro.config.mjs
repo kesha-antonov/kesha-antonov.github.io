@@ -15,6 +15,12 @@ export default defineConfig({
   // redirected by a Cloudflare rule.
   trailingSlash: 'never',
   build: { format: 'file' },
+  markdown: {
+    // Plain keyboard punctuation: quotes, hyphens and dots stay as typed.
+    smartypants: false,
+    // Colors come as CSS variables, so code follows the theme switch (global.css).
+    shikiConfig: { themes: { light: 'github-light-high-contrast', dark: 'github-dark' }, defaultColor: false },
+  },
   integrations: [react(), keepNumbersTogether()],
   // GitHub Pages cannot send headers, so the policy ships as a <meta> tag on every page.
   // Scripts run only from this origin, Yandex Metrica's or by hash. Styles allow inline because the markup

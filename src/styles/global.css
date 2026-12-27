@@ -163,6 +163,13 @@ a:focus-visible, button:focus-visible {
   :root:not([data-theme='light']) .dark-only { display: block !important; }
 }
 
+/* Code blocks: Shiki writes both palettes as variables; the theme picks one. */
+.astro-code, .astro-code span { color: var(--shiki-light); }
+:root[data-theme='dark'] .astro-code, :root[data-theme='dark'] .astro-code span { color: var(--shiki-dark); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .astro-code, :root:not([data-theme='light']) .astro-code span { color: var(--shiki-dark); }
+}
+
 /* Scroll reveals (src/scripts/motion.ts). Panels drop in like a page being laid down. */
 .rv {
   opacity: 0;

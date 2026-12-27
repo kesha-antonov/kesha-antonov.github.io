@@ -7,6 +7,7 @@ import stats from '../data/stats.json'
 import { dict, links, contests, compact, type Lang } from '../data/content'
 import { hirePath } from '../data/hire'
 import { docs } from '../data/links'
+import { ARTICLES_RSS, ARTICLES_TITLE } from '../data/articles'
 import { LANGS, LANG_INFO, DEFAULT_LANG, langPath, fullLang } from '../data/langs'
 import { THEME_INIT } from '../scripts/theme-init.mjs'
 import { METRIKA_INIT } from '../scripts/metrika.mjs'
@@ -18,6 +19,10 @@ interface PageMeta {
   path: string
   title: string
   description: string
+  // Languages the page exists in; all of them when left out.
+  langs?: Lang[]
+  // Set on articles: dates as YYYY-MM-DD. The Markdown copy is at the address + .md.
+  article?: { published: string; modified: string; tags: string[] }
   // Extra JSON-LD nodes; they can point at the person and the site by @id.
   graph?: (ids: { personId: string; websiteId: string; pageUrl: string }) => Record<string, unknown>[]
 }
@@ -30,7 +35,8 @@ const abs = (p: string) => new URL(p, site).href
 
 const homeEn = abs('/')
 // The same page in every language, for hreflang.
-const versions = LANGS.map((l) => ({ lang: l, href: abs(langPath(l, page?.path ?? '/')) }))
+const pageLangs = page?.langs ?? LANGS
+const versions = pageLangs.map((l) => ({ lang: l, href: abs(langPath(l, page?.path ?? '/')) }))
 const pageUrl = abs(langPath(lang, page?.path ?? '/'))
 
 // Search snippet texts live in content.ts (meta); {npm} is the live npm total.
@@ -159,6 +165,8 @@ const jsonLdText = JSON.stringify(jsonLd).replace(/</g, '\\u003c')
     <link rel="sitemap" type="application/xml" href={abs('/sitemap.xml')} />
     <link rel="alternate" type="text/plain" title="llms.txt" href={abs('/llms.txt')} />
     {!page && fullLang(lang) === lang && <link rel="alternate" type="text/markdown" title="Markdown" href={abs(lang === 'ru' ? '/ru/index.md' : '/index.md')} />}
+    {page?.article && <link rel="alternate" type="text/markdown" title="Markdown" href={`${pageUrl}.md`} />}
+    {lang === 'en' && <link rel="alternate" type="application/rss+xml" title={ARTICLES_TITLE} href={abs(ARTICLES_RSS)} />}
     <link rel="author" type="text/plain" href={abs('/humans.txt')} />
     <link rel="icon" href="/favicon.ico?v=3" sizes="32x32" />
     <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=3" />
@@ -171,21 +179,32 @@ const jsonLdText = JSON.stringify(jsonLd).replace(/</g, '\\u003c')
     <meta name="color-scheme" content="light dark" />
     {person.sameAs.map((href) => <link rel="me" href={href} />)}
 
-    <meta property="og:type" content={page ? 'website' : 'profile'} />
+    <meta property="og:type" content={page?.article ? 'article' : page ? 'website' : 'profile'} />
     <meta property="og:site_name" content={t.meta.author} />
     <meta property="og:title" content={seo.title} />
     <meta property="og:description" content={seo.description} />
     <meta property="og:url" content={pageUrl} />
     <meta property="og:locale" content={info.og} />
-    {LANGS.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={LANG_INFO[l].og} />)}
+    {pageLangs.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={LANG_INFO[l].og} />)}
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content={seo.ogAlt} />
-    <meta property="profile:first_name" content="Kesha" />
-    <meta property="profile:last_name" content="Antonov" />
-    <meta property="profile:username" content="kesha-antonov" />
+    {page?.article ? (
+      <>
+        <meta property="article:published_time" content={page.article.published} />
+        <meta property="article:modified_time" content={page.article.modified} />
+        <meta property="article:author" content={homeEn} />
+        {page.article.tags.map((tag) => <meta property="article:tag" content={tag} />)}
+      </>
+    ) : (
+      <>
+        <meta property="profile:first_name" content="Kesha" />
+        <meta property="profile:last_name" content="Antonov" />
+        <meta property="profile:username" content="kesha-antonov" />
+      </>
+    )}
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={seo.title} />
