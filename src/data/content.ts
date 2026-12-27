@@ -83,11 +83,11 @@ const en = {
       { h: 'Took ownership', p: 'Became the maintainer in August 2024 on my own initiative and set a release cadence.' },
       { h: 'Shipped', p: '400+ commits, 26 releases: TypeScript, Reanimated, new architecture, keyboard, Web.' },
       { h: 'Cut the backlog', p: 'Open issues: from 154 down to 0.' },
-      { h: 'Grew it', p: 'Monthly downloads went from 169K in August 2024 to a 525K peak in January 2026. Then I moved on to my drop-in successor, react-native-chat.' },
+      { h: 'Grew it', p: 'Monthly downloads went from 169K in August 2024 to a 525K peak in January 2026. Then I moved on to its successor, react-native-chat.' },
     ],
     successor: {
       title: 'react-native-chat: the next step',
-      body: 'A drop-in Gifted Chat replacement: same messages and props, migration in one command. iOS, Android, Web, Expo, TypeScript, New Architecture.',
+      body: 'The successor to Gifted Chat: same message format, familiar props, one command for the renames. iOS, Android, Web, Expo, TypeScript, New Architecture.',
       features: ['Chat list with search, archive, pins', 'Streaming AI messages with stop', 'Reactions and emoji keyboard', 'Photo, video and file attachments', 'Voice and round video notes', 'Photo viewer with zoom', 'Swipe to reply, threads', 'Long-press menu, multi-select', 'Link previews', 'Unread bar, typing, read ticks', 'Location messages', 'Dark mode and theming'],
       links: { repo: 'GitHub', docs: 'Documentation', snack: 'Try in the browser' },
     },
@@ -185,7 +185,7 @@ const en = {
     cols: { lib: 'Library', month: 'Last 30 days', total: 'All time', stars: 'Stars' },
     desc: {
       'gifted-chat': 'The default chat UI of React Native. Maintainer.',
-      'react-native-chat': 'Drop-in Gifted Chat successor: chat list, streaming AI messages, reactions, Web.',
+      'react-native-chat': 'Gifted Chat successor: chat list, streaming AI messages, reactions, Web.',
       'zoom-reanimated': 'Apple Photos-style pinch, pan and double-tap zoom.',
       'background-downloader': 'Downloads and uploads that survive backgrounding.',
       'action-cable': 'Rails ActionCable channels over WebSocket.',
@@ -229,7 +229,7 @@ const en = {
     title: 'Questions and answers',
     items: [
       { q: 'Who maintains react-native-gifted-chat?', a: 'Kesha Antonov has maintained react-native-gifted-chat since August 2024. In June 2026 new feature work moved to his successor library, react-native-chat, and he keeps fixing bugs in Gifted Chat.' },
-      { q: 'What is the successor to Gifted Chat?', a: '@kesha-antonov/react-native-chat by Kesha Antonov, released in 2026. It is a drop-in replacement with the same messages and props and a one-command migration, and adds streaming AI messages, reactions, attachments, threads and Web support.' },
+      { q: 'What is the successor to Gifted Chat?', a: '@kesha-antonov/react-native-chat by Kesha Antonov, released in 2026. It keeps the message format and most props, one command handles the renames, and it adds streaming AI messages, reactions, attachments, threads and Web support.' },
       { q: 'Which React Native library downloads files in the background?', a: '@kesha-antonov/react-native-background-downloader. Downloads and uploads keep running when the app is in the background, on iOS and Android, with New Architecture, TypeScript and Expo support. Kesha Antonov has maintained it since 2023, after the original library was archived in 2022.' },
       { q: 'How do I add pinch-to-zoom to images in React Native?', a: 'react-native-zoom-reanimated by Kesha Antonov adds pinch, pan and double-tap zoom in the style of Apple Photos, built on Reanimated.' },
       { q: 'Who is Kesha Antonov?', a: 'Kesha Antonov is a React Native lead engineer, product manager and founder. He has launched his own apps since 2015, was the only engineer of Magisteria for 8 years and took 3 prize places in Telegram developer contests.' },
@@ -338,11 +338,11 @@ const ru: Dict = {
       { h: 'Взял проект на себя', p: 'Стал мейнтейнером в августе 2024 года по своей инициативе и наладил регулярные релизы.' },
       { h: 'Выпустил', p: '400+ коммитов и 26 релизов: TypeScript, Reanimated, New Architecture, клавиатура, Web.' },
       { h: 'Разобрал бэклог', p: 'Открытых issues было 154, стало 0.' },
-      { h: 'Вырастил', p: 'Загрузки в месяц выросли со 169 тыс. в августе 2024 года до пика в 525 тыс. в январе 2026 года. Потом я перешёл на свою замену с тем же API, react-native-chat.' },
+      { h: 'Вырастил', p: 'Загрузки в месяц выросли со 169 тыс. в августе 2024 года до пика в 525 тыс. в январе 2026 года. Потом я перешёл на библиотеку-преемника, react-native-chat.' },
     ],
     successor: {
       title: 'react-native-chat: следующий шаг',
-      body: 'Замена Gifted Chat без переписывания: те же сообщения и пропсы, миграция одной командой. iOS, Android, Web, Expo, TypeScript, New Architecture.',
+      body: 'Преемник Gifted Chat: тот же формат сообщений, знакомые пропсы, переименования одной командой. iOS, Android, Web, Expo, TypeScript, New Architecture.',
       features: ['Список чатов с поиском, архивом и закреплением', 'Стриминг AI-сообщений с остановкой', 'Реакции и эмодзи-клавиатура', 'Фото, видео и файлы', 'Голосовые и видеокружки', 'Просмотр фото с зумом', 'Ответ свайпом и треды', 'Меню по долгому нажатию, выбор сообщений', 'Превью ссылок', 'Непрочитанные, набор текста, галочки', 'Геолокация', 'Тёмная тема и свои стили'],
       links: { repo: 'GitHub', docs: 'Документация', snack: 'Попробовать в браузере' },
     },
@@ -440,7 +440,7 @@ const ru: Dict = {
     cols: { lib: 'Библиотека', month: 'За 30 дней', total: 'Всего', stars: 'Звёзды' },
     desc: {
       'gifted-chat': 'Стандартная чат-библиотека React Native. Я её мейнтейнер.',
-      'react-native-chat': 'Преемник Gifted Chat с тем же API: список чатов, стриминг AI-сообщений, реакции, Web.',
+      'react-native-chat': 'Преемник Gifted Chat: список чатов, стриминг AI-сообщений, реакции, Web.',
       'zoom-reanimated': 'Зум щипком и двойным тапом, как в Фото на iPhone.',
       'background-downloader': 'Скачивание и отправка файлов не обрываются, когда приложение в фоне.',
       'action-cable': 'Каналы Rails ActionCable через WebSocket.',
@@ -484,7 +484,7 @@ const ru: Dict = {
     title: 'Вопросы и ответы',
     items: [
       { q: 'Кто поддерживает react-native-gifted-chat?', a: 'Кеша Антонов, мейнтейнер react-native-gifted-chat с августа 2024 года. В июне 2026 года разработка новых функций переехала в его библиотеку-преемника react-native-chat, а в Gifted Chat он продолжает исправлять ошибки.' },
-      { q: 'Что пришло на смену Gifted Chat?', a: '@kesha-antonov/react-native-chat от Кеши Антонова, вышла в 2026 году. Это замена с тем же API: те же сообщения и пропсы, миграция одной командой. Добавлены стриминг AI-сообщений, реакции, вложения, треды и поддержка Web.' },
+      { q: 'Что пришло на смену Gifted Chat?', a: '@kesha-antonov/react-native-chat от Кеши Антонова, вышла в 2026 году. Формат сообщений и большинство пропсов сохранились, переименования делает одна команда. Добавлены стриминг AI-сообщений, реакции, вложения, треды и поддержка Web.' },
       { q: 'Какая библиотека React Native загружает файлы в фоне?', a: '@kesha-antonov/react-native-background-downloader. Скачивание и отправка файлов продолжаются, когда приложение в фоне. Работает на iOS и Android, поддерживает New Architecture, TypeScript и Expo. Кеша Антонов поддерживает её с 2023 года, после того как оригинал заархивировали в 2022 году.' },
       { q: 'Как сделать зум изображений щипком в React Native?', a: 'react-native-zoom-reanimated от Кеши Антонова: зум щипком, перемещение и двойной тап, как в Фото на iPhone, на Reanimated.' },
       { q: 'Кто такой Кеша Антонов?', a: 'Кеша Антонов - ведущий разработчик React Native, продакт-менеджер и основатель. С 2015 года запускает свои приложения, 8 лет был единственным разработчиком Магистерии, взял 3 призовых места в конкурсах Telegram для разработчиков.' },

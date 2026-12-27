@@ -55,11 +55,11 @@ export const content: Dict = {
       { h: 'Verantwortung übernommen', p: 'Im August 2024 wurde ich aus eigener Initiative Maintainer und führte einen festen Release-Rhythmus ein.' },
       { h: 'Geliefert', p: '400+ Commits, 26 Releases: TypeScript, Reanimated, neue Architektur, Tastatur, Web.' },
       { h: 'Backlog abgebaut', p: 'Offene Issues: von 154 auf 0.' },
-      { h: 'Wachstum geschafft', p: 'Die monatlichen Downloads stiegen von 169 Tsd. im August 2024 auf den Höchstwert von 525 Tsd. im Januar 2026. Danach bin ich zu meinem Drop-in-Nachfolger gewechselt, react-native-chat.' },
+      { h: 'Wachstum geschafft', p: 'Die monatlichen Downloads stiegen von 169 Tsd. im August 2024 auf den Höchstwert von 525 Tsd. im Januar 2026. Danach bin ich zum Nachfolger gewechselt, react-native-chat.' },
     ],
     successor: {
       title: 'react-native-chat: der nächste Schritt',
-      body: 'Ein Drop-in-Ersatz für Gifted Chat: gleiche Nachrichten und Props, Migration mit einem Befehl. iOS, Android, Web, Expo, TypeScript, New Architecture.',
+      body: 'Der Nachfolger von Gifted Chat: gleiches Nachrichtenformat, vertraute Props, ein Befehl für die Umbenennungen. iOS, Android, Web, Expo, TypeScript, New Architecture.',
       features: ['Chatliste mit Suche, Archiv und Pins', 'Gestreamte KI-Nachrichten mit Stopp', 'Reaktionen und Emoji-Tastatur', 'Fotos, Videos und Dateien als Anhang', 'Sprach- und runde Videonachrichten', 'Fotoansicht mit Zoom', 'Wischen zum Antworten, Threads', 'Menü per langem Druck, Mehrfachauswahl', 'Linkvorschauen', 'Ungelesen-Leiste, Tippanzeige, Lesehäkchen', 'Standortnachrichten', 'Dark Mode und Theming'],
       links: { repo: 'GitHub', docs: 'Dokumentation', snack: 'Im Browser ausprobieren' },
     },
@@ -157,7 +157,7 @@ export const content: Dict = {
     cols: { lib: 'Bibliothek', month: 'Letzte 30 Tage', total: 'Gesamt', stars: 'Sterne' },
     desc: {
       'gifted-chat': 'Die Standard-Chat-UI für React Native. Maintainer.',
-      'react-native-chat': 'Drop-in-Nachfolger von Gifted Chat: Chatliste, gestreamte KI-Nachrichten, Reaktionen, Web.',
+      'react-native-chat': 'Nachfolger von Gifted Chat: Chatliste, gestreamte KI-Nachrichten, Reaktionen, Web.',
       'zoom-reanimated': 'Zoom per Pinch, Pan und Doppeltipp wie in Apple Fotos.',
       'background-downloader': 'Downloads und Uploads, die im Hintergrund weiterlaufen.',
       'action-cable': 'Rails-ActionCable-Kanäle über WebSocket.',
@@ -201,7 +201,7 @@ export const content: Dict = {
     title: 'Fragen und Antworten',
     items: [
       { q: 'Wer pflegt react-native-gifted-chat?', a: 'Kesha Antonov pflegt react-native-gifted-chat seit August 2024. Im Juni 2026 ist die Arbeit an neuen Features in seine Nachfolgebibliothek react-native-chat gewandert, in Gifted Chat behebt er weiterhin Bugs.' },
-      { q: 'Was ist der Nachfolger von Gifted Chat?', a: '@kesha-antonov/react-native-chat von Kesha Antonov, erschienen 2026. Ein Drop-in-Ersatz mit den gleichen Nachrichten und Props und einer Migration mit einem Befehl. Neu sind gestreamte KI-Nachrichten, Reaktionen, Anhänge, Threads und Web-Unterstützung.' },
+      { q: 'Was ist der Nachfolger von Gifted Chat?', a: '@kesha-antonov/react-native-chat von Kesha Antonov, erschienen 2026. Das Nachrichtenformat und die meisten Props bleiben gleich, die Umbenennungen erledigt ein Befehl. Neu sind gestreamte KI-Nachrichten, Reaktionen, Anhänge, Threads und Web-Unterstützung.' },
       { q: 'Welche React-Native-Bibliothek lädt Dateien im Hintergrund herunter?', a: '@kesha-antonov/react-native-background-downloader. Downloads und Uploads laufen weiter, wenn die App im Hintergrund ist, auf iOS und Android, mit Unterstützung für New Architecture, TypeScript und Expo. Kesha Antonov pflegt sie seit 2023, nachdem die ursprüngliche Bibliothek 2022 archiviert wurde.' },
       { q: 'Wie baue ich Pinch-to-Zoom für Bilder in React Native ein?', a: 'react-native-zoom-reanimated von Kesha Antonov bringt Zoom per Pinch, Pan und Doppeltipp im Stil von Apple Fotos, gebaut auf Reanimated.' },
       { q: 'Wer ist Kesha Antonov?', a: 'Kesha Antonov ist React Native Lead Engineer, Produktmanager und Gründer. Seit 2015 bringt er eigene Apps heraus, 8 Jahre lang war er der einzige Entwickler von Magisteria, und bei Telegram-Entwicklerwettbewerben belegte er 3 Preisplätze.' },

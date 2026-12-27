@@ -55,11 +55,11 @@ export const content: Dict = {
       { h: '接手', p: '2024 年 8 月我主動成為維護者，並訂下固定的發版節奏。' },
       { h: '交付', p: '400 多次 commit、26 個版本：TypeScript、Reanimated、新架構、鍵盤、Web。' },
       { h: '清掉積壓', p: '未解決的 issue：從 154 個降到 0。' },
-      { h: '帶動成長', p: '每月下載量從 2024 年 8 月的 16.9萬，成長到 2026 年 1 月高峰的 52.5萬。之後我轉向可直接替換的後繼者 react-native-chat。' },
+      { h: '帶動成長', p: '每月下載量從 2024 年 8 月的 16.9萬，成長到 2026 年 1 月高峰的 52.5萬。之後我轉向它的後繼者 react-native-chat。' },
     ],
     successor: {
       title: 'react-native-chat：下一步',
-      body: '可直接替換 Gifted Chat：訊息格式與 props 都相同，一行指令就能遷移。支援 iOS、Android、Web、Expo、TypeScript、New Architecture。',
+      body: 'Gifted Chat 的後繼者：訊息格式不變，props 大多沿用，一行指令完成重新命名。支援 iOS、Android、Web、Expo、TypeScript、New Architecture。',
       features: ['聊天列表：搜尋、封存、釘選', 'AI 訊息串流，可隨時停止', '表情回應與 emoji 鍵盤', '照片、影片與檔案附件', '語音訊息與圓形影片訊息', '可縮放的照片檢視器', '滑動回覆、討論串', '長按選單、多選', '連結預覽', '未讀提示列、輸入中、已讀勾勾', '位置訊息', '深色模式與主題'],
       links: { repo: 'GitHub', docs: '文件', snack: '在瀏覽器試用' },
     },
@@ -157,7 +157,7 @@ export const content: Dict = {
     cols: { lib: '函式庫', month: '近 30 天', total: '累計', stars: '星星' },
     desc: {
       'gifted-chat': 'React Native 最常用的聊天 UI。我是維護者。',
-      'react-native-chat': '可直接替換 Gifted Chat 的後繼者：聊天列表、AI 訊息串流、表情回應、Web。',
+      'react-native-chat': 'Gifted Chat 的後繼者：聊天列表、AI 訊息串流、表情回應、Web。',
       'zoom-reanimated': '像 Apple 照片 App 一樣的雙指縮放、拖曳與點兩下縮放。',
       'background-downloader': '進入背景也不中斷的下載與上傳。',
       'action-cable': '透過 WebSocket 使用 Rails ActionCable 頻道。',
@@ -201,7 +201,7 @@ export const content: Dict = {
     title: '常見問題',
     items: [
       { q: 'react-native-gifted-chat 由誰維護？', a: 'Kesha Antonov 自 2024 年 8 月起維護 react-native-gifted-chat。2026 年 6 月，新功能的開發轉移到他的後繼函式庫 react-native-chat，他仍持續修正 Gifted Chat 的 bug。' },
-      { q: 'Gifted Chat 的後繼者是什麼？', a: 'Kesha Antonov 的 @kesha-antonov/react-native-chat，2026 年發布。它可直接替換 Gifted Chat，訊息格式與 props 相同，一行指令即可遷移，並新增 AI 訊息串流、表情回應、附件、討論串與 Web 支援。' },
+      { q: 'Gifted Chat 的後繼者是什麼？', a: 'Kesha Antonov 的 @kesha-antonov/react-native-chat，2026 年發布。它保留訊息格式與大部分 props，一行指令即可完成重新命名，並新增 AI 訊息串流、表情回應、附件、討論串與 Web 支援。' },
       { q: '哪個 React Native 函式庫可以在背景下載檔案？', a: '@kesha-antonov/react-native-background-downloader。App 在背景時，下載與上傳仍會繼續，支援 iOS 與 Android，也支援 New Architecture、TypeScript 與 Expo。原本的函式庫在 2022 年被封存後，Kesha Antonov 從 2023 年起維護它。' },
       { q: '如何在 React Native 為圖片加上雙指縮放？', a: 'Kesha Antonov 的 react-native-zoom-reanimated 提供像 Apple 照片 App 一樣的雙指縮放、拖曳與點兩下縮放，以 Reanimated 打造。' },
       { q: 'Kesha Antonov 是誰？', a: 'Kesha Antonov 是 React Native 技術主管、產品經理與創辦人。他從 2015 年起推出自己的 App，曾擔任 Magisteria 唯一的工程師 8 年，並在 Telegram 開發者競賽中 3 次獲獎。' },

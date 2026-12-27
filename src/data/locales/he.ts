@@ -55,11 +55,11 @@ export const content: Dict = {
       { h: 'לקחתי אחריות', p: 'באוגוסט 2024 הפכתי למתחזק ביוזמתי וקבעתי קצב קבוע של גרסאות.' },
       { h: 'שחררתי', p: '400+ קומיטים, 26 גרסאות: TypeScript, Reanimated, הארכיטקטורה החדשה, מקלדת, Web.' },
       { h: 'ניקיתי את הבקלוג', p: 'issues פתוחים: מ-154 ל-0.' },
-      { h: 'הצמחתי', p: 'ההורדות החודשיות עלו מ-169K באוגוסט 2024 לשיא של 525K בינואר 2026. אחר כך עברתי ליורש שלו, react-native-chat, שמחליף אותו בלי שינויים בקוד.' },
+      { h: 'הצמחתי', p: 'ההורדות החודשיות עלו מ-169K באוגוסט 2024 לשיא של 525K בינואר 2026. אחר כך עברתי ליורש שלו, react-native-chat.' },
     ],
     successor: {
       title: 'react-native-chat: הצעד הבא',
-      body: 'תחליף ל-Gifted Chat בלי לשכתב קוד: אותן הודעות ואותם props, מעבר בפקודה אחת. iOS, Android, Web, Expo, TypeScript, New Architecture.',
+      body: 'היורש של Gifted Chat: אותו פורמט הודעות, props מוכרים, ופקודה אחת לשינויי השמות. iOS, Android, Web, Expo, TypeScript, New Architecture.',
       features: ["רשימת צ'אטים עם חיפוש, ארכיון והצמדות", 'הודעות AI בסטרימינג עם עצירה', "תגובות ומקלדת אימוג'י", 'צירוף תמונות, סרטונים וקבצים', 'הודעות קוליות והודעות וידאו עגולות', 'מציג תמונות עם זום', 'החלקה למענה, שרשורים', 'תפריט בלחיצה ארוכה, בחירה מרובה', 'תצוגה מקדימה של קישורים', 'סרגל הודעות שלא נקראו, חיווי הקלדה, סימוני קריאה', 'הודעות מיקום', 'מצב כהה והתאמת עיצוב'],
       links: { repo: 'GitHub', docs: 'תיעוד', snack: 'לנסות בדפדפן' },
     },
@@ -157,7 +157,7 @@ export const content: Dict = {
     cols: { lib: 'ספרייה', month: '30 הימים האחרונים', total: 'סך הכול', stars: 'כוכבים' },
     desc: {
       'gifted-chat': "ממשק הצ'אט המוביל של React Native. אני המתחזק.",
-      'react-native-chat': "יורש של Gifted Chat בלי שינויי קוד: רשימת צ'אטים, הודעות AI בסטרימינג, תגובות, Web.",
+      'react-native-chat': "יורש של Gifted Chat: רשימת צ'אטים, הודעות AI בסטרימינג, תגובות, Web.",
       'zoom-reanimated': 'זום בצביטה, גרירה והקשה כפולה בסגנון Apple Photos.',
       'background-downloader': 'הורדות והעלאות שממשיכות גם כשהאפליקציה ברקע.',
       'action-cable': 'ערוצי Rails ActionCable מעל WebSocket.',
@@ -201,7 +201,7 @@ export const content: Dict = {
     title: 'שאלות ותשובות',
     items: [
       { q: 'מי מתחזק את react-native-gifted-chat?', a: "Kesha Antonov מתחזק את react-native-gifted-chat מאז אוגוסט 2024. ביוני 2026 פיתוח הפיצ'רים החדשים עבר לספריית ההמשך שלו, react-native-chat, והוא ממשיך לתקן באגים ב-Gifted Chat." },
-      { q: 'מהו היורש של Gifted Chat?', a: '@kesha-antonov/react-native-chat מאת Kesha Antonov, שיצאה ב-2026. זו ספרייה שמחליפה את Gifted Chat בלי שינויי קוד, עם אותן הודעות ואותם props ומעבר בפקודה אחת, והיא מוסיפה הודעות AI בסטרימינג, תגובות, קבצים מצורפים, שרשורים ותמיכה ב-Web.' },
+      { q: 'מהו היורש של Gifted Chat?', a: '@kesha-antonov/react-native-chat מאת Kesha Antonov, שיצאה ב-2026. היא שומרת על פורמט ההודעות ועל רוב ה-props, פקודה אחת מטפלת בשינויי השמות, והיא מוסיפה הודעות AI בסטרימינג, תגובות, קבצים מצורפים, שרשורים ותמיכה ב-Web.' },
       { q: 'איזו ספריית React Native מורידה קבצים ברקע?', a: '@kesha-antonov/react-native-background-downloader. הורדות והעלאות ממשיכות לרוץ כשהאפליקציה ברקע, ב-iOS וב-Android, עם תמיכה ב-New Architecture, ב-TypeScript וב-Expo. Kesha Antonov מתחזק אותה מאז 2023, אחרי שהספרייה המקורית הועברה לארכיון ב-2022.' },
       { q: 'איך מוסיפים זום בצביטה לתמונות ב-React Native?', a: 'react-native-zoom-reanimated מאת Kesha Antonov מוסיפה זום בצביטה, גרירה והקשה כפולה בסגנון Apple Photos, על בסיס Reanimated.' },
       { q: 'מי זה Kesha Antonov?', a: 'Kesha Antonov הוא מפתח React Native מוביל, מנהל מוצר ומייסד. מאז 2015 הוא משיק אפליקציות משלו, במשך 8 שנים היה המהנדס היחיד של Magisteria, והוא זכה ב-3 מקומות מזכים בפרס בתחרויות המפתחים של Telegram.' },

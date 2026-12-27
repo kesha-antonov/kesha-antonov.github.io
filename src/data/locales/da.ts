@@ -55,11 +55,11 @@ export const content: Dict = {
       { h: 'Tog ansvaret', p: 'Blev maintainer i august 2024 på eget initiativ og fik faste releases op at køre.' },
       { h: 'Leverede', p: '400+ commits, 26 releases: TypeScript, Reanimated, ny arkitektur, tastatur, Web.' },
       { h: 'Ryddede backloggen', p: 'Åbne issues: fra 154 ned til 0.' },
-      { h: 'Fik det til at vokse', p: 'De månedlige downloads gik fra 169 t. i august 2024 til et toppunkt på 525 t. i januar 2026. Derefter gik jeg videre til min drop-in-efterfølger, react-native-chat.' },
+      { h: 'Fik det til at vokse', p: 'De månedlige downloads gik fra 169 t. i august 2024 til et toppunkt på 525 t. i januar 2026. Derefter gik jeg videre til dens efterfølger, react-native-chat.' },
     ],
     successor: {
       title: 'react-native-chat: det næste skridt',
-      body: 'En drop-in-erstatning for Gifted Chat: samme beskeder og props, migrering med en enkelt kommando. iOS, Android, Web, Expo, TypeScript, New Architecture.',
+      body: 'Efterfølgeren til Gifted Chat: samme beskedformat, velkendte props og en enkelt kommando til omdøbningerne. iOS, Android, Web, Expo, TypeScript, New Architecture.',
       features: ['Chatliste med søgning, arkiv og fastgørelse', 'Streamede AI-beskeder med stop', 'Reaktioner og emoji-tastatur', 'Billeder, video og filer som vedhæftning', 'Tale- og runde videobeskeder', 'Billedvisning med zoom', 'Swipe for at svare, tråde', 'Menu ved langt tryk, flervalg', 'Linkforhåndsvisninger', 'Ulæst-bjælke, skriver-indikator, læst-flueben', 'Lokationsbeskeder', 'Mørk tilstand og temaer'],
       links: { repo: 'GitHub', docs: 'Dokumentation', snack: 'Prøv i browseren' },
     },
@@ -157,7 +157,7 @@ export const content: Dict = {
     cols: { lib: 'Bibliotek', month: 'Seneste 30 dage', total: 'I alt', stars: 'Stjerner' },
     desc: {
       'gifted-chat': "Standard-chat-UI'et til React Native. Maintainer.",
-      'react-native-chat': 'Drop-in-efterfølger til Gifted Chat: chatliste, streamede AI-beskeder, reaktioner, Web.',
+      'react-native-chat': 'Efterfølger til Gifted Chat: chatliste, streamede AI-beskeder, reaktioner, Web.',
       'zoom-reanimated': 'Zoom med knib, panorering og dobbelttryk som i Apple Fotos.',
       'background-downloader': 'Downloads og uploads, der fortsætter i baggrunden.',
       'action-cable': 'Rails ActionCable-kanaler over WebSocket.',
@@ -201,7 +201,7 @@ export const content: Dict = {
     title: 'Spørgsmål og svar',
     items: [
       { q: 'Hvem vedligeholder react-native-gifted-chat?', a: 'Kesha Antonov har vedligeholdt react-native-gifted-chat siden august 2024. I juni 2026 flyttede arbejdet med nye features til hans efterfølgerbibliotek, react-native-chat, og han retter fortsat fejl i Gifted Chat.' },
-      { q: 'Hvad er efterfølgeren til Gifted Chat?', a: '@kesha-antonov/react-native-chat af Kesha Antonov, udgivet i 2026. Det er en drop-in-erstatning med samme beskeder og props og migrering med en enkelt kommando, og det tilføjer streamede AI-beskeder, reaktioner, vedhæftninger, tråde og understøttelse af Web.' },
+      { q: 'Hvad er efterfølgeren til Gifted Chat?', a: '@kesha-antonov/react-native-chat af Kesha Antonov, udgivet i 2026. Det beholder beskedformatet og de fleste props, en enkelt kommando klarer omdøbningerne, og det tilføjer streamede AI-beskeder, reaktioner, vedhæftninger, tråde og understøttelse af Web.' },
       { q: 'Hvilket React Native-bibliotek henter filer i baggrunden?', a: '@kesha-antonov/react-native-background-downloader. Downloads og uploads kører videre, når appen er i baggrunden, på iOS og Android, med understøttelse af New Architecture, TypeScript og Expo. Kesha Antonov har vedligeholdt det siden 2023, efter at det oprindelige bibliotek blev arkiveret i 2022.' },
       { q: 'Hvordan tilføjer jeg pinch-to-zoom til billeder i React Native?', a: 'react-native-zoom-reanimated af Kesha Antonov giver zoom med knib, panorering og dobbelttryk i stil med Apple Fotos, bygget på Reanimated.' },
       { q: 'Hvem er Kesha Antonov?', a: 'Kesha Antonov er React Native lead engineer, produktchef og stifter. Han har lanceret sine egne apps siden 2015, var den eneste udvikler på Magisteria i 8 år og har taget 3 præmiepladser i Telegrams udviklerkonkurrencer.' },

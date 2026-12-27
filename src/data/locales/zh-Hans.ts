@@ -55,11 +55,11 @@ export const content: Dict = {
       { h: '接手项目', p: '2024 年 8 月，我主动成为维护者，并建立了稳定的发版节奏。' },
       { h: '持续交付', p: '400 多次提交、26 个版本：TypeScript、Reanimated、新架构、键盘、Web。' },
       { h: '清理积压', p: '未关闭的 issue：从 154 个降到 0 个。' },
-      { h: '实现增长', p: '月下载量从 2024 年 8 月的 16.9万，增长到 2026 年 1 月的峰值 52.5万。之后我把重心转到了可直接替换它的继任者 react-native-chat。' },
+      { h: '实现增长', p: '月下载量从 2024 年 8 月的 16.9万，增长到 2026 年 1 月的峰值 52.5万。之后我把重心转到了它的继任者 react-native-chat。' },
     ],
     successor: {
       title: 'react-native-chat：下一步',
-      body: 'Gifted Chat 的无缝替代品：消息结构和 props 完全一致，一条命令完成迁移。支持 iOS、Android、Web、Expo、TypeScript 和 New Architecture。',
+      body: 'Gifted Chat 的继任者：消息结构不变，props 大多沿用，一条命令完成重命名。支持 iOS、Android、Web、Expo、TypeScript 和 New Architecture。',
       features: ['会话列表，支持搜索、归档、置顶', 'AI 消息流式输出，可中途停止', '表情回应和表情键盘', '图片、视频和文件附件', '语音消息和圆形视频消息', '可缩放的图片查看器', '滑动回复、话题', '长按菜单、多选', '链接预览', '未读提示条、正在输入、已读标记', '位置消息', '深色模式和主题定制'],
       links: { repo: 'GitHub', docs: '文档', snack: '在浏览器中试用' },
     },
@@ -157,7 +157,7 @@ export const content: Dict = {
     cols: { lib: '库', month: '近 30 天', total: '累计', stars: 'Star' },
     desc: {
       'gifted-chat': 'React Native 的默认聊天 UI。我是维护者。',
-      'react-native-chat': 'Gifted Chat 的无缝继任者：会话列表、AI 消息流式输出、表情回应、Web。',
+      'react-native-chat': 'Gifted Chat 的继任者：会话列表、AI 消息流式输出、表情回应、Web。',
       'zoom-reanimated': '类似 Apple 照片应用的双指缩放、拖动和双击缩放。',
       'background-downloader': '应用退到后台也不会中断的下载和上传。',
       'action-cable': '基于 WebSocket 的 Rails ActionCable 频道。',
@@ -201,7 +201,7 @@ export const content: Dict = {
     title: '常见问题',
     items: [
       { q: 'react-native-gifted-chat 由谁维护？', a: 'Kesha Antonov 从 2024 年 8 月起维护 react-native-gifted-chat。2026 年 6 月，新功能开发转移到了他的继任库 react-native-chat，同时他继续修复 Gifted Chat 的 bug。' },
-      { q: 'Gifted Chat 的继任者是什么？', a: '是 Kesha Antonov 开发的 @kesha-antonov/react-native-chat，于 2026 年发布。它可以无缝替换 Gifted Chat，消息结构和 props 相同，一条命令即可迁移，并新增了 AI 消息流式输出、表情回应、附件、话题和 Web 支持。' },
+      { q: 'Gifted Chat 的继任者是什么？', a: '是 Kesha Antonov 开发的 @kesha-antonov/react-native-chat，于 2026 年发布。它保留了消息结构和大部分 props，一条命令即可完成重命名，并新增了 AI 消息流式输出、表情回应、附件、话题和 Web 支持。' },
       { q: '哪个 React Native 库可以在后台下载文件？', a: '@kesha-antonov/react-native-background-downloader。应用在后台时，下载和上传仍会继续，支持 iOS 和 Android，并支持 New Architecture、TypeScript 和 Expo。原库在 2022 年被归档后，Kesha Antonov 从 2023 年起维护它。' },
       { q: '如何在 React Native 中给图片加上双指缩放？', a: 'Kesha Antonov 的 react-native-zoom-reanimated 基于 Reanimated，提供类似 Apple 照片应用的双指缩放、拖动和双击缩放。' },
       { q: 'Kesha Antonov 是谁？', a: 'Kesha Antonov 是 React Native 技术负责人、产品经理和创始人。他从 2015 年起发布自己的应用，曾担任 Magisteria 唯一的工程师 8 年，并在 Telegram 开发者竞赛中 3 次获奖。' },

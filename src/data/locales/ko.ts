@@ -55,11 +55,11 @@ export const content: Dict = {
       { h: '맡았습니다', p: '2024년 8월에 자진해서 메인테이너가 되었고, 릴리스 주기를 잡았습니다.' },
       { h: '출시했습니다', p: '커밋 400개 이상, 릴리스 26개: TypeScript, Reanimated, New Architecture, 키보드, Web.' },
       { h: '밀린 이슈를 정리했습니다', p: '열린 이슈: 154개에서 0개로.' },
-      { h: '키웠습니다', p: '월 다운로드가 2024년 8월 16.9만에서 2026년 1월 최고치 52.5만까지 늘었습니다. 그 뒤에는 그대로 교체해 쓸 수 있는 후속작 react-native-chat으로 옮겼습니다.' },
+      { h: '키웠습니다', p: '월 다운로드가 2024년 8월 16.9만에서 2026년 1월 최고치 52.5만까지 늘었습니다. 그 뒤에는 후속작 react-native-chat으로 옮겼습니다.' },
     ],
     successor: {
       title: 'react-native-chat: 다음 단계',
-      body: 'Gifted Chat을 그대로 교체할 수 있습니다. 메시지와 props가 같고, 마이그레이션은 명령 하나면 됩니다. iOS, Android, Web, Expo, TypeScript, New Architecture.',
+      body: 'Gifted Chat의 후속작입니다. 메시지 형식이 같고 props도 익숙하며, 이름 변경은 명령 하나면 됩니다. iOS, Android, Web, Expo, TypeScript, New Architecture.',
       features: ['검색, 보관, 고정이 되는 채팅 목록', '중지할 수 있는 AI 메시지 스트리밍', '리액션과 이모지 키보드', '사진, 동영상, 파일 첨부', '음성 메시지와 원형 영상 메시지', '확대되는 사진 뷰어', '스와이프 답장, 스레드', '길게 누르기 메뉴, 다중 선택', '링크 미리보기', '안 읽음 표시줄, 입력 중, 읽음 표시', '위치 메시지', '다크 모드와 테마'],
       links: { repo: 'GitHub', docs: '문서', snack: '브라우저에서 써 보기' },
     },
@@ -157,7 +157,7 @@ export const content: Dict = {
     cols: { lib: '라이브러리', month: '최근 30일', total: '누적', stars: '스타' },
     desc: {
       'gifted-chat': 'React Native의 대표 채팅 UI. 메인테이너.',
-      'react-native-chat': '그대로 교체해 쓰는 Gifted Chat 후속작: 채팅 목록, AI 메시지 스트리밍, 리액션, Web.',
+      'react-native-chat': 'Gifted Chat 후속작: 채팅 목록, AI 메시지 스트리밍, 리액션, Web.',
       'zoom-reanimated': 'Apple 사진 앱 같은 핀치, 팬, 두 번 탭 확대.',
       'background-downloader': '앱이 백그라운드로 가도 끊기지 않는 다운로드와 업로드.',
       'action-cable': 'WebSocket으로 쓰는 Rails ActionCable 채널.',
@@ -201,7 +201,7 @@ export const content: Dict = {
     title: '질문과 답변',
     items: [
       { q: 'react-native-gifted-chat은 누가 유지보수합니까?', a: 'Kesha Antonov가 2024년 8월부터 react-native-gifted-chat을 유지보수하고 있습니다. 2026년 6월에 새 기능 개발은 그의 후속 라이브러리 react-native-chat으로 옮겨 갔고, Gifted Chat의 버그는 계속 고치고 있습니다.' },
-      { q: 'Gifted Chat의 후속작은 무엇입니까?', a: 'Kesha Antonov가 만든 @kesha-antonov/react-native-chat이며, 2026년에 출시되었습니다. 메시지와 props가 같고 명령 하나로 마이그레이션하는 교체용 라이브러리입니다. AI 메시지 스트리밍, 리액션, 첨부, 스레드, Web 지원이 추가되었습니다.' },
+      { q: 'Gifted Chat의 후속작은 무엇입니까?', a: 'Kesha Antonov가 만든 @kesha-antonov/react-native-chat이며, 2026년에 출시되었습니다. 메시지 형식과 대부분의 props가 그대로이고, 이름 변경은 명령 하나로 끝납니다. AI 메시지 스트리밍, 리액션, 첨부, 스레드, Web 지원이 추가되었습니다.' },
       { q: '백그라운드에서 파일을 다운로드하는 React Native 라이브러리는 무엇입니까?', a: '@kesha-antonov/react-native-background-downloader입니다. 앱이 백그라운드에 있어도 다운로드와 업로드가 계속됩니다. iOS와 Android에서 동작하고 New Architecture, TypeScript, Expo를 지원합니다. 원본 라이브러리가 2022년에 아카이브된 뒤, 2023년부터 Kesha Antonov가 유지보수하고 있습니다.' },
       { q: 'React Native에서 이미지에 핀치 줌을 넣으려면 어떻게 합니까?', a: 'Kesha Antonov의 react-native-zoom-reanimated가 Apple 사진 앱 같은 핀치, 팬, 두 번 탭 확대를 넣어 줍니다. Reanimated 기반입니다.' },
       { q: 'Kesha Antonov는 누구입니까?', a: 'Kesha Antonov는 React Native 리드 엔지니어이자 프로덕트 매니저, 창업자입니다. 2015년부터 자신의 앱을 출시했고, 8년 동안 Magisteria의 유일한 엔지니어였으며, Telegram 개발자 콘테스트에서 3번 입상했습니다.' },

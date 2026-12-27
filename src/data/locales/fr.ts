@@ -55,11 +55,11 @@ export const content: Dict = {
       { h: "J'ai repris le projet", p: "Devenu mainteneur en août 2024 de ma propre initiative, j'ai instauré un rythme de releases régulier." },
       { h: "J'ai livré", p: "400+ commits, 26 releases: TypeScript, Reanimated, nouvelle architecture, clavier, Web." },
       { h: "J'ai vidé le backlog", p: "Issues ouvertes: de 154 à 0." },
-      { h: "Je l'ai fait grandir", p: "Les téléchargements mensuels sont passés de 169 k en août 2024 à un pic de 525 k en janvier 2026. Je suis ensuite passé à mon successeur compatible, react-native-chat." },
+      { h: "Je l'ai fait grandir", p: "Les téléchargements mensuels sont passés de 169 k en août 2024 à un pic de 525 k en janvier 2026. Je suis ensuite passé à son successeur, react-native-chat." },
     ],
     successor: {
       title: "react-native-chat: l'étape suivante",
-      body: "Un remplaçant direct de Gifted Chat: mêmes messages et mêmes props, migration en une commande. iOS, Android, Web, Expo, TypeScript, New Architecture.",
+      body: "Le successeur de Gifted Chat: même format de messages, props familières, une commande pour les renommages. iOS, Android, Web, Expo, TypeScript, New Architecture.",
       features: ["Liste de chats avec recherche, archive, épingles", "Messages d'IA en streaming avec arrêt", "Réactions et clavier emoji", "Photos, vidéos et fichiers joints", "Messages vocaux et vidéos rondes", "Visionneuse photo avec zoom", "Glisser pour répondre, fils de discussion", "Menu par appui long, sélection multiple", "Aperçus de liens", "Barre des non lus, saisie en cours, coches de lecture", "Messages de localisation", "Mode sombre et thèmes"],
       links: { repo: "GitHub", docs: "Documentation", snack: "Essayer dans le navigateur" },
     },
@@ -157,7 +157,7 @@ export const content: Dict = {
     cols: { lib: "Bibliothèque", month: "30 derniers jours", total: "Depuis le début", stars: "Étoiles" },
     desc: {
       'gifted-chat': "L'interface de chat de référence de React Native. Mainteneur.",
-      'react-native-chat': "Successeur compatible de Gifted Chat: liste de chats, messages d'IA en streaming, réactions, Web.",
+      'react-native-chat': "Successeur de Gifted Chat: liste de chats, messages d'IA en streaming, réactions, Web.",
       'zoom-reanimated': "Zoom par pincement, déplacement et double tap, façon Apple Photos.",
       'background-downloader': "Des téléchargements et des uploads qui survivent au passage en arrière-plan.",
       'action-cable': "Canaux Rails ActionCable via WebSocket.",
@@ -201,7 +201,7 @@ export const content: Dict = {
     title: "Questions et réponses",
     items: [
       { q: "Qui maintient react-native-gifted-chat?", a: "Kesha Antonov maintient react-native-gifted-chat depuis août 2024. En juin 2026, le développement des nouvelles fonctionnalités est passé à sa bibliothèque successeur, react-native-chat, et il continue de corriger les bugs de Gifted Chat." },
-      { q: "Quel est le successeur de Gifted Chat?", a: "@kesha-antonov/react-native-chat de Kesha Antonov, sorti en 2026. C'est un remplaçant direct, avec les mêmes messages et props et une migration en une commande. Il ajoute les messages d'IA en streaming, les réactions, les pièces jointes, les fils de discussion et la prise en charge du Web." },
+      { q: "Quel est le successeur de Gifted Chat?", a: "@kesha-antonov/react-native-chat de Kesha Antonov, sorti en 2026. Il garde le format des messages et la plupart des props, et une commande se charge des renommages. Il ajoute les messages d'IA en streaming, les réactions, les pièces jointes, les fils de discussion et la prise en charge du Web." },
       { q: "Quelle bibliothèque React Native télécharge des fichiers en arrière-plan?", a: "@kesha-antonov/react-native-background-downloader. Les téléchargements et les uploads continuent quand l'application est en arrière-plan, sur iOS et Android, avec prise en charge de la New Architecture, de TypeScript et d'Expo. Kesha Antonov la maintient depuis 2023, après l'archivage de la bibliothèque d'origine en 2022." },
       { q: "Comment ajouter le zoom par pincement aux images dans React Native?", a: "react-native-zoom-reanimated de Kesha Antonov ajoute le zoom par pincement, le déplacement et le double tap dans le style d'Apple Photos, avec Reanimated." },
       { q: "Qui est Kesha Antonov?", a: "Kesha Antonov est lead développeur React Native, product manager et fondateur. Il lance ses propres applications depuis 2015, a été le seul ingénieur de Magisteria pendant 8 ans et a décroché 3 places primées aux concours de développeurs Telegram." },

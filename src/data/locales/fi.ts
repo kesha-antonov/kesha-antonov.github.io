@@ -55,11 +55,11 @@ export const content: Dict = {
       { h: 'Otin vastuun', p: 'Ryhdyin ylläpitäjäksi elokuussa 2024 omasta aloitteestani ja loin julkaisurytmin.' },
       { h: 'Julkaisin', p: '400+ commitia, 26 julkaisua: TypeScript, Reanimated, uusi arkkitehtuuri, näppäimistö, Web.' },
       { h: 'Purin jonon', p: 'Avoimia issueita: ennen 154, nyt 0.' },
-      { h: 'Kasvatin', p: 'Kuukausilataukset kasvoivat: 169 t. elokuussa 2024, huippu 525 t. tammikuussa 2026. Sen jälkeen siirryin kehittämään sen suoraa seuraajaa, react-native-chat-kirjastoa.' },
+      { h: 'Kasvatin', p: 'Kuukausilataukset kasvoivat: 169 t. elokuussa 2024, huippu 525 t. tammikuussa 2026. Sen jälkeen siirryin kehittämään sen seuraajaa, react-native-chat-kirjastoa.' },
     ],
     successor: {
       title: 'react-native-chat: seuraava askel',
-      body: 'Suora korvaaja Gifted Chatille: samat viestit ja propsit, migraatio yhdellä komennolla. iOS, Android, Web, Expo, TypeScript, New Architecture.',
+      body: 'Gifted Chatin seuraaja: sama viestimuoto, tutut propsit ja yksi komento uudelleennimeämisiin. iOS, Android, Web, Expo, TypeScript, New Architecture.',
       features: ['Chat-lista: haku, arkisto, kiinnitykset', 'Striimatut tekoälyviestit ja pysäytys', 'Reaktiot ja emojinäppäimistö', 'Kuva-, video- ja tiedostoliitteet', 'Ääniviestit ja pyöreät videoviestit', 'Kuvien katselu zoomilla', 'Vastaa pyyhkäisemällä, ketjut', 'Pitkän painalluksen valikko, monivalinta', 'Linkkien esikatselut', 'Lukemattomien palkki, kirjoittaa-ilmaisin, lukukuittaukset', 'Sijaintiviestit', 'Tumma tila ja teemat'],
       links: { repo: 'GitHub', docs: 'Dokumentaatio', snack: 'Kokeile selaimessa' },
     },
@@ -157,7 +157,7 @@ export const content: Dict = {
     cols: { lib: 'Kirjasto', month: '30 viime päivää', total: 'Kaikkiaan', stars: 'Tähdet' },
     desc: {
       'gifted-chat': 'React Nativen oletuschat-käyttöliittymä. Ylläpitäjä.',
-      'react-native-chat': 'Gifted Chatin suora seuraaja: chat-lista, striimatut tekoälyviestit, reaktiot, Web.',
+      'react-native-chat': 'Gifted Chatin seuraaja: chat-lista, striimatut tekoälyviestit, reaktiot, Web.',
       'zoom-reanimated': 'Nipistys-, panorointi- ja kaksoisnapautuszoom Apple Photosin tyyliin.',
       'background-downloader': 'Lataukset ja lähetykset, jotka jatkuvat taustalla.',
       'action-cable': 'Rails ActionCable -kanavat WebSocketin yli.',
@@ -201,7 +201,7 @@ export const content: Dict = {
     title: 'Kysymyksiä ja vastauksia',
     items: [
       { q: 'Kuka ylläpitää react-native-gifted-chat-kirjastoa?', a: 'Kesha Antonov on ylläpitänyt react-native-gifted-chat-kirjastoa elokuusta 2024. Kesäkuussa 2026 uusien ominaisuuksien kehitys siirtyi hänen seuraajakirjastoonsa, react-native-chat, ja Gifted Chatista hän korjaa edelleen bugeja.' },
-      { q: 'Mikä on Gifted Chatin seuraaja?', a: 'Kesha Antonovin @kesha-antonov/react-native-chat, julkaistu 2026. Se on suora korvaaja: samat viestit ja propsit, migraatio yhdellä komennolla. Lisäksi siinä on striimatut tekoälyviestit, reaktiot, liitteet, ketjut ja Web-tuki.' },
+      { q: 'Mikä on Gifted Chatin seuraaja?', a: 'Kesha Antonovin @kesha-antonov/react-native-chat, julkaistu 2026. Viestimuoto ja useimmat propsit säilyvät, ja yksi komento hoitaa uudelleennimeämiset. Lisäksi siinä on striimatut tekoälyviestit, reaktiot, liitteet, ketjut ja Web-tuki.' },
       { q: 'Mikä React Native -kirjasto lataa tiedostoja taustalla?', a: '@kesha-antonov/react-native-background-downloader. Lataukset ja lähetykset jatkuvat, kun sovellus on taustalla, iOS:llä ja Androidilla. Tuki New Architecturelle, TypeScriptille ja Expolle. Kesha Antonov on ylläpitänyt sitä vuodesta 2023, kun alkuperäinen kirjasto oli arkistoitu vuonna 2022.' },
       { q: 'Miten lisään kuviin nipistyszoomin React Nativessa?', a: 'Kesha Antonovin react-native-zoom-reanimated lisää nipistys-, panorointi- ja kaksoisnapautuszoomin Apple Photosin tyyliin. Se on rakennettu Reanimatedin päälle.' },
       { q: 'Kuka on Kesha Antonov?', a: 'Kesha Antonov on johtava React Native -kehittäjä, tuotepäällikkö ja perustaja. Hän on julkaissut omia sovelluksia vuodesta 2015, oli 8 vuotta Magisterian ainoa kehittäjä ja saavuttanut 3 palkintosijaa Telegramin kehittäjäkilpailuissa.' },

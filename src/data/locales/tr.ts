@@ -55,11 +55,11 @@ export const content: Dict = {
       { h: "Sorumluluğu aldım", p: "Ağustos 2024'te kendi inisiyatifimle maintainer oldum ve düzenli bir sürüm takvimi kurdum." },
       { h: "Sürüm çıkardım", p: "400+ commit, 26 sürüm: TypeScript, Reanimated, yeni mimari, klavye, Web." },
       { h: "Birikmiş işleri erittim", p: "Açık issue sayısı: 154'ten 0'a." },
-      { h: "Büyüttüm", p: "Aylık indirmeler Ağustos 2024'teki 169 B'den Ocak 2026'da 525 B ile zirveye çıktı. Sonra onun birebir yerine geçen kendi kütüphaneme, react-native-chat'e geçtim." },
+      { h: "Büyüttüm", p: "Aylık indirmeler Ağustos 2024'teki 169 B'den Ocak 2026'da 525 B ile zirveye çıktı. Sonra onun halefi olan react-native-chat'e geçtim." },
     ],
     successor: {
       title: "react-native-chat: sonraki adım",
-      body: "Gifted Chat'in birebir yerine geçer: aynı mesajlar ve prop'lar, tek komutla geçiş. iOS, Android, Web, Expo, TypeScript, New Architecture.",
+      body: "Gifted Chat'in halefi: aynı mesaj biçimi, tanıdık prop'lar, yeniden adlandırmalar için tek komut. iOS, Android, Web, Expo, TypeScript, New Architecture.",
       features: ["Aramalı, arşivli, sabitlemeli sohbet listesi", "Durdurulabilen, akış halinde yapay zeka mesajları", "Tepkiler ve emoji klavyesi", "Fotoğraf, video ve dosya ekleri", "Sesli mesajlar ve yuvarlak video mesajları", "Yakınlaştırmalı fotoğraf görüntüleyici", "Kaydırarak yanıtlama, konu dizileri", "Uzun basma menüsü, çoklu seçim", "Bağlantı önizlemeleri", "Okunmamış çubuğu, yazıyor göstergesi, okundu tikleri", "Konum mesajları", "Koyu mod ve temalar"],
       links: { repo: "GitHub", docs: "Dokümantasyon", snack: "Tarayıcıda deneyin" },
     },
@@ -157,7 +157,7 @@ export const content: Dict = {
     cols: { lib: "Kütüphane", month: "Son 30 gün", total: "Tüm zamanlar", stars: "Yıldız" },
     desc: {
       'gifted-chat': "React Native'in varsayılan sohbet arayüzü. Maintainer'ıyım.",
-      'react-native-chat': "Gifted Chat'in birebir yerine geçen halefi: sohbet listesi, akış halinde yapay zeka mesajları, tepkiler, Web.",
+      'react-native-chat': "Gifted Chat'in halefi: sohbet listesi, akış halinde yapay zeka mesajları, tepkiler, Web.",
       'zoom-reanimated': "Apple Photos tarzı kıstırma, kaydırma ve çift dokunmayla yakınlaştırma.",
       'background-downloader': "Uygulama arka plana geçse de süren indirmeler ve yüklemeler.",
       'action-cable': "WebSocket üzerinden Rails ActionCable kanalları.",
@@ -201,7 +201,7 @@ export const content: Dict = {
     title: "Sorular ve yanıtlar",
     items: [
       { q: "react-native-gifted-chat'in bakımını kim yapıyor?", a: "Kesha Antonov, Ağustos 2024'ten beri react-native-gifted-chat'in bakımını yapıyor. Haziran 2026'da yeni özellik çalışmaları onun halef kütüphanesi react-native-chat'e taşındı; Gifted Chat'teki hataları düzeltmeyi ise sürdürüyor." },
-      { q: "Gifted Chat'in halefi nedir?", a: "Kesha Antonov'un 2026'da yayınladığı @kesha-antonov/react-native-chat. Birebir yerine geçer: aynı mesajlar ve prop'lar, tek komutla geçiş. Akış halinde yapay zeka mesajları, tepkiler, ekler, konu dizileri ve Web desteği ekler." },
+      { q: "Gifted Chat'in halefi nedir?", a: "Kesha Antonov'un 2026'da yayınladığı @kesha-antonov/react-native-chat. Mesaj biçimi ve prop'ların çoğu aynı kalır, yeniden adlandırmaları tek komut yapar. Akış halinde yapay zeka mesajları, tepkiler, ekler, konu dizileri ve Web desteği ekler." },
       { q: "Hangi React Native kütüphanesi dosyaları arka planda indirir?", a: "@kesha-antonov/react-native-background-downloader. İndirmeler ve yüklemeler uygulama arka plandayken de sürer; iOS ve Android'de, New Architecture, TypeScript ve Expo desteğiyle. Özgün kütüphane 2022'de arşivlendikten sonra, 2023'ten beri bakımını Kesha Antonov yapıyor." },
       { q: "React Native'de görsellere kıstırarak yakınlaştırma nasıl eklenir?", a: "Kesha Antonov'un react-native-zoom-reanimated kütüphanesi, Reanimated üzerine kurulu, Apple Photos tarzı kıstırma, kaydırma ve çift dokunmayla yakınlaştırma ekler." },
       { q: "Kesha Antonov kimdir?", a: "Kesha Antonov bir React Native lead mühendisi, ürün yöneticisi ve kurucudur. 2015'ten beri kendi uygulamalarını çıkarıyor, 8 yıl boyunca Magisteria'nın tek mühendisiydi ve Telegram geliştirici yarışmalarında 3 kez ödüllü dereceye girdi." },

@@ -59,7 +59,7 @@ export const content: Dict = {
     ],
     successor: {
       title: 'react-native-chat: il passo successivo',
-      body: 'Sostituisce Gifted Chat senza riscrivere nulla: stessi messaggi e stesse props, migrazione con un solo comando. iOS, Android, Web, Expo, TypeScript, New Architecture.',
+      body: 'La libreria che succede a Gifted Chat: stesso formato dei messaggi, props familiari, un solo comando per le rinomine. iOS, Android, Web, Expo, TypeScript, New Architecture.',
       features: ['Lista delle chat con ricerca, archivio e chat fissate', 'Messaggi IA in streaming, con stop', 'Reazioni e tastiera emoji', 'Foto, video e file allegati', 'Messaggi vocali e videomessaggi circolari', 'Visualizzatore di foto con zoom', 'Scorri per rispondere, thread', 'Menu con pressione prolungata, selezione multipla', 'Anteprime dei link', 'Barra dei non letti, sta scrivendo, spunte di lettura', 'Messaggi con posizione', 'Tema scuro e temi personalizzati'],
       links: { repo: 'GitHub', docs: 'Documentazione', snack: 'Prova nel browser' },
     },
@@ -157,7 +157,7 @@ export const content: Dict = {
     cols: { lib: 'Libreria', month: 'Ultimi 30 giorni', total: 'Totale', stars: 'Stelle' },
     desc: {
       'gifted-chat': 'La libreria di chat di riferimento per React Native. Maintainer.',
-      'react-native-chat': 'Prende il posto di Gifted Chat senza riscritture: lista delle chat, messaggi IA in streaming, reazioni, Web.',
+      'react-native-chat': 'Prende il posto di Gifted Chat: lista delle chat, messaggi IA in streaming, reazioni, Web.',
       'zoom-reanimated': 'Zoom con pizzico, trascinamento e doppio tocco, come in Foto di Apple.',
       'background-downloader': "Download e upload che proseguono con l'app in background.",
       'action-cable': 'Canali ActionCable di Rails su WebSocket.',
@@ -201,7 +201,7 @@ export const content: Dict = {
     title: 'Domande e risposte',
     items: [
       { q: 'Chi mantiene react-native-gifted-chat?', a: 'Kesha Antonov mantiene react-native-gifted-chat da agosto 2024. A giugno 2026 lo sviluppo delle nuove funzionalità è passato alla sua libreria che ne prende il posto, react-native-chat, e lui continua a correggere i bug di Gifted Chat.' },
-      { q: 'Quale libreria prende il posto di Gifted Chat?', a: '@kesha-antonov/react-native-chat di Kesha Antonov, uscita nel 2026. Sostituisce Gifted Chat senza riscritture, con gli stessi messaggi, le stesse props e una migrazione con un solo comando, e aggiunge messaggi IA in streaming, reazioni, allegati, thread e supporto Web.' },
+      { q: 'Quale libreria prende il posto di Gifted Chat?', a: '@kesha-antonov/react-native-chat di Kesha Antonov, uscita nel 2026. Mantiene il formato dei messaggi e la maggior parte delle props, un solo comando esegue le rinomine, e aggiunge messaggi IA in streaming, reazioni, allegati, thread e supporto Web.' },
       { q: 'Quale libreria React Native scarica i file in background?', a: "@kesha-antonov/react-native-background-downloader. Download e upload proseguono quando l'app è in background, su iOS e Android, con supporto a New Architecture, TypeScript ed Expo. Kesha Antonov la mantiene dal 2023, dopo che la libreria originale è stata archiviata nel 2022." },
       { q: 'Come aggiungo il pinch-to-zoom alle immagini in React Native?', a: 'react-native-zoom-reanimated di Kesha Antonov aggiunge lo zoom con pizzico, trascinamento e doppio tocco nello stile di Foto di Apple, costruito su Reanimated.' },
       { q: 'Chi è Kesha Antonov?', a: "Kesha Antonov è lead engineer React Native, product manager e founder. Lancia app proprie dal 2015, è stato l'unico sviluppatore di Magisteria per 8 anni e ha ottenuto 3 piazzamenti a premio nei contest di Telegram per sviluppatori." },
