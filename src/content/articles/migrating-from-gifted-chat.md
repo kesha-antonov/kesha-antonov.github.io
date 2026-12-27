@@ -119,7 +119,7 @@ The composer now has an emoji button and a paperclip. A long press opens a menu,
 />
 ```
 
-Check the paperclip first. It sends photos, files and locations through your `onSend`, so your backend has to be ready for them.
+Check the paperclip first. Depending on which picker packages you have installed, it offers photos, files and locations. All of them go through your `onSend`, so your backend has to be ready for them.
 
 ### Location messages were drawn twice
 
