@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "packages": {
     "gifted-chat": {
       "npm": "react-native-gifted-chat",
@@ -201,7 +201,7 @@
           441737
         ]
       ],
-      "stars": 14448
+      "stars": 14447
     },
     "react-native-chat": {
       "npm": "@kesha-antonov/react-native-chat",
@@ -284,7 +284,7 @@
       "downloads": 17379
     },
     "mine": 662556,
-    "releases": 74
+    "releases": 75
   },
   "totals": {
     "allTime": 21686887,
