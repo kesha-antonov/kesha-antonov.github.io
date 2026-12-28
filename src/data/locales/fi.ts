@@ -318,6 +318,7 @@ export const hire: Hire = {
       { q: 'Mitä julkaisun jälkeen tapahtuu?', a: 'Voin jatkaa sovelluksen parissa: päivitykset uusiin iOS- ja Android-versioihin, korjaukset ja uudet ominaisuudet. Magisteriaa kehitin 8 vuotta, ja potilassovellusta olen kehittänyt vuodesta 2019.' },
       { q: 'Mitä olet julkaissut?', a: 'Magisterian, oppimissovelluksen, jonka ainoa kehittäjä olin 8 vuotta: 112 t. latausta App Storesta, 4.9 tähteä 1269 arviosta. White-label-potilassovelluksen 26 klinikkabrändille. Omat sovellukseni CryptoC ja SportSoul. Yhteensä tekemilläni sovelluksilla on 250 t.+ asennusta.' },
       { q: 'Otatko olemassa olevaa koodia hoitoosi?', a: 'Kyllä. Otin react-native-gifted-chat- ja react-native-background-downloader-kirjastot hoitooni, kun niiden julkaisut olivat pysähtyneet, ja molemmista ilmestyy taas julkaisuja.' },
+      { q: 'Oletko toimisto vai konsultti?', a: 'En ole toimisto: työskentelet suoraan kanssani, ja kirjoitan koodin itse. Jos sinulla on jo tiimi ja tarvitset React Native -konsultin, valitse osa viikosta: säännölliset päivät tuotteesi parissa.' },
       { q: 'Voitko liittyä tiimiimme kokoaikaisesti?', a: 'Kyllä. Olen avoin kokoaikaiselle työlle React Native -leadina tai tuotekehittäjänä. Myös osa viikosta käy.' },
     ],
   },

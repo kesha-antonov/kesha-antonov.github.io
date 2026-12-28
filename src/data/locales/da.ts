@@ -318,6 +318,7 @@ export const hire: Hire = {
       { q: 'Hvad sker der efter udgivelsen?', a: 'Jeg kan blive på appen: opdateringer til nye versioner af iOS og Android, rettelser og nye funktioner. Jeg arbejdede på Magisteria i 8 år og har arbejdet på patientappen siden 2019.' },
       { q: 'Hvad har du udgivet?', a: 'Magisteria, en læringsapp, hvor jeg var den eneste udvikler i 8 år: 112 t. downloads i App Store, 4.9 ud fra 1269 vurderinger. En white-label patientapp til 26 klinikbrands. Mine egne apps CryptoC og SportSoul. Tilsammen har de apps, jeg har bygget, 250 t.+ installationer.' },
       { q: 'Overtager du eksisterende kode?', a: 'Ja. Jeg tog react-native-gifted-chat og react-native-background-downloader op, da deres releases gik i stå, og begge udkommer igen.' },
+      { q: 'Er du et bureau eller en konsulent?', a: 'Ikke et bureau: du arbejder direkte med mig, og jeg skriver selv koden. Hvis du allerede har et team og mangler en React Native-konsulent, så vælg en del af ugen: faste dage på dit produkt.' },
       { q: 'Kan du komme på fuld tid i vores team?', a: 'Ja. Jeg er åben for fuldtidsarbejde som React Native lead eller product engineer. En del af ugen er også en mulighed.' },
     ],
   },

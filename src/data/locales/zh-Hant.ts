@@ -318,6 +318,7 @@ export const hire: Hire = {
       { q: '上架之後呢？', a: '我可以繼續負責這款 App：因應 iOS 與 Android 新版本的更新、修正與新功能。我負責 Magisteria 8 年，並從 2019 年起負責病患 App。' },
       { q: '您交付過什麼？', a: 'Magisteria，一款學習 App，我曾是唯一的工程師，長達 8 年：App Store 下載 11.2萬次，1269 則評分，4.9 分。為 26 個診所品牌做的白牌病患 App。我自己的 App CryptoC 和 SportSoul。我開發的 App 合計安裝 25萬+ 次。' },
       { q: '您會接手既有的程式碼嗎？', a: '會。react-native-gifted-chat 和 react-native-background-downloader 都是在停止發版後由我接手的，現在兩者都恢復發版了。' },
+      { q: '您是外包公司還是顧問？', a: '不是外包公司：您直接與我合作，程式碼由我親自撰寫。如果您已有團隊，需要 React Native 顧問，可以選擇每週部分時間：每週固定幾天投入您的產品。' },
       { q: '您可以全職加入我們的團隊嗎？', a: '可以。我願意全職擔任 React Native 技術主管或產品工程師，每週部分時間也可以。' },
     ],
   },

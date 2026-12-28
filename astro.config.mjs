@@ -3,6 +3,7 @@ import { defineConfig } from 'astro/config'
 import react from '@astrojs/react'
 import { createHash } from 'node:crypto'
 import keepNumbersTogether from './src/utils/keepNumbersTogether.mjs'
+import checkPages from './src/utils/checkPages.mjs'
 import { THEME_INIT } from './src/scripts/theme-init.mjs'
 import { METRIKA_INIT } from './src/scripts/metrika.mjs'
 
@@ -21,7 +22,7 @@ export default defineConfig({
     // Colors come as CSS variables, so code follows the theme switch (global.css).
     shikiConfig: { themes: { light: 'github-light-high-contrast', dark: 'github-dark' }, defaultColor: false },
   },
-  integrations: [react(), keepNumbersTogether()],
+  integrations: [react(), keepNumbersTogether(), checkPages()],
   // GitHub Pages cannot send headers, so the policy ships as a <meta> tag on every page.
   // Scripts run only from this origin, Yandex Metrica's or by hash. Styles allow inline because the markup
   // uses style attributes for CSS variables; there is no user input to inject CSS through.

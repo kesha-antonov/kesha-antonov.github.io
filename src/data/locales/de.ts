@@ -318,6 +318,7 @@ export const hire: Hire = {
       { q: 'Was passiert nach dem Release?', a: 'Ich kann die App weiter betreuen: Updates für neue Versionen von iOS und Android, Fixes und neue Funktionen. An Magisteria habe ich 8 Jahre gearbeitet, an der Patienten-App arbeite ich seit 2019.' },
       { q: 'Was haben Sie bisher veröffentlicht?', a: 'Magisteria, eine Lern-App, deren einziger Entwickler ich 8 Jahre lang war: 112 Tsd. Downloads im App Store, 4.9 bei 1269 Bewertungen. Eine White-Label-Patienten-App für 26 Klinikmarken. Meine eigenen Apps CryptoC und SportSoul. Zusammen haben meine Apps 250 Tsd.+ Installationen.' },
       { q: 'Übernehmen Sie bestehenden Code?', a: 'Ja. Ich habe react-native-gifted-chat und react-native-background-downloader übernommen, als keine Releases mehr kamen, und beide erscheinen wieder regelmäßig.' },
+      { q: 'Sind Sie eine Agentur oder ein Berater?', a: 'Keine Agentur: Sie arbeiten direkt mit mir, und den Code schreibe ich selbst. Wenn Sie schon ein Team haben und einen React Native Berater suchen, passt ein Teil der Woche: feste Tage für Ihr Produkt.' },
       { q: 'Können Sie in Vollzeit in unser Team kommen?', a: 'Ja. Ich bin offen für eine Vollzeitstelle als React Native Lead oder Product Engineer. Ein Teil der Woche geht auch.' },
     ],
   },

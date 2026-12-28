@@ -1,5 +1,6 @@
 ---
 title: "Streaming AI replies in a React Native chat: what works and what breaks"
+searchTitle: "Streaming AI replies in a React Native chat"
 description: "How to show an AI reply word by word in React Native: which fetch can stream, a Stop button, dropped connections, and what setState per token really costs."
 published: 2026-12-27
 tags: ["React Native", "Expo", "AI chat", "streaming", "react-native-chat"]

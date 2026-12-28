@@ -318,6 +318,7 @@ export const hire: Hire = {
       { q: 'Wat gebeurt er na de release?', a: 'Ik kan bij de app betrokken blijven: updates voor nieuwe versies van iOS en Android, fixes en nieuwe functies. Aan Magisteria heb ik 8 jaar gewerkt, aan de patiëntenapp werk ik sinds 2019.' },
       { q: 'Wat heb je opgeleverd?', a: 'Magisteria, een leerapp waarvan ik 8 jaar lang de enige engineer was: 112K downloads in de App Store, 4.9 uit 1269 beoordelingen. Een white-label patiëntenapp voor 26 kliniekmerken. Mijn eigen apps CryptoC en SportSoul. Samen hebben de apps die ik bouwde 250K+ installaties.' },
       { q: 'Neem je bestaande code over?', a: 'Ja. Ik pakte react-native-gifted-chat en react-native-background-downloader op toen hun releases stilvielen, en van beide komen weer releases uit.' },
+      { q: 'Ben je een bureau of een consultant?', a: 'Geen bureau: je werkt rechtstreeks met mij en ik schrijf de code zelf. Heb je al een team en zoek je een React Native consultant, kies dan een deel van de week: vaste dagen aan je product.' },
       { q: 'Kun je fulltime in ons team komen?', a: 'Ja. Ik sta open voor fulltime werk als React Native lead of product engineer. Een deel van de week kan ook.' },
     ],
   },

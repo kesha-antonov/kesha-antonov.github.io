@@ -1,5 +1,6 @@
 ---
 title: "Migrating from Gifted Chat to react-native-chat: what changes and what can break"
+searchTitle: "Migrating from Gifted Chat to react-native-chat"
 description: "A real migration from react-native-gifted-chat 3.6.0 to @kesha-antonov/react-native-chat 7.8.0: the rename, four things that broke, and how to fix each."
 published: 2026-12-27
 tags: ["React Native", "react-native-gifted-chat", "react-native-chat", "migration"]

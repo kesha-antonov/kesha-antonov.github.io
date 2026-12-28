@@ -318,6 +318,7 @@ export const hire: Hire = {
       { q: 'Que se passe-t-il après la sortie?', a: "Je peux continuer à suivre l'application: mises à jour pour les nouvelles versions d'iOS et d'Android, corrections et nouvelles fonctions. J'ai travaillé 8 ans sur Magisteria et je travaille sur l'application patient depuis 2019." },
       { q: "Qu'avez-vous livré?", a: "Magisteria, une application éducative dont j'ai été le seul ingénieur pendant 8 ans: 112 k téléchargements sur l'App Store, 4.9 sur 1269 notes. Une application patient en marque blanche pour 26 marques de cliniques. Mes propres applications, CryptoC et SportSoul. Au total, les applications que j'ai développées comptent 250 k+ installations." },
       { q: "Reprenez-vous du code existant?", a: "Oui. J'ai repris react-native-gifted-chat et react-native-background-downloader après l'arrêt de leurs releases, et les deux sortent à nouveau des versions." },
+      { q: 'Êtes-vous une agence ou un consultant?', a: "Pas une agence: vous travaillez directement avec moi, et j'écris le code moi-même. Si vous avez déjà une équipe et cherchez un consultant React Native, choisissez une partie de la semaine: des jours fixes sur votre produit." },
       { q: 'Pouvez-vous rejoindre notre équipe à temps plein?', a: 'Oui. Je suis ouvert à un poste à temps plein de lead ou de product engineer React Native. Une partie de la semaine est aussi possible.' },
     ],
   },

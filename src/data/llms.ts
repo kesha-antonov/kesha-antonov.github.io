@@ -69,29 +69,30 @@ const ordinal = (n: number) => `${n}${n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 
 const DOCS: { name: string; path: string; about: string; pages: [string, string][] }[] = [
   {
     name: 'React Native Chat', path: '/react-native-chat', about: 'chat UI for React Native and Web, successor to Gifted Chat',
-    pages: [['Installation', 'installation'], ['Usage', 'usage'], ['Props reference', 'props'], ['Guides', 'guides'], ['Streaming AI messages', 'streaming-ai-messages'], ['Migrating from Gifted Chat', 'migration']],
+    pages: [['Build a chat screen in Expo', 'build-a-chat-screen'], ['Chat UI libraries compared', 'chat-ui-libraries'], ['Installation', 'installation'], ['Usage', 'usage'], ['Props reference', 'props'], ['Guides', 'guides'], ['Streaming AI messages', 'streaming-ai-messages'], ['Migrating from Gifted Chat', 'migration']],
   },
   {
     name: 'React Native Zoom Reanimated', path: '/react-native-zoom-reanimated', about: 'pinch, pan and double-tap zoom',
-    pages: [['Installation', 'installation'], ['Usage', 'usage'], ['API', 'api'], ['Gesture API', 'gesture-api']],
+    pages: [['Zoom an image: 3 ways compared', 'image-zoom'], ['Image gallery with zoom in FlatList', 'image-gallery'], ['Installation', 'installation'], ['Usage', 'usage'], ['API', 'api'], ['Gesture API', 'gesture-api']],
   },
   {
     name: 'React Native Background Downloader', path: '/react-native-background-downloader', about: 'download and upload large files on iOS and Android, also in the background',
-    pages: [['Installation', 'installation'], ['Usage', 'usage'], ['API', 'api'], ['Configuration', 'configuration'], ['Migration', 'migration']],
+    pages: [['Download a file: fetch, Expo or in the background', 'download-files'], ['Installation', 'installation'], ['Usage', 'usage'], ['API', 'api'], ['Configuration', 'configuration'], ['Migration', 'migration']],
   },
   {
     name: 'React Native ActionCable', path: '/react-native-action-cable', about: 'Rails ActionCable client for React Native',
-    pages: [['Installation', 'installation'], ['Quick start', 'quick-start'], ['API', 'api'], ['Advanced', 'advanced']],
+    pages: [['Auth token and reconnects', 'auth-and-reconnect'], ['Installation', 'installation'], ['Quick start', 'quick-start'], ['API', 'api'], ['Advanced', 'advanced']],
   },
   {
     name: 'React Native Cloud Sync', path: '/react-native-cloud-sync', about: 'iCloud key-value store, CloudKit, iCloud Drive and Google Drive behind one API',
-    pages: [['Installation', 'installation'], ['Choosing a provider', 'choosing-a-provider'], ['Store', 'store'], ['API', 'api']],
+    pages: [['Save app data to iCloud and Google Drive', 'guides/save-data-to-icloud-and-google-drive'], ['Installation', 'installation'], ['Choosing a provider', 'choosing-a-provider'], ['Store', 'store'], ['API', 'api']],
   },
 ]
 
 const docsList = (b: string) => DOCS.map((d) => [
   `- [${d.name} docs](${b}${d.path}): ${d.about}`,
   `  - [llms.txt](${b}${d.path}/llms.txt): the library in brief, for language models`,
+  `  - [llms-full.txt](${b}${d.path}/llms-full.txt): all the docs in one file`,
   ...d.pages.map(([title, page]) => `  - [${title}](${b}${d.path}/${page})`),
 ].join('\n')).join('\n')
 

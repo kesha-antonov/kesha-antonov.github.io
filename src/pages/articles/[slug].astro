@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro'
 import Masthead from '../../components/Masthead.astro'
 import { dict, links } from '../../data/content'
 import { hirePath } from '../../data/hire'
-import { ARTICLES_PATH, ARTICLE_LANGS, articlePath, changed, getArticles, isoDay, showDay, type Article } from '../../data/articles'
+import { ARTICLES_PATH, ARTICLE_LANGS, articleFaq, articlePath, changed, getArticles, isoDay, searchTitle, showDay, type Article } from '../../data/articles'
 
 export async function getStaticPaths() {
   return (await getArticles()).map((article) => ({ params: { slug: article.id }, props: { article } }))
@@ -14,10 +14,12 @@ const { article } = Astro.props
 const { title, description, published, updated, tags } = article.data
 const { Content, headings } = await render(article)
 const toc = headings.filter((h) => h.depth === 2)
+const faq = articleFaq(article)
+const others = (await getArticles()).filter((a) => a.id !== article.id).slice(0, 3)
 
 const page = {
   path: articlePath(article),
-  title: `${title} - Kesha Antonov`,
+  title: searchTitle(article),
   description,
   langs: ARTICLE_LANGS,
   article: { published: isoDay(published), modified: isoDay(changed(article)), tags },
@@ -48,6 +50,12 @@ const page = {
         { '@type': 'ListItem', position: 3, name: title, item: pageUrl },
       ],
     },
+    ...(faq.length ? [{
+      '@type': 'FAQPage',
+      '@id': `${pageUrl}#faq`,
+      inLanguage: 'en',
+      mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+    }] : []),
   ],
 }
 ---
@@ -72,6 +80,14 @@ const page = {
         <div class="panel prose"><Content /></div>
       </div>
     </article>
+    {others.length > 0 && (
+      <nav class="tier" aria-label="More articles">
+        <div class="panel paper more">
+          <h2>More articles</h2>
+          <ul>{others.map((a) => <li><a href={articlePath(a)}>{a.data.title}</a></li>)}</ul>
+        </div>
+      </nav>
+    )}
     <aside class="tier">
       <div class="panel red end">
         <h2>Need help with your app?</h2>
@@ -113,6 +129,9 @@ const page = {
   .prose :global(th), .prose :global(td) { border: 2px solid var(--ink); padding: 8px 12px; text-align: start; vertical-align: top; }
   .prose :global(th) { font-family: var(--display); background: var(--sand-pale); }
   .prose :global(img) { border: var(--line) solid var(--ink); border-radius: var(--radius-panel); height: auto; }
+
+  .more h2 { font-size: clamp(22px, 2.6vw, 34px); margin-bottom: 14px; }
+  .more ul { margin: 0; padding-inline-start: 1.3em; display: grid; gap: 10px; }
 
   .end { display: flex; flex-direction: column; gap: 14px; padding: clamp(24px, 4vw, 48px); }
   .end h2 { font-size: clamp(26px, 3.6vw, 48px); }

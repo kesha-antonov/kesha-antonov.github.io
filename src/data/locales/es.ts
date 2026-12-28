@@ -318,6 +318,7 @@ export const hire: Hire = {
       { q: '¿Qué pasa después del lanzamiento?', a: 'Puedo seguir con la app: actualizaciones para nuevas versiones de iOS y Android, correcciones y funciones nuevas. Trabajé 8 años en Magisteria y trabajo en la app de pacientes desde 2019.' },
       { q: '¿Qué has publicado?', a: 'Magisteria, una app educativa de la que fui el único ingeniero durante 8 años: 112 mil descargas en el App Store, 4.9 con 1269 valoraciones. Una app white-label de pacientes para 26 marcas de clínicas. Mis propias apps, CryptoC y SportSoul. En total, las apps que creé suman 250 mil+ instalaciones.' },
       { q: '¿Te haces cargo de código que ya existe?', a: 'Sí. Retomé react-native-gifted-chat y react-native-background-downloader cuando dejaron de publicar versiones, y las dos vuelven a salir.' },
+      { q: '¿Eres una agencia o un consultor?', a: 'No soy una agencia: trabajas directamente conmigo y el código lo escribo yo. Si ya tienes un equipo y buscas un consultor de React Native, elige parte de la semana: días fijos en tu producto.' },
       { q: '¿Puedes unirte a nuestro equipo a tiempo completo?', a: 'Sí. Estoy abierto a trabajar a tiempo completo como ingeniero líder o de producto en React Native. También puedo dedicar parte de la semana.' },
     ],
   },

@@ -318,6 +318,7 @@ export const hire: Hire = {
       { q: 'Yayından sonra ne olur?', a: "Uygulamayla ilgilenmeye devam edebilirim: yeni iOS ve Android sürümleri için güncellemeler, düzeltmeler ve yeni özellikler. Magisteria üzerinde 8 yıl çalıştım, 2019'dan beri hasta uygulaması üzerinde çalışıyorum." },
       { q: "Bugüne kadar neler çıkardınız?", a: "Magisteria: 8 yıl boyunca tek mühendisi olduğum bir eğitim uygulaması; App Store'da 112 B indirme, 1269 değerlendirmeyle 4.9. 26 klinik markası için white-label bir hasta uygulaması. Kendi uygulamalarım CryptoC ve SportSoul. Geliştirdiğim uygulamaların toplamda 250 B+ kurulumu var." },
       { q: "Mevcut kodu devralıyor musunuz?", a: "Evet. react-native-gifted-chat ve react-native-background-downloader'ı sürümleri durduktan sonra devraldım; ikisi de yeniden sürüm çıkarıyor." },
+      { q: 'Ajans mısınız, danışman mı?', a: 'Ajans değilim: doğrudan benimle çalışırsınız ve kodu ben yazarım. Zaten bir ekibiniz varsa ve bir React Native danışmanı arıyorsanız haftanın bir bölümü uygundur: ürününüze ayrılmış düzenli günler.' },
       { q: 'Ekibimize tam zamanlı katılabilir misiniz?', a: 'Evet. React Native lead ya da ürün mühendisi olarak tam zamanlı çalışmaya açığım. Haftanın bir bölümü de olur.' },
     ],
   },
