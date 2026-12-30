@@ -45,3 +45,8 @@ New pages in the docs of the libraries are added by hand to `DOCS` in `src/data/
 ## What the build checks
 
 `src/utils/checkPages.mjs` stops the build on a link to a page or heading of this site that does not exist, on an article with a title over 65 characters, with a description outside 110 to 160 characters or without one h1, and on an article that is missing from the sitemap or `llms.txt`. Links to the docs of the libraries are not checked: they are built in other repositories.
+
+## Search consoles
+
+- Google Search Console, Bing Webmaster Tools and Yandex Webmaster are connected since 31.12.2026, the sitemap is sent. The TXT records in Cloudflare stay
+- IndexNow: `scripts/indexnow.mjs` sends the live sitemap to Bing and Yandex after every deploy
