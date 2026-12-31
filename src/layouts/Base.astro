@@ -9,6 +9,7 @@ import { hirePath } from '../data/hire'
 import { docs } from '../data/links'
 import { ARTICLES_RSS, ARTICLES_TITLE } from '../data/articles'
 import { LANGS, LANG_INFO, DEFAULT_LANG, langPath, fullLang } from '../data/langs'
+import { LANGUAGE_INIT } from '../scripts/language-init.mjs'
 import { THEME_INIT } from '../scripts/theme-init.mjs'
 import { METRIKA_INIT } from '../scripts/metrika.mjs'
 
@@ -173,6 +174,8 @@ const jsonLdText = JSON.stringify(jsonLd).replace(/</g, '\\u003c')
     <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4" />
     <meta name="theme-color" content="#f6f3e6" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#14161b" media="(prefers-color-scheme: dark)" />
+    <!-- The language of the browser at the first visit; its hash is in the CSP too. -->
+    <script is:inline set:html={LANGUAGE_INIT} />
     <!-- Apply the saved theme before first paint; its hash is in the CSP (astro.config.mjs). -->
     <script is:inline set:html={THEME_INIT} />
     <!-- Both schemes: global.css sets the actual one on :root (OS preference or the saved theme). -->

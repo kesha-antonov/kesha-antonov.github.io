@@ -4,6 +4,7 @@ import react from '@astrojs/react'
 import { createHash } from 'node:crypto'
 import keepNumbersTogether from './src/utils/keepNumbersTogether.mjs'
 import checkPages from './src/utils/checkPages.mjs'
+import { LANGUAGE_INIT } from './src/scripts/language-init.mjs'
 import { THEME_INIT } from './src/scripts/theme-init.mjs'
 import { METRIKA_INIT } from './src/scripts/metrika.mjs'
 
@@ -41,7 +42,7 @@ export default defineConfig({
       ],
       scriptDirective: {
         resources: ["'self'", 'https://mc.yandex.ru', 'https://yastatic.net'],
-        hashes: [sha256(THEME_INIT), sha256(METRIKA_INIT)],
+        hashes: [sha256(LANGUAGE_INIT), sha256(THEME_INIT), sha256(METRIKA_INIT)],
       },
       styleDirective: { resources: ["'self'", "'unsafe-inline'"] },
     },
